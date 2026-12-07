@@ -31,28 +31,37 @@ python3 build.py
 
 ## 部署
 
-推送到 `main` 分支后，GitHub Actions 自动构建并发布到 Pages：
+推送到 `main` 分支后，GitHub Actions 一次构建、双端发布：
 
-```
-Settings → Pages → Build and deployment → Source: GitHub Actions
-```
+| 目标 | 地址 | 说明 |
+|---|---|---|
+| GitHub Pages | `https://lzxue.github.io/weavefox-work/` | 源码仓预览，全站相对路径，子路径可用 |
+| Cloudflare Pages | `https://weavefox.work` / `https://www.weavefox.work` | 主域名，项目 `weavefox-builder-12` |
 
-首次启用后，站点会出现在 `https://<用户名>.github.io/weavefox-work/`。
-站内所有链接都用相对路径，因此既能跑在子路径，也能跑在自定义域名根目录。
+工作流在 `.github/workflows/pages.yml`，两个部署任务共用同一次 `python3 build.py` 产物。
+Cloudflare 那一步通过仓库 Secrets 里的 `CLOUDFLARE_API_TOKEN`、`CLOUDFLARE_ACCOUNT_ID`
+调用 `wrangler pages deploy`。换账号或换项目名时，改工作流里的 `--project-name` 并更新 Secret。
 
-## 绑定 weavefox.work
+`dist/_redirects` 负责旧地址跳转（`/01-one-person-company` → `/articles/one-person-company/`），
+Cloudflare Pages 会自动读取；GitHub Pages 不支持该文件，访问旧路径会 404。
 
-两种方式，二选一：
+## 域名与 DNS
 
-**A. 继续用 Cloudflare Pages（现状）**
-把 `dist/` 的内容同步到 Cloudflare Pages 项目即可，GitHub 只作为源码仓库。
+`weavefox.work` 与 `www.weavefox.work` 已绑定到 Cloudflare Pages 项目 `weavefox-builder-12`：
 
-**B. 改用 GitHub Pages**
-1. 在仓库 `Settings → Pages → Custom domain` 填 `weavefox.work`，勾选 Enforce HTTPS
-2. 在阿里云云解析改记录：
-   - 主机记录 `@`，类型 A，值 `185.199.108.153` / `185.199.109.153` / `185.199.110.153` / `185.199.111.153`
-   - 主机记录 `www`，类型 CNAME，值 `<用户名>.github.io`
-3. 同时到 Cloudflare Pages 项目里移除 `weavefox.work` 与 `www.weavefox.work` 两个自定义域名，避免两边同时声明同一域名
+- 阿里云云解析：`@` 与 `www` 各一条 CNAME，指向 `weavefox-builder-12.pages.dev`
+- 证书由 Cloudflare 自动签发（Google Trust Services）
+
+注意：`@` 用了 CNAME，将来要配企业邮箱（MX 记录）会冲突，届时需改用 Cloudflare 托管 DNS
+或采用邮箱服务商提供的其它验证方式。
+
+若要改回 GitHub Pages 托管主域名，需把 `@` 换成 4 条 A 记录
+（`185.199.108.153` / `185.199.109.153` / `185.199.110.153` / `185.199.111.153`），
+`www` 指向 `lzxue.github.io`，并在 Cloudflare Pages 里移除两个自定义域名，
+同时在仓库 `Settings → Pages → Custom domain` 填 `weavefox.work`。
+
+两个域名目前返回相同内容，搜索引擎可能视为重复页面；页面里的 `canonical` 统一指向
+`https://weavefox.work`，如需彻底消除，可在 Cloudflare 加一条 Redirect Rule 把 `www` 301 到 apex。
 
 ## SEO 已做的部分
 

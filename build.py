@@ -459,6 +459,23 @@ def transform_article(meta: dict) -> str:
     return h
 
 
+LEGACY = {
+    "01-one-person-company": "one-person-company",
+    "02-zero-threshold": "zero-threshold",
+    "03-credits-budget": "credits-budget",
+    "04-xhs-tool": "xhs-tool",
+}
+
+
+def redirects_txt() -> str:
+    """旧版站点 URL 永久跳转到新路径（Cloudflare Pages 读取 _redirects）。"""
+    lines = ["# 旧版合集页 -> 新文章页"]
+    for old, slug in LEGACY.items():
+        lines.append(f"/{old} /articles/{slug}/ 301")
+        lines.append(f"/{old}.html /articles/{slug}/ 301")
+    return "\n".join(lines) + "\n"
+
+
 def sitemap_xml() -> str:
     urls = [("", "1.0"), ("articles/", "0.9")]
     urls += [(f"articles/{a['slug']}/", "0.8") for a in ARTICLES]
@@ -501,6 +518,7 @@ def main():
 
     # SEO 辅助文件
     (DIST / "sitemap.xml").write_text(sitemap_xml(), encoding="utf-8")
+    (DIST / "_redirects").write_text(redirects_txt(), encoding="utf-8")
     (DIST / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
