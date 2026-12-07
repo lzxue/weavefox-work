@@ -290,11 +290,6 @@ def landing_html() -> str:
         <a class="btn primary" href="{BUILDER_URL}" target="_blank" rel="noopener">下载 WeaveFox Builder</a>
         <a class="btn ghost" href="articles/">先看 {len(ARTICLES)} 篇实战文章</a>
       </div>
-      <ul class="stats">
-        <li><b>1.5 万+</b><span>已上线应用</span></li>
-        <li><b>400+</b><span>接入支付宝 AI 付</span></li>
-        <li><b>1000+</b><span>付费用户</span></li>
-      </ul>
     </div>
   </section>
 
@@ -344,19 +339,6 @@ def landing_html() -> str:
         <div class="feat"><h3>能直接收款</h3><p>接 Vibe Pay，按次、按量等方式都能配。费率以官方公示为准，不承诺收入。</p></div>
         <div class="feat"><h3>多端发布</h3><p>覆盖 H5、小程序、小红书小工具等形态，具体可用范围以产品内发布面板为准。</p></div>
         <div class="feat"><h3>按积分用量</h3><p>注册送积分，按实际消耗计费。想做几个版本、改多少轮，成本看得见。</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="band">
-        <ul class="n">
-          <li><b>1.5 万+</b><span>已上线应用</span></li>
-          <li><b>400+</b><span>接入支付宝 AI 付</span></li>
-          <li><b>1000+</b><span>付费用户</span></li>
-        </ul>
-        <p class="src">数据来源：WeaveFox 官方公开数据（2026 年 12 月）。这是平台整体情况，不代表单个应用的表现。</p>
       </div>
     </div>
   </section>
