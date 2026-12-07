@@ -1,0 +1,515 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""WeaveFox Builder 引流 SEO 站点构建脚本。
+
+src/  ->  dist/
+
+用法:
+    python3 build.py
+"""
+
+import json
+import re
+import shutil
+from html import escape
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+SRC = ROOT / "src"
+DIST = ROOT / "dist"
+
+SITE_URL = "https://weavefox.work"
+SITE_NAME = "WeaveFox Builder"
+BUILDER_URL = "https://www.weavefox.cn/builder?utm_source=weavefox.work&utm_medium=referral&utm_campaign=seo"
+OFFICIAL_URL = "https://www.weavefox.cn/"
+TODAY = "2026-12-07"
+
+ARTICLES = [
+    {
+        "slug": "one-person-company",
+        "file": "one-person-company.html",
+        "tag": "OPC · 变现",
+        "title": "一个人，一家公司：12 月，把想法做成能收钱的应用",
+        "seo_title": "一个人，一家公司：用 AI 把想法做成能收钱的应用｜WeaveFox Builder",
+        "desc": "从一句话到收款的四层拆解：交互层、能力层、运行层、商业层。讲清 OPC（一人公司）怎么用 WeaveFox Builder 做出能发布、能收款的应用。",
+        "card": "把「一句话」拆成交互层、能力层、运行层、商业层，看 OPC 怎么从想法走到 Vibe Pay 收款。",
+        "date": "2026-12-03",
+        "image": "/assets/xhs/cover.png",
+    },
+    {
+        "slug": "zero-threshold",
+        "file": "zero-threshold.html",
+        "tag": "成本 · 上线",
+        "title": "不买服务器、不买域名、不办执照，也能做出能收款的应用",
+        "seo_title": "不买服务器、不买域名、不办执照，也能做能收款的应用｜WeaveFox Builder",
+        "desc": "把「上线」的成本拆成开发、部署、备案、支付四笔账，对照本地工作台、运行时服务与 Vibe Pay，并给出约 1.0%~1.4% 综合费率的真实口径。",
+        "card": "把「上线」的成本拆成开发、部署、备案、支付四笔账，并给出 1.0%~1.4% 综合费率的真实口径。",
+        "date": "2026-12-03",
+        "image": "/assets/xhs/cover.png",
+    },
+    {
+        "slug": "credits-budget",
+        "file": "credits-budget.html",
+        "tag": "积分 · 预算",
+        "title": "2000 积分，等于 2000 万 token：一个人到底能做几个应用？",
+        "seo_title": "2000 积分能做几个应用？把积分换算成 token 的预算表｜WeaveFox Builder",
+        "desc": "2000 积分约等于 2000 万 token（估算）。按需求澄清、生成、调试、发布四段给出试错预算表，说明一个应用大概消耗多少、2000 积分能做几个。",
+        "card": "按需求澄清、生成、调试、发布四段做一份试错预算表：一个应用消耗多少，2000 积分能做几个。",
+        "date": "2026-12-04",
+        "image": "/assets/xhs/cover.png",
+    },
+    {
+        "slug": "xhs-tool",
+        "file": "xhs-tool.html",
+        "tag": "小红书 · 教程",
+        "title": "用一句话，做一个小红书小工具",
+        "seo_title": "用一句话做一个小红书小工具：从生成到挂到笔记上（7 步）｜WeaveFox Builder",
+        "desc": "7 步从新建任务到挂到笔记上：选小红书小工具专家、一句话生成、真机自检、发布提审、扫码复核、改版本、发笔记挂载。附真实界面截图。",
+        "card": "7 步从新建任务到挂到笔记上，配真实界面截图，附话题入口与创作服务平台地址。",
+        "date": "2026-12-04",
+        "image": "/assets/xhs/cover.png",
+    },
+]
+
+FAQ = [
+    ("需要会写代码吗？",
+     "不需要。需求用中文说，改动用中文提，生成的页面和数据在桌面端直接预览。看不懂的地方也可以继续追问，不用自己读代码。"),
+    ("做出来的应用要买服务器、要备案吗？",
+     "生成、预览、调试都在本地桌面端完成，不需要自己买服务器。发布由平台托管，不用配环境。是否需要备案取决于你选择的发布形态与地区，以实际发布流程里的提示为准。"),
+    ("能直接收钱吗？费率多少？",
+     "可以。WeaveFox Builder 提供 Vibe Pay 收款，支持按次、按量等方式。智能收款套件的综合费率约为 1.0%~1.4%（JSAPI 0.6%~1% + 即刻收 0.4%），具体以官方最新公示为准。"),
+    ("2000 积分大概能做几个应用？",
+     "按 1 积分约 1 万 token 估算，2000 积分约等于 2000 万 token。一个中等复杂度的应用从澄清到发布，通常几十万到上百万 token，具体看改了多少轮。完整预算表见《2000 积分，等于 2000 万 token》一文。"),
+    ("能发布到哪些平台？",
+     "支持 H5、小程序、小红书小工具等多种形态，具体可用范围以产品内的发布面板为准。"),
+    ("完全没有产品经验，能做出什么？",
+     "建议从一个动作就能用完的东西起步：打卡记录、计算器、测试小游戏、小红书小工具。先做出来，再考虑加功能和收费。"),
+]
+
+
+def nav(base: str) -> str:
+    return f"""<header class="site-nav">
+  <div class="site-nav-inner">
+    <a class="brand" href="{base or './'}">WeaveFox <span>Builder</span></a>
+    <nav class="nav-links">
+      <a href="{base}#features">能力</a>
+      <a href="{base}articles/">文章</a>
+      <a href="{base}#faq">常见问题</a>
+    </nav>
+    <a class="nav-cta" href="{BUILDER_URL}" target="_blank" rel="noopener">下载</a>
+  </div>
+</header>"""
+
+
+def footer(base: str) -> str:
+    return f"""<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">WeaveFox Builder
+      <p>一句话，把想法做成能发布、能收款的应用。桌面端 AI 应用工作台。</p>
+    </div>
+    <div class="footer-links">
+      <a href="{base}articles/">全部文章</a>
+      <a href="{BUILDER_URL}" target="_blank" rel="noopener">下载桌面端</a>
+      <a href="{OFFICIAL_URL}" target="_blank" rel="noopener">WeaveFox 官网</a>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 WeaveFox Builder · 本站介绍产品能力与使用方式，不构成收益承诺。</div>
+</footer>"""
+
+
+def jsonld(obj) -> str:
+    return ('<script type="application/ld+json">'
+            + json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+            + "</script>")
+
+
+def page_head(title, desc, canonical, og_type="website", image="/assets/xhs/cover.png", extra=None):
+    img = SITE_URL + image
+    blocks = [
+        '<meta charset="utf-8">',
+        '<meta name="viewport" content="width=device-width, initial-scale=1">',
+        f"<title>{escape(title)}</title>",
+        f'<meta name="description" content="{escape(desc, quote=True)}">',
+        f'<link rel="canonical" href="{canonical}">',
+        '<meta name="robots" content="index,follow,max-image-preview:large">',
+        '<meta name="theme-color" content="#fbf8f3">',
+        '<meta name="author" content="WeaveFox Builder">',
+        f'<meta property="og:type" content="{og_type}">',
+        f'<meta property="og:site_name" content="{SITE_NAME}">',
+        f'<meta property="og:title" content="{escape(title, quote=True)}">',
+        f'<meta property="og:description" content="{escape(desc, quote=True)}">',
+        f'<meta property="og:url" content="{canonical}">',
+        f'<meta property="og:image" content="{img}">',
+        '<meta property="og:locale" content="zh_CN">',
+        '<meta name="twitter:card" content="summary_large_image">',
+        f'<meta name="twitter:title" content="{escape(title, quote=True)}">',
+        f'<meta name="twitter:description" content="{escape(desc, quote=True)}">',
+        f'<meta name="twitter:image" content="{img}">',
+    ]
+    if extra:
+        blocks.extend(extra)
+    return "<head>\n" + "\n".join("  " + b for b in blocks) + "\n"
+
+
+def landing_html() -> str:
+    canonical = SITE_URL + "/"
+    desc = ("WeaveFox Builder 是桌面端 AI 应用工作台：一句话生成应用，本地预览、一键发布、"
+            "接入支付宝收款。不用买服务器、不用备案。12 月注册送 2000 积分。")
+
+    faq_ld = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": q,
+             "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in FAQ
+        ],
+    }
+    site_ld = {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": SITE_NAME,
+        "url": SITE_URL + "/",
+        "inLanguage": "zh-CN",
+        "description": desc,
+        "publisher": {"@type": "Organization", "name": "WeaveFox", "url": OFFICIAL_URL},
+    }
+    list_ld = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "WeaveFox Builder 实战文章",
+        "itemListElement": [
+            {"@type": "ListItem", "position": i + 1,
+             "url": f"{SITE_URL}/articles/{a['slug']}/", "name": a["title"]}
+            for i, a in enumerate(ARTICLES)
+        ],
+    }
+
+    posts = "\n".join(
+        f"""      <a class="post" href="articles/{a['slug']}/">
+        <div class="tag">{a['tag']}</div>
+        <h3>{a['title']}</h3>
+        <p>{a['card']}</p>
+        <div class="more">阅读全文 →</div>
+      </a>""" for a in ARTICLES
+    )
+
+    faq = "\n".join(
+        f"""      <details>
+        <summary>{q}</summary>
+        <p class="a">{a}</p>
+      </details>""" for q, a in FAQ
+    )
+
+    return f"""<!DOCTYPE html>
+<html lang="zh-CN">
+{page_head("WeaveFox Builder｜一句话做应用，能发布、能收款的 AI 应用工作台", desc, canonical,
+           extra=[jsonld(site_ld), jsonld(faq_ld), jsonld(list_ld)])}  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+{nav("")}
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow"><i></i>桌面端 AI 应用工作台 · 2026 年 12 月</p>
+      <h1>WeaveFox Builder：一句话，把想法做成<em>能发布、能收款</em>的应用</h1>
+      <p class="lede">不用买服务器、不用备案、不用先学代码。在桌面端说一句你想做什么，它给出计划、生成应用、本地预览，再一键发布；需要收钱时接上支付宝，就能开始卖。</p>
+      <div class="cta-row">
+        <a class="btn primary" href="{BUILDER_URL}" target="_blank" rel="noopener">下载 WeaveFox Builder</a>
+        <a class="btn ghost" href="articles/">先看 4 篇实战文章</a>
+      </div>
+      <ul class="stats">
+        <li><b>1.5 万+</b><span>已上线应用</span></li>
+        <li><b>400+</b><span>接入支付宝 AI 付</span></li>
+        <li><b>1000+</b><span>付费用户</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="what">
+    <div class="wrap">
+      <h2>WeaveFox Builder 是什么</h2>
+      <div class="prose">
+        <p><strong>WeaveFox Builder 是一个面向个人和个体商家的 AI 应用工作台。</strong>你用自然语言描述需求，它在本地把应用生成出来——页面、数据、交互、支付会被拆成四类要素先跟你确认，而不是直接甩给你一堆代码。</p>
+        <p>生成之后可以在桌面端直接预览、逐条修改：改文案、加字段、调流程，都靠一句一句说。确认没问题再发布；需要变现时接上 Vibe Pay 收款。</p>
+        <p>它把「做出来」和「卖出去」之间的几道坎——环境配置、部署上线、支付接入——收进了同一个工作台。你不需要先成为一个开发者，才能做出一个能用的东西。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>从一句话到第一笔收入，三步</h2>
+      <p class="sub">主路径只有三步，中间没有打包、上传、配环境。</p>
+      <div class="steps">
+        <div class="step">
+          <div class="no">STEP 01</div>
+          <h3>说清楚要做什么</h3>
+          <p>一句话就够：给谁用、解决什么、核心动作是什么。比如「做一个喝水打卡工具，点一下记一杯」。</p>
+        </div>
+        <div class="step">
+          <div class="no">STEP 02</div>
+          <h3>确认计划再生成</h3>
+          <p>它先把需求拆成页面、数据、交互、支付四类要素，给出计划让你确认，再动手。</p>
+        </div>
+        <div class="step">
+          <div class="no">STEP 03</div>
+          <h3>预览满意就发布</h3>
+          <p>在桌面端改到满意，一键发布。要收钱就接 Vibe Pay，金额与订单由服务端处理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>为什么它适合一个人做</h2>
+      <p class="sub">把团队才有的那些岗位，压缩成工作台里的几个按钮。</p>
+      <div class="grid">
+        <div class="feat"><h3>不用买服务器</h3><p>生成、预览、调试都在本地桌面端完成，发布走平台托管，不用自己买机器、配环境。</p></div>
+        <div class="feat"><h3>不用先学代码</h3><p>需求用中文说，改动也用中文提。看不懂的地方可以直接追问，不必自己读代码。</p></div>
+        <div class="feat"><h3>改起来快</h3><p>一次改一个目标，预览立刻刷新。不用重新打包，也不用等部署。</p></div>
+        <div class="feat"><h3>能直接收款</h3><p>接 Vibe Pay，按次、按量等方式都能配。费率以官方公示为准，不承诺收入。</p></div>
+        <div class="feat"><h3>多端发布</h3><p>覆盖 H5、小程序、小红书小工具等形态，具体可用范围以产品内发布面板为准。</p></div>
+        <div class="feat"><h3>按积分用量</h3><p>注册送积分，按实际消耗计费。想做几个版本、改多少轮，成本看得见。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <ul class="n">
+          <li><b>1.5 万+</b><span>已上线应用</span></li>
+          <li><b>400+</b><span>接入支付宝 AI 付</span></li>
+          <li><b>1000+</b><span>付费用户</span></li>
+        </ul>
+        <p class="src">数据来源：WeaveFox 官方公开数据（2026 年 12 月）。这是平台整体情况，不代表单个应用的表现。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles">
+    <div class="wrap">
+      <h2>四篇实战文章</h2>
+      <p class="sub">从成本、积分到具体做法，把「能不能做成」拆开讲。</p>
+      <div class="posts">
+{posts}
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>常见问题</h2>
+      <div class="faq">
+{faq}
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="final">
+        <h2>12 月注册，送 2000 积分</h2>
+        <p>把第一个应用做出来，通常用不完。</p>
+        <ul>
+          <li>新用户注册送 <strong>2000 积分</strong></li>
+          <li>邀请好友，双方各得 <strong>200 积分</strong></li>
+          <li>每日签到得 <strong>100 积分</strong></li>
+          <li>内置 DeepSeek 模型，注册即可使用</li>
+        </ul>
+        <a class="btn primary" href="{BUILDER_URL}" target="_blank" rel="noopener">去官网下载桌面端</a>
+      </div>
+    </div>
+  </section>
+</main>
+{footer("")}
+</body>
+</html>
+"""
+
+
+def articles_index_html() -> str:
+    canonical = SITE_URL + "/articles/"
+    desc = "WeaveFox Builder 实战文章合集：一个人做应用的成本、积分预算、小红书小工具完整流程，以及从想法到收款的四层拆解。"
+    posts = "\n".join(
+        f"""      <a class="post" href="{a['slug']}/">
+        <div class="tag">{a['tag']}</div>
+        <h3>{a['title']}</h3>
+        <p>{a['card']}</p>
+        <div class="more">阅读全文 →</div>
+      </a>""" for a in ARTICLES
+    )
+    breadcrumb = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "首页", "item": SITE_URL + "/"},
+            {"@type": "ListItem", "position": 2, "name": "文章", "item": canonical},
+        ],
+    }
+    return f"""<!DOCTYPE html>
+<html lang="zh-CN">
+{page_head("文章｜WeaveFox Builder 实战合集", desc, canonical, extra=[jsonld(breadcrumb)])}  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+{nav("../")}
+<main>
+  <div class="wrap">
+    <div class="page-head">
+      <h1>实战文章</h1>
+      <p>把「一个人能不能做出能用的应用」拆开讲：成本、积分、具体流程，以及从想法到收款的路径。</p>
+    </div>
+    <section>
+      <div class="posts">
+{posts}
+      </div>
+    </section>
+    <section>
+      <div class="final">
+        <h2>想自己试一次？</h2>
+        <p>注册送 2000 积分，够把第一个应用推到第一版。</p>
+        <a class="btn primary" href="{BUILDER_URL}" target="_blank" rel="noopener">下载 WeaveFox Builder</a>
+      </div>
+    </section>
+  </div>
+</main>
+{footer("../")}
+</body>
+</html>
+"""
+
+
+def not_found_html() -> str:
+    return f"""<!DOCTYPE html>
+<html lang="zh-CN">
+{page_head("页面没有找到｜WeaveFox Builder", "这个页面不存在，可以回到首页或查看文章合集。",
+           SITE_URL + "/404.html", extra=['<meta name="robots" content="noindex">'])}  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+{nav("/")}
+<main>
+  <div class="wrap">
+    <div class="center">
+      <h1>这个页面不存在</h1>
+      <p>可能是地址写错了，或者内容已经调整过。</p>
+      <div class="cta-row">
+        <a class="btn primary" href="/">回到首页</a>
+        <a class="btn ghost" href="/articles/">看全部文章</a>
+      </div>
+    </div>
+  </div>
+</main>
+{footer("/")}
+</body>
+</html>
+"""
+
+
+def transform_article(meta: dict) -> str:
+    src = SRC / "articles" / meta["file"]
+    h = src.read_text(encoding="utf-8")
+
+    canonical = f"{SITE_URL}/articles/{meta['slug']}/"
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": meta["title"],
+        "description": meta["desc"],
+        "inLanguage": "zh-CN",
+        "datePublished": meta["date"],
+        "dateModified": meta["date"],
+        "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
+        "image": [SITE_URL + meta["image"]],
+        "author": {"@type": "Organization", "name": "WeaveFox Builder", "url": OFFICIAL_URL},
+        "publisher": {"@type": "Organization", "name": "WeaveFox", "url": OFFICIAL_URL},
+    }
+    crumb = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "首页", "item": SITE_URL + "/"},
+            {"@type": "ListItem", "position": 2, "name": "文章", "item": SITE_URL + "/articles/"},
+            {"@type": "ListItem", "position": 3, "name": meta["title"], "item": canonical},
+        ],
+    }
+
+    new_head = page_head(meta["seo_title"], meta["desc"], canonical,
+                         og_type="article", image=meta["image"],
+                         extra=[jsonld(ld), jsonld(crumb)])
+
+    # 替换整个 <head> 的元信息部分，保留原有 <style>
+    h = re.sub(r"<meta charset=\"utf-8\">\s*<meta name=\"viewport\"[^>]*>\s*<title>.*?</title>",
+               new_head.replace("<head>\n", "").rstrip() , h, count=1, flags=re.S)
+    if "<head>" not in h:
+        h = h.replace("<!DOCTYPE html>\n<html lang=\"zh-CN\">",
+                      "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>", 1)
+
+    # 共享导航样式
+    h = h.replace("</head>", '  <link rel="stylesheet" href="../../assets/chrome.css">\n</head>', 1)
+
+    # 图片相对路径
+    h = h.replace('src="assets/xhs/', 'src="../../assets/xhs/')
+
+    # 导航与页脚
+    h = re.sub(r"(<body[^>]*>)", r"\1\n" + nav("../../").replace("\\", "\\\\"), h, count=1)
+    h = h.replace("</body>", footer("../../") + "\n</body>", 1)
+
+    return h
+
+
+def sitemap_xml() -> str:
+    urls = [("", "1.0"), ("articles/", "0.9")]
+    urls += [(f"articles/{a['slug']}/", "0.8") for a in ARTICLES]
+    items = "\n".join(
+        f"  <url>\n    <loc>{SITE_URL}/{p}</loc>\n    <lastmod>{TODAY}</lastmod>\n"
+        f"    <changefreq>weekly</changefreq>\n    <priority>{prio}</priority>\n  </url>"
+        for p, prio in urls
+    )
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            f"{items}\n</urlset>\n")
+
+
+def main():
+    if DIST.exists():
+        shutil.rmtree(DIST)
+    (DIST / "articles").mkdir(parents=True)
+    (DIST / "assets" / "xhs").mkdir(parents=True)
+
+    # 静态资源
+    shutil.copy2(SRC / "chrome.css", DIST / "assets" / "chrome.css")
+    (DIST / "assets" / "site.css").write_text(
+        (SRC / "chrome.css").read_text(encoding="utf-8") + "\n\n" +
+        (SRC / "landing.css").read_text(encoding="utf-8"),
+        encoding="utf-8",
+    )
+    for p in (SRC / "assets" / "xhs").glob("*.png"):
+        shutil.copy2(p, DIST / "assets" / "xhs" / p.name)
+
+    # 页面
+    (DIST / "index.html").write_text(landing_html(), encoding="utf-8")
+    (DIST / "articles" / "index.html").write_text(articles_index_html(), encoding="utf-8")
+    (DIST / "404.html").write_text(not_found_html(), encoding="utf-8")
+
+    for a in ARTICLES:
+        d = DIST / "articles" / a["slug"]
+        d.mkdir(parents=True, exist_ok=True)
+        html = transform_article(a)
+        (d / "index.html").write_text(html, encoding="utf-8")
+
+    # SEO 辅助文件
+    (DIST / "sitemap.xml").write_text(sitemap_xml(), encoding="utf-8")
+    (DIST / "robots.txt").write_text(
+        f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
+    (DIST / ".nojekyll").write_text("", encoding="utf-8")
+
+    files = sorted(p for p in DIST.rglob("*") if p.is_file())
+    print(f"built {len(files)} files -> {DIST}")
+    for p in files:
+        print("  ", p.relative_to(DIST), p.stat().st_size)
+
+
+if __name__ == "__main__":
+    main()

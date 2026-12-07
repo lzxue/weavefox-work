@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一个人，一家公司｜WeaveFox Builder 12 月宣发</title>
+<style>
+  :root{
+    --paper:#fbf8f3; --ink:#16181d; --ink-2:#4a4f59; --muted:#8b8f98;
+    --accent:#c8452d; --accent-soft:#f6e7e2; --line:#e6dfd4; --card:#fffdf9;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Songti SC","Noto Serif SC",Georgia,"PingFang SC","Microsoft YaHei",serif;
+    -webkit-font-smoothing:antialiased; line-height:1.9;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:0 24px 96px}
+  .topbar{
+    max-width:760px; margin:0 auto; padding:20px 24px 0;
+    display:flex; justify-content:space-between; align-items:center;
+    font-family:-apple-system,"PingFang SC",sans-serif; font-size:12px;
+    letter-spacing:.14em; color:var(--muted); text-transform:uppercase;
+  }
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block;margin-right:8px}
+  .hero{padding:52px 0 32px; border-bottom:1px solid var(--line)}
+  .kicker{
+    font-family:-apple-system,"PingFang SC",sans-serif; font-size:12px;
+    letter-spacing:.2em; color:var(--accent); margin-bottom:18px;
+  }
+  .hero h1{
+    font-size:clamp(30px,5.2vw,46px); line-height:1.28; margin:0 0 18px;
+    letter-spacing:-.01em; font-weight:700;
+  }
+  .hero h1 .em{color:var(--accent)}
+  .lede{
+    font-size:16.5px; color:var(--ink-2); margin:0; max-width:680px;
+    font-family:-apple-system,"PingFang SC",sans-serif; line-height:1.8;
+  }
+  .stats{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:36px;
+    font-family:-apple-system,"PingFang SC",sans-serif;
+  }
+  .stat{
+    background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:18px 16px; text-align:center;
+  }
+  .stat .num{font-size:28px; font-weight:700; color:var(--accent); letter-spacing:-.02em; font-variant-numeric:tabular-nums}
+  .stat .unit{font-size:12px; color:var(--ink-2); margin-top:2px}
+  .stat .cap{font-size:11px; color:var(--muted); margin-top:6px; letter-spacing:.04em}
+  .article{padding-top:34px}
+  .article h1{display:none}
+  .article h2{
+    font-size:25px; line-height:1.45; margin:56px 0 20px; letter-spacing:-.01em;
+    position:relative; padding-top:22px;
+  }
+  .article h2::before{
+    content:""; position:absolute; top:0; left:0; width:34px; height:3px;
+    background:var(--accent); border-radius:2px;
+  }
+  .article h3{font-size:20px; margin:36px 0 12px}
+  .article p{margin:0 0 22px; font-size:17px}
+  .article strong{font-weight:700; background:linear-gradient(transparent 62%, var(--accent-soft) 62%); padding:0 2px}
+  .article em{font-style:normal; color:var(--ink-2)}
+  .article code{
+    font-family:"SF Mono",Menlo,Consolas,monospace; font-size:.88em;
+    background:#f0ebe2; padding:2px 6px; border-radius:5px;
+  }
+  .article ul,.article ol{margin:0 0 24px; padding-left:22px}
+  .article li{margin-bottom:9px; font-size:17px}
+  blockquote{
+    margin:30px 0; padding:20px 24px; background:var(--card);
+    border-left:3px solid var(--accent); border-radius:0 10px 10px 0;
+  }
+  blockquote p{margin:0; font-size:15.5px; color:var(--ink-2)}
+  .rule{border:0; border-top:1px solid var(--line); margin:44px 0}
+  .table-wrap{overflow-x:auto; margin:26px 0 30px; border:1px solid var(--line); border-radius:12px}
+  table{width:100%; border-collapse:collapse; font-family:-apple-system,"PingFang SC",sans-serif; font-size:14px; background:var(--card)}
+  th{background:#f4eee4; text-align:left; padding:12px 14px; font-weight:600; color:var(--ink); white-space:nowrap}
+  td{padding:12px 14px; border-top:1px solid var(--line); color:var(--ink-2); vertical-align:top}
+  .footer{
+    margin-top:64px; padding-top:24px; border-top:1px solid var(--line);
+    font-family:-apple-system,"PingFang SC",sans-serif; font-size:13px; color:var(--muted);
+    display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 18px 72px}
+    .hero{padding:36px 0 28px}
+    .article p,.article li{font-size:16px}
+    .stats{gap:8px}
+    .stat{padding:14px 8px; border-radius:11px}
+    .stat .num{font-size:22px}
+    .stat .cap{font-size:10px}
+  }
+</style>
+</head>
+<body>
+  <div class="topbar"><span><span class="dot"></span>WeaveFox Builder</span><span>2026 / 12 宣发</span></div>
+  <main class="wrap">
+    <header class="hero">
+      <div class="kicker">OPC · 一人公司</div>
+      <h1>一个人，一家公司：<br>把想法做成<span class="em">能收钱</span>的应用</h1>
+      <p class="lede">WeaveFox Builder 桌面版，一站式 AI 应用工作台。生成 → 调试 → 发布 → 变现，一个人跑完全链路。</p>
+      <div class="stats">
+        <div class="stat"><div class="num">2000</div><div class="unit">积分</div><div class="cap">新用户注册</div></div>
+        <div class="stat"><div class="num">200</div><div class="unit">积分 / 人</div><div class="cap">邀请好友 · 双方各得</div></div>
+        <div class="stat"><div class="num">100</div><div class="unit">积分 / 天</div><div class="cap">每日签到</div></div>
+      </div>
+    </header>
+    <article class="article">
+<hr class="rule">
+<h2>一、2026 年最性感的岗位，叫「一个人」</h2>
+<p>先问一个问题：如果给你一个 AI 团队——一个大模型、一批现成技能、若干连接器、几位随时待命的专家——你能开一家什么样的公司？</p>
+<p>过去两年，这个问题的答案是“一个 demo”。<br>今年，答案变成了“一个能收款的应用”。</p>
+<p>OPC，One Person Company，一人公司。它在 2026 年从法律名词变成了创业动词：一个人，加上几个 AI 智能体，跑通产品设计、研发、上架、获客的全链路。</p>
+<p>有机构测算，OPC 模式的单人效率可以做到传统团队的 8 到 10 倍，启动门槛降到数千元。今年世界互联网大会的“直通乌镇”大赛，甚至专门设了 OPC 赛道——十二个项目现场路演，抢六张总决赛门票。</p>
+<p>热度是真的。但热度解决不了另一个问题：</p>
+<p><strong>为什么绝大多数人，还是停在“想法”这一步？</strong></p>
+<hr class="rule">
+<h2>二、OPC 真正的门槛，从来不是「做不出来」</h2>
+<p>我们访谈过很多想单干的人。他们不缺点子，缺的是把点子推到“有人付钱”那一步的连续性。</p>
+<p>这条路上有三道坎，每一道都能让人停下来：</p>
+<p><strong>第一道坎：工具是碎的。</strong><br>写需求用一个工具，生成代码用一个工具，调样式再换一个，部署又要学一套。产物在五个窗口之间复制粘贴，改一次需求，前面三步重来。一个人做三个人的活，先被工具切换耗掉一半精力。</p>
+<p><strong>第二道坎：做出来，发不出去。</strong><br>本地跑通不等于别人能用。域名、部署、鉴权、支付回调，每一项都不难，但每一项都要查文档。很多人做到 80% 就停在这里——不是不会，是懒得再开一个新坑。</p>
+<p><strong>第三道坎：发出去了，收不到钱。</strong><br>这是最隐蔽的一道。应用有了访问量，却没有收款入口；想接支付，发现要资质、要签约、要对账。于是“产品”变成了“作品”，只能拿去展示，不能拿去经营。</p>
+<p>三道坎，本质是同一件事：<strong>从想法到收益的链条断成了三截，而每截都需要不同的专业能力。</strong></p>
+<p>一个人的公司，最怕的不是能力不够，是链条太长。</p>
+<hr class="rule">
+<h2>三、它是怎么做到的：四层，把一句话拆开</h2>
+<p>WeaveFox 是蚂蚁出品的免费 AI 全栈应用创作平台——「零门槛做应用，让创意看得见」。</p>
+<p>它有两副面孔：网页版负责在线的全栈生成、发布与部署；桌面版 Builder 是本地个人 AI 工作台，把生成、调试、部署和多平台发布收进同一个桌面。</p>
+<p>一句话之所以能跑到收款，不是模型什么都懂，而是这句话被拆进了四层。官方把底层能力拆成技能体系、连接器、多专家协同、本地工作台、运行时服务五项；落到一次真实创作里，就是下面四层。</p>
+<div class="table-wrap"><table><thead><tr><th>层</th><th>做什么</th><th>你的感受</th></tr></thead><tbody><tr><td><strong>交互层</strong></td><td>一句话先被拆成页面、数据、交互、支付四类要素，出计划再动手</td><td>先对需求，再动手，少返工</td></tr><tr><td><strong>能力层</strong></td><td>技能按需加载；连接器走 MCP；专家 = 角色 + 技能 + 连接器</td><td>需要什么就调什么，不用自己搬</td></tr><tr><td><strong>运行层</strong></td><td>桌面端本地运行时，改完即时预览；云端补数据库与云函数</td><td>改一行看一眼，断网也能改</td></tr><tr><td><strong>商业层</strong></td><td>Vibe Pay 注册商品，SDK 拉起支付宝，服务端校验后才放行</td><td>收款是内置的一步，不是另一个工程</td></tr></tbody></table></div>
+<h3>交互层：先出计划，再动手</h3>
+<p>最怕的不是做不出来，是做完发现方向错了。</p>
+<p>所以第一步不是直接生成，而是把一句话拆开：要做哪些页面、数据从哪来、有哪些交互、要不要收款。四类要素摆清楚，先给你一份计划。</p>
+<p>你确认的是计划，不是代码。<strong>改计划比改代码便宜</strong>——这是把返工挡在开始之前。</p>
+<h3>能力层：需要什么，就调什么</h3>
+<p>一个人做应用，不可能什么都会。能力层的思路是：不用你会，用的时候调得到。</p>
+<p>技能按需加载——做地图时加载地图技能，做排版时加载设计技能，不用一次性把几百种方法都塞进来。连接器走 MCP，像给工作台装一个标准插头：数据库、地图、浏览器、GitHub，插上就能用，权限和密钥不在页面里。专家则是「角色 + 技能 + 连接器」的组合：产品专家带需求判断，前端专家带组件规范，各管一段。</p>
+<h3>运行层：在你自己电脑上跑</h3>
+<p>生成的东西落在你自己的目录里，不是先上传到某个云端黑盒。</p>
+<p>桌面端有本地运行时：改一行，预览立刻变；不满意继续说，不用重开项目。等需要登录、存数据、跑定时任务时，再由云端补上数据库与云函数。发布是一个显式动作——你不点，线上就不会变，所以可以放心地在一个能用的版本上继续折腾。</p>
+<h3>商业层：收款是内置的一步</h3>
+<p>大部分工具到「发布」就结束了，收款要另找方案。这里不是。</p>
+<p>在 Vibe Pay 里注册一个商品，页面里用 SDK 拉起支付宝，用户付完，服务端校验通过才放行内容。签名、回调、订单状态都由平台托管，<strong>你不需要自己搭支付、对账和鉴权</strong>。</p>
+<p>这也是为什么它能从「作品」变成「产品」：收款不是最后补上的一个按钮，而是和生成、调试、发布长在同一条链上。</p>
+<hr class="rule">
+<h2>四、发布：一份需求，五个端</h2>
+<p>“发不出去”这道坎，卡住的往往不是技术，是平台规则。</p>
+<p>同一份需求，WeaveFox Builder 可以发布到五个端，各自按平台规则完成上线：</p>
+<div class="table-wrap"><table><thead><tr><th>发布端</th><th>上线方式</th><th>适合谁</th></tr></thead><tbody><tr><td><strong>WeaveFox 托管站点</strong></td><td>一键发布全栈应用与 Web 产物，发布后回读校验</td><td>想最快拿到一个可访问链接的人</td></tr><tr><td><strong>微信小程序</strong></td><td>生成后在我的应用展示，扫码预览与分发</td><td>私域在微信、靠转发获客的人</td></tr><tr><td><strong>小红书小工具</strong></td><td>送审并跟踪审核与版本状态，与开发对话关联</td><td>做内容、需要工具承接流量的人</td></tr><tr><td><strong>支付宝小程序</strong></td><td>创建后发布提审，账号内统一管理</td><td>要做交易、要接支付宝生态的人</td></tr><tr><td><strong>灵光闪应用</strong></td><td>预览确认后正式发布，生成访问二维码</td><td>想低成本试水、快速验证的人</td></tr></tbody></table></div>
+<p>这件事的意义，比“多端”两个字大得多：</p>
+<p><strong>对 OPC 来说，发布端就是获客渠道。</strong> 你的用户在微信里，就发小程序；在小红书种草，就发小工具；要做交易，就发支付宝。过去每多一个端，就多一次重做；现在是一次生成，按端上线。</p>
+<hr class="rule">
+<h2>五、变现：两条收款路径，结算都在服务端</h2>
+<p>“收不到钱”是最容易劝退的一道坎。这里的做法不是给你一个支付按钮，而是把两条路径都铺好：</p>
+<div class="table-wrap"><table><thead><tr><th>路径</th><th>卖什么</th><th>机制</th></tr></thead><tbody><tr><td><strong>Vibe Pay</strong></td><td>应用内的数字商品</td><td>支持付费解锁、会员时长、次数包与积分包；签名、回调与订单状态由平台托管，支付结果以服务端回查为准</td></tr><tr><td><strong>Skill Pay</strong></td><td>技能本身</td><td>技能可定价售卖，支持按次与订阅；购买后完成权益核验与履约安装</td></tr></tbody></table></div>
+<p>两条路径的共同点是同一句话：<strong>钱的事，服务端说了算。</strong></p>
+<p>不是前端弹一个“已支付”的提示，而是服务端回查订单、核验权益，再决定给不给你内容。我们内部用同一套机制做过一份付费报告：正文根本不写进页面，只有云函数确认“这个人买过”，内容才会被下发。所以它敢直接卖给陌生人。</p>
+<p>平台上已经有真实的样本。<strong>星图汇</strong>（dippermap.app.weavefox.cn）就是一个把用户登录、会员、付费与资源管理做在一起的全栈应用——一个人维护的地图资源站，跑的是完整的商业闭环。</p>
+<p>官方数据是：上线半年，WeaveFox 已生成 <strong>1.5 万+ 应用</strong>，其中 <strong>400+ 应用接入支付宝 AI 付</strong>，累计触达 <strong>1000+ 付费用户</strong>。</p>
+<p>这说明一件事：<strong>从“做出来”到“卖得掉”，这条路已经被走通过，不是概念。</strong></p>
+<hr class="rule">
+<h2>六、12 月，给每个想开公司的人一笔「启动资金」</h2>
+<p>道理讲完了，说点实际的。</p>
+<p>12 月，WeaveFox Builder 桌面版为新用户准备了一份启动资金。不是折扣券，不是限时体验，是直接能拿来跑应用的积分。</p>
+<p><strong>新用户注册，送 2000 积分。</strong></p>
+<p><strong>邀请一位好友，你和好友各得 200 积分。</strong></p>
+<p><strong>每日签到，得 100 积分。</strong></p>
+<p>我们来算一笔账，这样更直观：</p>
+<ul><li>12 月满勤签到：100 × 31 = <strong>3100 积分</strong></li><li>注册礼 + 满勤签到：2000 + 3100 = <strong>5100 积分</strong></li><li>再邀请 5 位同样想单干的朋友：5100 + 5 × 200 = <strong>6100 积分</strong></li></ul>
+<p>6100 积分是什么概念？够你把一个想法从骨架跑到能给别人看，中间推翻重来好几次，而不用先掏钱。</p>
+<p>这里有个设计上的小心思：<strong>注册礼是一次性的，签到是每天的，邀请是关系型的。</strong></p>
+<p>一次性积分让你敢开始；每日 100 让你愿意每天回来推进一步；邀请积分则在提醒你——OPC 是一个人的公司，但不是一个人的孤岛。你需要一个能一起讨论定价、互相试用产品的同路人。</p>
+<p>所以我们把邀请写成“拉一个同路人”，而不是“拉一个新用户”。</p>
+<blockquote><p>积分可用于平台内的 AI 能力调用与应用生成消耗，具体额度与有效期以站内积分规则为准。</p></blockquote>
+<hr class="rule">
+<h2>七、正在发生的 OPC</h2>
+<p>不说“月入十万”，说三个具体的场景。</p>
+<p><strong>其一，一个人的资源站。</strong><br>星图汇就是现成的例子：地图资源、会员体系、积分包、付费下载，全栈能力一个人维护。卖的不是“一张图”，是“随时能取用的图库”。</p>
+<p><strong>其二，一个人的内容工作室。</strong><br>过去接一篇品牌稿，要写、要配图、要做落地页、要统计转化。现在把选题丢进工作台，生成图文与 H5 落地页，本地改完直接发布，收款链接挂在页面末尾。一个人，接的是一整个 campaign 的活。</p>
+<p><strong>其三，一个人的小店。</strong><br>商家不需要懂代码，需要的是“把店里的琐事自动化”。预约、报价、会员登记、活动页，用一句需求生成，本地调试，发布上线，支付宝收款。省下的是一个兼职运营的钱。</p>
+<p>它也不只服务一个人。在民生数字化场景里，智能交通底座业务已经用 Builder 跑通报告产出，近期将落地沈阳、南京、上海三个项目——<strong>同一套能力，向下能托住个体，向上能承接企业交付。</strong></p>
+<hr class="rule">
+<h2>八、上手只要四步</h2>
+<p>如果你今天就想开始，路径是这样的：</p>
+<ol><li><strong>下载桌面版，注册账号</strong>——2000 积分自动到账。</li><li><strong>说一句需求，先看计划</strong>——比如“做一个宠物寄养预约页，能选日期、能留联系方式”。工作台会先拆出页面、数据、交互、支付四类要素，你改计划，比改代码便宜得多。</li><li><strong>在本地改到满意</strong>——生成物落在你自己的目录里，实时预览，不满意继续对话，不用重开项目。</li><li><strong>发布，按需接上收款</strong>——选一个端上线；需要收钱就开一个 Vibe Pay 商品，或把技能挂到 Skill Pay 上售卖。</li></ol>
+<p>第一版不需要完美。OPC 的核心不是一次做对，是<strong>用最低的成本，把想法推到能被真实用户看见的地方</strong>。</p>
+<hr class="rule">
+<h2>九、写在最后</h2>
+<p>一人公司这个词，容易被讲成鸡汤。</p>
+<p>但它真正的含义很朴素：<strong>你不再需要用“招人”来解决能力缺口，而是用“工具链”来解决。</strong></p>
+<p>当技能可以沉淀、连接器可以授权、专家可以分工、应用可以发到五个端、收款由服务端兜底——一个人能做的边界，就不再由他会的技能决定，而由他敢不敢开始决定。</p>
+<p>12 月，注册就送 2000 积分。够你把第一个想法，推得比“想法”远一点。</p>
+<p><strong>这个月，先让你的应用能被打开。下个月，再让它能被付款。</strong></p>
+<hr class="rule">
+<p><em>WeaveFox Builder 桌面版｜一站式 AI 应用工作台</em></p>
+<p><em>生成 → 调试 → 发布 → 变现，一个人跑完全链路。</em></p>
+<hr class="rule">
+<hr class="rule">
+<h2>想试试？现在注册就有 2000 积分</h2>
+<p>如果你也想把想法做成能看、能用、能收钱的应用：</p>
+<ul><li><strong>下载</strong>：<a href="https://www.weavefox.cn/builder" target="_blank" rel="noopener">weavefox.cn/builder</a>，获取 WeaveFox Builder 桌面端</li><li><strong>新用户注册</strong>：送 <strong>2000 积分</strong>，够把第一个应用从 0 推到第一版</li><li><strong>免费使用 DeepSeek</strong>：内置 DeepSeek 模型，注册即可用，不额外付费</li><li><strong>邀请好友</strong>：双方都能再得积分，邀请越多，能试的越多</li></ul>
+<p>不用买服务器、不用备案、不用先学代码。打开官网，注册，然后说一句你想做什么。</p>
+<p><strong>关键词</strong>：WeaveFox Builder · AI 付 · OPC · 一人公司 · AI 应用变现</p>
+<p><strong>一句话</strong>：WeaveFox Builder，让 OPC 用 AI 付把想法变成收入。</p>
+<hr class="rule">
+    </article>
+    <div class="footer">
+      <span>WeaveFox Builder 桌面版 · 一站式 AI 应用工作台</span>
+      <span>积分规则以站内为准</span>
+    </div>
+  </main>
+</body>
+</html>

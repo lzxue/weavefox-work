@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2000 积分等于 2000 万 token｜WeaveFox Builder</title>
+<style>
+  :root{
+    --paper:#fbf8f3; --ink:#16181d; --ink-2:#4a4f59; --muted:#8b8f98;
+    --accent:#c8452d; --accent-soft:#f6e7e2; --line:#e6dfd4; --card:#fffdf9;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Songti SC","Noto Serif SC",Georgia,"PingFang SC","Microsoft YaHei",serif;
+    -webkit-font-smoothing:antialiased; line-height:1.9;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:0 24px 96px}
+  .topbar{
+    max-width:760px; margin:0 auto; padding:20px 24px 0;
+    display:flex; justify-content:space-between; align-items:center;
+    font-family:-apple-system,"PingFang SC",sans-serif; font-size:12px;
+    letter-spacing:.14em; color:var(--muted); text-transform:uppercase;
+  }
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block;margin-right:8px}
+  .hero{padding:52px 0 32px; border-bottom:1px solid var(--line)}
+  .kicker{
+    font-family:-apple-system,"PingFang SC",sans-serif; font-size:12px;
+    letter-spacing:.2em; color:var(--accent); margin-bottom:18px;
+  }
+  .hero h1{
+    font-size:clamp(30px,5.2vw,46px); line-height:1.28; margin:0 0 18px;
+    letter-spacing:-.01em; font-weight:700;
+  }
+  .hero h1 .em{color:var(--accent)}
+  .lede{
+    font-size:16.5px; color:var(--ink-2); margin:0; max-width:680px;
+    font-family:-apple-system,"PingFang SC",sans-serif; line-height:1.8;
+  }
+  .stats{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:36px;
+    font-family:-apple-system,"PingFang SC",sans-serif;
+  }
+  .stat{
+    background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:18px 16px; text-align:center;
+  }
+  .stat .num{font-size:28px; font-weight:700; color:var(--accent); letter-spacing:-.02em; font-variant-numeric:tabular-nums}
+  .stat .unit{font-size:12px; color:var(--ink-2); margin-top:2px}
+  .stat .cap{font-size:11px; color:var(--muted); margin-top:6px; letter-spacing:.04em}
+  .article{padding-top:34px}
+  .article h1{display:none}
+  .article h2{
+    font-size:25px; line-height:1.45; margin:56px 0 20px; letter-spacing:-.01em;
+    position:relative; padding-top:22px;
+  }
+  .article h2::before{
+    content:""; position:absolute; top:0; left:0; width:34px; height:3px;
+    background:var(--accent); border-radius:2px;
+  }
+  .article h3{font-size:20px; margin:36px 0 12px}
+  .article p{margin:0 0 22px; font-size:17px}
+  .article strong{font-weight:700; background:linear-gradient(transparent 62%, var(--accent-soft) 62%); padding:0 2px}
+  .article em{font-style:normal; color:var(--ink-2)}
+  .article code{
+    font-family:"SF Mono",Menlo,Consolas,monospace; font-size:.88em;
+    background:#f0ebe2; padding:2px 6px; border-radius:5px;
+  }
+  .article ul,.article ol{margin:0 0 24px; padding-left:22px}
+  .article li{margin-bottom:9px; font-size:17px}
+  blockquote{
+    margin:30px 0; padding:20px 24px; background:var(--card);
+    border-left:3px solid var(--accent); border-radius:0 10px 10px 0;
+  }
+  blockquote p{margin:0; font-size:15.5px; color:var(--ink-2)}
+  .rule{border:0; border-top:1px solid var(--line); margin:44px 0}
+  .table-wrap{overflow-x:auto; margin:26px 0 30px; border:1px solid var(--line); border-radius:12px}
+  table{width:100%; border-collapse:collapse; font-family:-apple-system,"PingFang SC",sans-serif; font-size:14px; background:var(--card)}
+  th{background:#f4eee4; text-align:left; padding:12px 14px; font-weight:600; color:var(--ink); white-space:nowrap}
+  td{padding:12px 14px; border-top:1px solid var(--line); color:var(--ink-2); vertical-align:top}
+  .footer{
+    margin-top:64px; padding-top:24px; border-top:1px solid var(--line);
+    font-family:-apple-system,"PingFang SC",sans-serif; font-size:13px; color:var(--muted);
+    display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 18px 72px}
+    .hero{padding:36px 0 28px}
+    .article p,.article li{font-size:16px}
+    .stats{gap:8px}
+    .stat{padding:14px 8px; border-radius:11px}
+    .stat .num{font-size:22px}
+    .stat .cap{font-size:10px}
+  }
+.stat .num .small{font-size:.5em; margin-left:2px; vertical-align:baseline}
+</style>
+</head>
+<body>
+  <div class="topbar"><span><span class="dot"></span>WeaveFox Builder</span><span>2026 / 12 宣发</span></div>
+  <main class="wrap">
+        <header class="hero">
+      <div class="kicker">积分预算 · OPC</div>
+      <h1>2000 积分，等于 <span class="em">2000 万 token</span>：<br>一个人到底能做几个应用？</h1>
+      <p class="lede">WeaveFox Builder 桌面版：先算清 token，再决定做网页、小工具，还是能收款的应用。</p>
+      <div class="stats">
+        <div class="stat"><div class="num">2000</div><div class="unit">积分</div><div class="cap">新用户注册</div></div>
+        <div class="stat"><div class="num">2000<span class="small">万</span></div><div class="unit">token</div><div class="cap">约合试错预算</div></div>
+        <div class="stat"><div class="num">5100</div><div class="unit">积分</div><div class="cap">12 月满勤签到后</div></div>
+      </div>
+    </header>
+    <article class="article">
+<hr class="rule">
+<h2>一、先别问“能生成几个网页”</h2>
+<p>12 月活动开始后，最多人问的一个问题是：</p>
+<p>“2000 积分，能生成几个网页？”</p>
+<p>这个问题听起来很实际，但它问错了。</p>
+<p>因为积分不是按“网页”扣的，也不是按“小程序”扣的。它按模型实际读写的 token 扣：你描述需求、模型读代码、改页面、看报错、再改一版，每一步都在消耗 token。</p>
+<p>所以同样是“一个网页”，只做静态展示，和做登录、数据库、支付联调，消耗可能差十倍。</p>
+<p>按这次活动的口径：<strong>2000 积分 ≈ 2000 万 token，1 积分 ≈ 1 万 token。</strong></p>
+<p>先把这个换算记住，后面的账才算得清。</p>
+<hr class="rule">
+<h2>二、token 不是字数，是“模型的工作量”</h2>
+<p>不用把它想得太技术。</p>
+<p>你可以把 token 理解成模型的工作量单位：读一段需求要 token，写一段代码要 token，回头检查一遍报错也要 token。</p>
+<p>一次应用生成，通常包含四段：</p>
+<ol><li>需求澄清：把一句话拆成页面、数据、交互、支付；</li><li>首版生成：写出页面和逻辑；</li><li>预览调试：改布局、修报错、补状态；</li><li>返工：方向不对、加功能、换交互。</li></ol>
+<p>真正拉开差距的是第 4 段。</p>
+<p>一个静态页可能 3 轮就结束；一个收款应用，光支付回调、订单查询、权益校验，就可能来来回回十几轮。</p>
+<hr class="rule">
+<h2>三、2000 万 token 的预算表</h2>
+<p>下面按“含 2–4 轮修改”估算，不含生图、长文档阅读和推倒重做。</p>
+<div class="table-wrap"><table><thead><tr><th>类型</th><th>单个约消耗</th><th>理论可做</th><th>现实更可能</th></tr></thead><tbody><tr><td>轻量网页（1–2 页、展示/表单）</td><td>20–50 万 token</td><td>40–100 个</td><td>25–80 个</td></tr><tr><td>标准网页应用（3–5 页 + 数据/登录）</td><td>100–200 万 token</td><td>10–20 个</td><td>6–16 个</td></tr><tr><td>小工具（单点功能）</td><td>40–100 万 token</td><td>20–50 个</td><td>12–40 个</td></tr><tr><td>小程序（完整可上架）</td><td>150–300 万 token</td><td>6–13 个</td><td>4–10 个</td></tr><tr><td>收款应用（Vibe Pay + 订单/权益 + 联调）</td><td>400–800 万 token</td><td>2–5 个</td><td>2–4 个</td></tr><tr><td>完整商业应用（登录+数据库+支付+后台+多端）</td><td>800–1500 万 token</td><td>1–2 个</td><td>1 个左右</td></tr></tbody></table></div>
+<p>这张表最值得看的不是“数量”，是两列之间的差距。</p>
+<p>理论值假设你一次做对；现实值把返工算进去了。<strong>做应用不是打印文件，返工才是常态。</strong></p>
+<hr class="rule">
+<h2>四、四类应用，贵在哪里</h2>
+<h3>网页：贵在“能不能用”，不是“能不能看”</h3>
+<p>一个静态展示页，可能几十万 token 就够：标题、图片、几个按钮，改两轮就能发。</p>
+<p>但只要加上登录、数据保存、列表筛选、权限，token 就会进入百万级。因为每加一个状态，就多一组要测的路径。</p>
+<p>所以“能看的网页”和“能用的网页”，不是一个价格。</p>
+<h3>小工具：便宜在边界清楚</h3>
+<p>计算器、生成器、查询工具，功能单一，页面也少，通常 40–100 万 token 就能做得比较完整。</p>
+<p>小工具适合拿来试需求：先看有没有人愿意用，再决定要不要加登录、历史和付费。</p>
+<h3>小程序：贵在适配和返工</h3>
+<p>小程序不是把网页缩小就行。页面适配、导航、授权、预览、审核修改，都要额外花 token。</p>
+<p>一个能上架的小程序，通常按 150–300 万 token 估。如果还要接支付、做多端同步，往上再加。</p>
+<h3>收款应用：贵在联调</h3>
+<p>这是最容易被低估的一类。</p>
+<p>商品怎么建、价格怎么配、支付怎么拉起、用户付完怎么回来、订单状态怎么查、权益什么时候放行——每一步都要真实跑一遍。</p>
+<p>按 400–800 万 token 估，比较稳妥。<strong>如果你的目标是“能收钱”，不要按静态网页的预算来做。</strong></p>
+<hr class="rule">
+<h2>五、2000 积分怎么分配</h2>
+<h3>方案 A：先验证一个想法</h3>
+<ul><li>1 个轻量网页：约 30 万 token</li><li>1 个小工具：约 80 万 token</li><li>留 500 万 token 做修改</li><li>剩余留给下一次尝试</li></ul>
+<p>适合还没想清楚方向的人。先让三个朋友点开、用一次，比做三个月规划有用。</p>
+<h3>方案 B：做一个能收款的第一版</h3>
+<ul><li>1 个收款应用：约 500–800 万 token</li><li>2 个配套页面：约 200 万 token</li><li>留 30%–50% 做支付联调和返工</li></ul>
+<p>这是最推荐的分配。<strong>2000 万 token 够你把一个收款闭环跑通，但不适合同时开五个坑。</strong></p>
+<h3>方案 C：多做几个，找感觉</h3>
+<ul><li>3–4 个轻量网页：约 150 万 token</li><li>2–3 个小工具：约 250 万 token</li><li>1 个小程序：约 200 万 token</li><li>留一半预算做迭代</li></ul>
+<p>适合已经有明确选题、只想快速试不同表达的人。</p>
+<hr class="rule">
+<h2>六、12 月满勤，预算是 5100 万 token</h2>
+<p>按活动规则：</p>
+<ul><li>注册 2000 积分</li><li>12 月满勤签到 3100 积分</li><li>合计 5100 积分 ≈ 5100 万 token</li></ul>
+<p>再邀请 5 位朋友，双方各得 200 积分，还能再加 1000 积分。</p>
+<p>但我不建议你把 5100 万 token 全部按“理论最大值”花掉。</p>
+<p>更稳的分配是：</p>
+<ul><li>1 个主产品：收款应用或小程序，占 40%；</li><li>2–3 个试验品：轻量网页或小工具，占 20%；</li><li>40% 留给返工、联调和上线后的修改。</li></ul>
+<p><strong>积分不是“生成次数”，是“试错预算”。</strong> 真正决定你能做多少的，不是预算表，是你准备改几轮。</p>
+<hr class="rule">
+<h2>七、三个省 token 的习惯</h2>
+<ol><li><strong>先出计划，再生成。</strong> 让 AI 先把页面、数据、交互、支付拆清楚，确认后再动手。改计划比改代码便宜。</li><li><strong>一次只改一个目标。</strong> 不要在同一轮里又改布局、又加登录、又接支付。上下文越长，token 越贵，问题也越难定位。</li><li><strong>把联调留到最后。</strong> 页面能看了，再做支付。不要在页面还没稳定时反复测支付回调。</li></ol>
+<hr class="rule">
+<h2>八、写在最后</h2>
+<p>“2000 积分能生成几个网页”，这个问题没有标准答案。</p>
+<p>因为你不是在买“网页”，你是在买“把想法试出来的次数”。</p>
+<p>2000 万 token，够你做 2–4 个收款应用的第一版，或者 10 个左右的标准网页应用；如果只是验证想法，能做出几十个轻量页面。</p>
+<p>但真正重要的不是数量，是<strong>你有没有把其中一个，推到“别人愿意打开、愿意付款”的那一步</strong>。</p>
+<p><strong>先让应用能被打开，再让它能被付款。</strong></p>
+<hr class="rule">
+<p><em>WeaveFox Builder 桌面版｜一站式 AI 应用工作台</em></p>
+<p><em>生成 → 调试 → 发布 → 变现，一个人跑完全链路。</em></p>
+<hr class="rule">
+<hr class="rule">
+<h2>想试试？现在注册就有 2000 积分</h2>
+<p>如果你也想把想法做成能看、能用、能收钱的应用：</p>
+<ul><li><strong>下载</strong>：<a href="https://www.weavefox.cn/builder" target="_blank" rel="noopener">weavefox.cn/builder</a>，获取 WeaveFox Builder 桌面端</li><li><strong>新用户注册</strong>：送 <strong>2000 积分</strong>，够把第一个应用从 0 推到第一版</li><li><strong>免费使用 DeepSeek</strong>：内置 DeepSeek 模型，注册即可用，不额外付费</li><li><strong>邀请好友</strong>：双方都能再得积分，邀请越多，能试的越多</li></ul>
+<p>不用买服务器、不用备案、不用先学代码。打开官网，注册，然后说一句你想做什么。</p>
+<p><strong>关键词</strong>：WeaveFox Builder · AI 付 · OPC · 积分预算 · 一人公司</p>
+<p><strong>一句话</strong>：2000 积分不是 2000 次生成，是 2000 万 token 的试错预算。</p>
+<hr class="rule">
+    </article>
+    <div class="footer">
+      <span>WeaveFox Builder 桌面版 · 一站式 AI 应用工作台</span>
+      <span>数量为估算 · 以站内实际消耗为准</span>
+    </div>
+  </main>
+</body>
+</html>

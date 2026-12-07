@@ -1,0 +1,10 @@
+# 构建产物，由 GitHub Actions 生成
+dist/
+
+# macOS
+.DS_Store
+
+# 本地环境变量与凭证
+.env
+.weavefox.env
+*.local
