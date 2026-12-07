@@ -1,0 +1,34 @@
+AGENTS.md
+  h_1357120dc84966 1-87
+README.md
+  h_1357120dc84966 10-12,14-27,30-37,94-108
+build.py
+  h_1357120dc84966 14,21-25,33,36,96-160,291,366,534-604,643,660,663-672
+content/articles/_template.md
+  h_1357120dc84966 1-46
+scripts/article_spec.py
+  h_1357120dc84966 1-133
+scripts/check_articles.py
+  h_1357120dc84966 1-69
+scripts/mdrender.py
+  h_1357120dc84966 1-252
+scripts/new_article.py
+  h_1357120dc84966 1-80
+scripts/publish.sh
+  h_1357120dc84966 1-41
+scripts/publish_weavefox.py
+  h_1357120dc84966 1-89
+src/article.css
+  h_1357120dc84966 1-120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a81fb0b7081748de06dfb2e0b648196766cbb2ea",
+  "prompts": {},
+  "humans": {
+    "h_1357120dc84966": {
+      "author": "象数 <zhengxue.lzx@antgroup.com>"
+    }
+  }
+}
