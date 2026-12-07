@@ -1,0 +1,14 @@
+README.md
+  h_1357120dc84966 115-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "51bb2f73664f3a0bf3c45b7bbff16854a809ab2c",
+  "prompts": {},
+  "humans": {
+    "h_1357120dc84966": {
+      "author": "象数 <zhengxue.lzx@antgroup.com>"
+    }
+  }
+}
