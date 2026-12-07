@@ -11,12 +11,18 @@ src/  ->  dist/
 import json
 import re
 import shutil
+import sys
 from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "src"
 DIST = ROOT / "dist"
+MD_DIR = ROOT / "content" / "articles"
+
+sys.path.insert(0, str(ROOT / "scripts"))
+import article_spec  # noqa: E402
+import mdrender  # noqa: E402
 
 SITE_URL = "https://weavefox.work"
 SITE_NAME = "WeaveFox Builder"
@@ -24,9 +30,10 @@ BUILDER_URL = "https://www.weavefox.cn/builder?utm_source=weavefox.work&utm_medi
 OFFICIAL_URL = "https://www.weavefox.cn/"
 TODAY = "2026-12-07"
 
-ARTICLES = [
+LEGACY_ARTICLES = [
     {
         "slug": "one-person-company",
+        "pin": True,
         "file": "one-person-company.html",
         "tag": "OPC · 变现",
         "title": "一个人，一家公司：12 月，把想法做成能收钱的应用",
@@ -85,6 +92,71 @@ FAQ = [
     ("完全没有产品经验，能做出什么？",
      "建议从一个动作就能用完的东西起步：打卡记录、计算器、测试小游戏、小红书小工具。先做出来，再考虑加功能和收费。"),
 ]
+
+# Markdown 文章里的站内图片相对文章页位置补前缀
+IMG_PREFIX = "../../"
+
+
+def load_md_articles():
+    """读取 content/articles/*.md，校验通过后转成与手写文章一致的结构。
+
+    以 _ 开头的文件（如 _template.md）视为模板，不参与构建。
+    """
+    items = []
+    if not MD_DIR.exists():
+        return items
+
+    known = {a["slug"] for a in LEGACY_ARTICLES}
+    for path in sorted(MD_DIR.glob("*.md")):
+        if path.name.startswith("_"):
+            continue
+
+        meta, body = article_spec.parse(path.read_text(encoding="utf-8"))
+        errors, warnings = article_spec.check(
+            meta, body, slug_dir=path.parent / str(meta.get("slug") or ""), known_slugs=known
+        )
+        for w in warnings:
+            print("  warn  %s：%s" % (path.name, w))
+        if errors:
+            raise SystemExit(
+                "文章校验失败：%s\n  - %s" % (path.name, "\n  - ".join(errors))
+            )
+        if meta.get("draft") is True:
+            print("  skip  草稿：%s" % path.name)
+            continue
+
+        slug = str(meta["slug"])
+        known.add(slug)
+        title = str(meta["title"])
+        summary = str(meta["summary"])
+        items.append({
+            "slug": slug,
+            "file": None,
+            "md": path,
+            "tag": str(meta["tag"]),
+            "title": title,
+            "seo_title": str(meta.get("seo_title") or title + "｜WeaveFox Builder"),
+            "desc": summary,
+            "card": str(meta.get("card") or summary),
+            "date": str(meta["date"]),
+            "image": str(meta.get("cover") or "/assets/xhs/cover.png"),
+            "kicker": str(meta.get("kicker") or meta["tag"]),
+            "lede": str(meta.get("lede") or summary),
+            "body": body,
+        })
+    return items
+
+
+def all_articles():
+    """手写文章 + Markdown 文章，按发布时间倒序，置顶文章排最前。"""
+    items = list(LEGACY_ARTICLES) + MD_ARTICLES
+    items.sort(key=lambda a: a["date"], reverse=True)
+    pinned = [a for a in items if a.get("pin")]
+    return pinned + [a for a in items if not a.get("pin")]
+
+
+MD_ARTICLES = load_md_articles()
+ARTICLES = all_articles()
 
 
 def nav(base: str) -> str:
@@ -216,7 +288,7 @@ def landing_html() -> str:
       <p class="lede">不用买服务器、不用备案、不用先学代码。在桌面端说一句你想做什么，它给出计划、生成应用、本地预览，再一键发布；需要收钱时接上支付宝，就能开始卖。</p>
       <div class="cta-row">
         <a class="btn primary" href="{BUILDER_URL}" target="_blank" rel="noopener">下载 WeaveFox Builder</a>
-        <a class="btn ghost" href="articles/">先看 4 篇实战文章</a>
+        <a class="btn ghost" href="articles/">先看 {len(ARTICLES)} 篇实战文章</a>
       </div>
       <ul class="stats">
         <li><b>1.5 万+</b><span>已上线应用</span></li>
@@ -291,7 +363,7 @@ def landing_html() -> str:
 
   <section id="articles">
     <div class="wrap">
-      <h2>四篇实战文章</h2>
+      <h2>{len(ARTICLES)} 篇实战文章</h2>
       <p class="sub">从成本、积分到具体做法，把「能不能做成」拆开讲。</p>
       <div class="posts">
 {posts}
@@ -459,6 +531,77 @@ def transform_article(meta: dict) -> str:
     return h
 
 
+def render_md_article(meta: dict) -> str:
+    """Markdown 文章渲染成完整页面：模板负责版式和 SEO，作者只管写正文。"""
+    slug = meta["slug"]
+    canonical = f"{SITE_URL}/articles/{slug}/"
+
+    # images/xxx.png -> assets/articles/<slug>/xxx.png，再由渲染器补 ../../ 前缀
+    body = meta["body"].replace(
+        "](images/", "](assets/articles/%s/" % slug
+    )
+    body_html = mdrender.render(body, img_prefix=IMG_PREFIX)
+
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": meta["title"],
+        "description": meta["desc"],
+        "inLanguage": "zh-CN",
+        "datePublished": meta["date"],
+        "dateModified": meta["date"],
+        "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
+        "image": [SITE_URL + meta["image"]],
+        "author": {"@type": "Organization", "name": "WeaveFox Builder", "url": OFFICIAL_URL},
+        "publisher": {"@type": "Organization", "name": "WeaveFox", "url": OFFICIAL_URL},
+    }
+    crumb = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "首页", "item": SITE_URL + "/"},
+            {"@type": "ListItem", "position": 2, "name": "文章", "item": SITE_URL + "/articles/"},
+            {"@type": "ListItem", "position": 3, "name": meta["title"], "item": canonical},
+        ],
+    }
+    head = page_head(meta["seo_title"], meta["desc"], canonical,
+                     og_type="article", image=meta["image"],
+                     extra=[jsonld(ld), jsonld(crumb)])
+
+    return f"""<!DOCTYPE html>
+<html lang="zh-CN">
+{head}  <link rel="stylesheet" href="../../assets/chrome.css">
+  <link rel="stylesheet" href="../../assets/article.css">
+</head>
+<body>
+{nav("../../")}
+<main class="wrap">
+  <header class="hero">
+    <div class="kicker">{escape(meta["kicker"])}</div>
+    <h1>{escape(meta["title"])}</h1>
+    <p class="lede">{escape(meta["lede"])}</p>
+  </header>
+  <article class="article">
+<hr class="rule">
+{body_html}
+  </article>
+  <div class="article-cta">
+    <h2>12 月注册，送 2000 积分</h2>
+    <ul>
+      <li>新用户注册送 <strong>2000 积分</strong></li>
+      <li>邀请好友，双方各得 <strong>200 积分</strong></li>
+      <li>每日签到得 <strong>100 积分</strong></li>
+      <li>内置 DeepSeek 模型，注册即可使用</li>
+    </ul>
+    <a class="btn" href="{BUILDER_URL}" target="_blank" rel="noopener">下载 WeaveFox Builder</a>
+  </div>
+</main>
+{footer("../../")}
+</body>
+</html>
+"""
+
+
 LEGACY = {
     "01-one-person-company": "one-person-company",
     "02-zero-threshold": "zero-threshold",
@@ -497,6 +640,7 @@ def main():
 
     # 静态资源
     shutil.copy2(SRC / "chrome.css", DIST / "assets" / "chrome.css")
+    shutil.copy2(SRC / "article.css", DIST / "assets" / "article.css")
     (DIST / "assets" / "site.css").write_text(
         (SRC / "chrome.css").read_text(encoding="utf-8") + "\n\n" +
         (SRC / "landing.css").read_text(encoding="utf-8"),
@@ -513,8 +657,18 @@ def main():
     for a in ARTICLES:
         d = DIST / "articles" / a["slug"]
         d.mkdir(parents=True, exist_ok=True)
-        html = transform_article(a)
+        html = render_md_article(a) if a.get("md") else transform_article(a)
         (d / "index.html").write_text(html, encoding="utf-8")
+
+        # Markdown 文章的配图：content/articles/<slug>/images/* -> assets/articles/<slug>/
+        if a.get("md"):
+            src_img = MD_DIR / a["slug"] / "images"
+            if src_img.exists():
+                dst_img = DIST / "assets" / "articles" / a["slug"]
+                dst_img.mkdir(parents=True, exist_ok=True)
+                for p in src_img.glob("*"):
+                    if p.is_file() and not p.name.startswith("."):
+                        shutil.copy2(p, dst_img / p.name)
 
     # SEO 辅助文件
     (DIST / "sitemap.xml").write_text(sitemap_xml(), encoding="utf-8")

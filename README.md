@@ -7,15 +7,33 @@ WeaveFox Builder 的引流 SEO 站点，线上地址计划为 **https://weavefox
 ## 结构
 
 ```
+content/articles/          ← 新文章写在这里（Markdown，见 AGENTS.md）
+  _template.md             模板，不参与构建
+  <slug>/images/           该文章的配图
 src/
-  chrome.css             全站共享：顶部导航、页脚
-  landing.css            首页 / 列表页 / 404 样式
-  assets/xhs/            文章配图（7 张官方界面截图，1400px 宽）
-  articles/*.html        4 篇文章源文件（自包含样式）
-build.py                 构建脚本：src/ -> dist/
-dist/                    构建产物（不提交）
-.github/workflows/       GitHub Pages 部署
+  chrome.css               全站共享：顶部导航、页脚
+  landing.css              首页 / 列表页 / 404 样式
+  article.css              Markdown 文章页样式
+  assets/xhs/              手写文章的配图
+  articles/*.html          最早 4 篇手写文章（锁定，保持原样）
+scripts/
+  mdrender.py              Markdown → HTML（零依赖）
+  article_spec.py          frontmatter 契约与校验规则
+  new_article.py           生成文章骨架
+  check_articles.py        文章自检
+  publish_weavefox.py      发布到 WeaveFox 文章接口
+  publish.sh               自检 + 构建 + 提交 + 推送
+build.py                   构建脚本：src/ + content/ -> dist/
+dist/                      构建产物（不提交）
 ```
+
+## 两种文章来源
+
+- **Markdown（推荐给 agent）**：`content/articles/<slug>.md`，构建时套模板生成页面
+- **手写 HTML**：`src/articles/*.html`，最早 4 篇，结构特殊，保持不变
+
+两者在首页、文章列表和 sitemap 里是同一份数据源，按 `date` 倒序排列，
+`pin: True` 的文章置顶。新增文章只需放 Markdown，不用改 `build.py`。
 
 ## 本地构建
 
@@ -73,8 +91,21 @@ Cloudflare Pages 会自动读取；GitHub Pages 不支持该文件，访问旧�
 
 ## 内容维护
 
-改文章：编辑 `src/articles/*.html`，同步更新 `build.py` 里 `ARTICLES` 的标题、摘要、日期。
-加文章：在 `src/articles/` 放文件，在 `ARTICLES` 里加一条，重新构建即可，sitemap 会自动生成。
+**新增文章（推荐，给 agent 用）**
+
+```bash
+python3 scripts/new_article.py read-time --title "标题"
+# 写正文，配图放 content/articles/read-time/images/
+python3 scripts/check_articles.py     # 自检
+python3 build.py                      # 构建
+bash scripts/publish.sh "content: 新增 read-time" --yes
+```
+
+frontmatter 字段、可用语法和硬性规则见 `AGENTS.md`。
+
+**改手写文章**
+
+编辑 `src/articles/*.html`，同步更新 `build.py` 里 `LEGACY_ARTICLES` 的标题、摘要、日期。
 
 ## 发布前需确认的口径
 
