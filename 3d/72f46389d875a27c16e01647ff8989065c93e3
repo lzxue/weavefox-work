@@ -1,0 +1,36 @@
+.github/workflows/pages.yml
+  h_1357120dc84966 63
+content/articles/ai-shengxia-shijian-qu-na.md
+  h_1357120dc84966 1-80
+content/articles/builder-tiaoshi-3-dongzuo.md
+  h_1357120dc84966 1-86
+content/articles/fabu-hou-di-yi-zhou.md
+  h_1357120dc84966 1-73
+content/articles/jianzhan-diyi-nian-chengben.md
+  h_1357120dc84966 1-73
+content/articles/meiyou-yingye-zhizhao-jiedan.md
+  h_1357120dc84966 1-73
+content/articles/miaowu-vs-builder-yuanxing.md
+  h_1357120dc84966 1-82
+content/articles/shengcun-xian-30tian.md
+  h_1357120dc84966 1-87
+content/articles/shoukuan-qian-3-jian-shi.md
+  h_1357120dc84966 1-79
+content/articles/wending-shouru-vs-yicixing.md
+  h_1357120dc84966 1-92
+content/articles/yonghu-fankui-biao.md
+  h_1357120dc84966 1-72
+scripts/indexnow.py
+  h_1357120dc84966 41-53,108-109,116,118,124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3d72f46389d875a27c16e01647ff8989065c93e3",
+  "prompts": {},
+  "humans": {
+    "h_1357120dc84966": {
+      "author": "象数 <zhengxue.lzx@antgroup.com>"
+    }
+  }
+}
