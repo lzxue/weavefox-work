@@ -1,0 +1,37 @@
+content/articles/ai-yingyong-di-er-ci-xiu.md
+  s_f0cef233be3b48::t_bdc0276493e4e9 1-123
+content/articles/ai-yingyong-yao-bu-yao-denglu.md
+  s_f0cef233be3b48::t_b02fa7c3c532e7 1-101
+content/articles/biao-ge-bian-xiao-gongju.md
+  s_f0cef233be3b48::t_c508922508a927 1-122
+content/articles/ditu-xiao-gongju-4-bianjie.md
+  s_f0cef233be3b48::t_732bfed733ffa9 1-109
+content/articles/kehu-zizhu-chaxun-ye.md
+  s_f0cef233be3b48::t_9747b6f2030ac8 1-126
+content/articles/neibu-gongju-3-jian.md
+  s_f0cef233be3b48::t_c6fb1f7bac380b 1-105
+content/articles/ocr-piaoju-zhengli.md
+  s_f0cef233be3b48::t_2c5c12d0a8c187 1-132
+content/articles/shangxian-qian-12-xiang-jiancha.md
+  s_f0cef233be3b48::t_97c8b153638fd6 1-113
+content/articles/xianxia-xiaodian-yuyue.md
+  s_f0cef233be3b48::t_47a47063503f01 1-120
+content/articles/xiao-chengxu-shangjia-zhunbei.md
+  s_f0cef233be3b48::t_b191fd59bb22f9 1-107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "82cee359af35ba48a45bf9e1fafbef159f46d18e",
+  "prompts": {},
+  "sessions": {
+    "s_f0cef233be3b48": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a253a5-ba3b-79f3-b7dd-4ed89ccb7ad3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "象数 <zhengxue.lzx@antgroup.com>"
+    }
+  }
+}
