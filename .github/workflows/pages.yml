@@ -56,3 +56,9 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy dist --project-name=weavefox-builder-12 --branch=main --commit-dirty=true
+      # 部署生效后再提交，失败不影响站点发布
+      - name: Notify IndexNow
+        continue-on-error: true
+        run: |
+          sleep 5
+          python3 scripts/indexnow.py

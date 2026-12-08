@@ -56,3 +56,25 @@
   .footer-inner{padding:32px 18px 20px; flex-direction:column; gap:20px}
   .footer-bottom{padding:0 18px 32px}
 }
+/* 文章页相关阅读：两种文章模板共用 */
+.related-reading{
+  margin-top:56px; padding-top:28px; border-top:1px solid #e6dfd4;
+}
+.related-reading h2{
+  margin:0 0 16px; font-size:16px; font-weight:800; color:#16181d; letter-spacing:-.01em;
+}
+.related-reading ul{
+  list-style:none; margin:0; padding:0;
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px;
+}
+.related-reading li{
+  border:1px solid #e6dfd4; border-radius:12px; padding:14px 16px; background:#fff;
+}
+.related-reading a{
+  display:block; font-size:14px; font-weight:600; line-height:1.55;
+  color:#16181d; text-decoration:none;
+}
+.related-reading a:hover{color:#c8452d}
+.related-reading span{
+  display:block; margin-top:8px; font-size:12px; color:#8b8f98;
+}

@@ -8,12 +8,14 @@ src/  ->  dist/
     python3 build.py
 """
 
+import datetime
 import json
 import re
 import shutil
 import sys
 from html import escape
 from pathlib import Path
+from xml.sax.saxutils import escape as xml_escape
 
 ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "src"
@@ -28,7 +30,15 @@ SITE_URL = "https://weavefox.work"
 SITE_NAME = "WeaveFox Builder"
 BUILDER_URL = "https://www.weavefox.cn/builder?utm_source=weavefox.work&utm_medium=referral&utm_campaign=seo"
 OFFICIAL_URL = "https://www.weavefox.cn/"
-TODAY = "2026-12-07"
+
+# 构建日期按北京时间计算，避免 CI 的 UTC 时区把日期推前一天
+BUILD_DATE = datetime.datetime.now(
+    datetime.timezone(datetime.timedelta(hours=8))
+).date().isoformat()
+
+# IndexNow 校验文件：站点根目录会生成 <key>.txt，内容就是 key 本身。
+# 固定值，避免每次构建换 key 导致搜索引擎侧校验信息漂移。
+INDEXNOW_KEY = "8f3c1d9ab47e4c2f9d6a1b5e0c3f7a2d"
 
 LEGACY_ARTICLES = [
     {
@@ -195,6 +205,32 @@ def jsonld(obj) -> str:
             + "</script>")
 
 
+def related_articles(article, limit=3):
+    """挑相关阅读：同标签优先，其余按发布日期从新到旧。"""
+    others = [a for a in ARTICLES if a["slug"] != article["slug"]]
+    others.sort(key=lambda a: (a.get("tag") == article.get("tag"), str(a.get("date") or "")),
+                reverse=True)
+    return others[:limit]
+
+
+def related_html(article, base=""):
+    items = related_articles(article)
+    if not items:
+        return ""
+    links = "\n".join(
+        f'      <li><a href="{base}articles/{a["slug"]}/">{escape(a["title"])}</a>'
+        f'<span>{escape(a["tag"])}</span></li>'
+        for a in items
+    )
+    return f"""  <aside class="related-reading">
+    <h2>相关阅读</h2>
+    <ul>
+{links}
+    </ul>
+  </aside>
+"""
+
+
 def page_head(title, desc, canonical, og_type="website", image="/assets/xhs/cover.png", extra=None):
     img = SITE_URL + image
     blocks = [
@@ -203,6 +239,7 @@ def page_head(title, desc, canonical, og_type="website", image="/assets/xhs/cove
         f"<title>{escape(title)}</title>",
         f'<meta name="description" content="{escape(desc, quote=True)}">',
         f'<link rel="canonical" href="{canonical}">',
+        f'<link rel="alternate" type="application/rss+xml" title="{SITE_NAME} 文章" href="{SITE_URL}/feed.xml">',
         '<meta name="robots" content="index,follow,max-image-preview:large">',
         '<meta name="theme-color" content="#fbf8f3">',
         '<meta name="author" content="WeaveFox Builder">',
@@ -508,6 +545,7 @@ def transform_article(meta: dict) -> str:
 
     # 导航与页脚
     h = re.sub(r"(<body[^>]*>)", r"\1\n" + nav("../../").replace("\\", "\\\\"), h, count=1)
+    h = h.replace("</article>", "</article>\n" + related_html(meta, "../../"), 1)
     h = h.replace("</body>", footer("../../") + "\n</body>", 1)
 
     return h
@@ -567,7 +605,7 @@ def render_md_article(meta: dict) -> str:
 <hr class="rule">
 {body_html}
   </article>
-  <div class="article-cta">
+{related_html(meta, "../../")}  <div class="article-cta">
     <h2>12 月注册，送 2000 积分</h2>
     <ul>
       <li>新用户注册送 <strong>2000 积分</strong></li>
@@ -601,17 +639,121 @@ def redirects_txt() -> str:
     return "\n".join(lines) + "\n"
 
 
+def latest_article_date() -> str:
+    """站点内容的最后变更日期：取最新文章的发布日期。"""
+    dates = [str(a.get("date")) for a in ARTICLES if a.get("date")]
+    return max(dates) if dates else BUILD_DATE
+
+
 def sitemap_xml() -> str:
-    urls = [("", "1.0"), ("articles/", "0.9")]
-    urls += [(f"articles/{a['slug']}/", "0.8") for a in ARTICLES]
+    latest = latest_article_date()
+    urls = [("", "1.0", latest), ("articles/", "0.9", latest)]
+    urls += [(f"articles/{a['slug']}/", "0.8", str(a.get("date") or latest)) for a in ARTICLES]
     items = "\n".join(
-        f"  <url>\n    <loc>{SITE_URL}/{p}</loc>\n    <lastmod>{TODAY}</lastmod>\n"
+        f"  <url>\n    <loc>{SITE_URL}/{p}</loc>\n    <lastmod>{lastmod}</lastmod>\n"
         f"    <changefreq>weekly</changefreq>\n    <priority>{prio}</priority>\n  </url>"
-        for p, prio in urls
+        for p, prio, lastmod in urls
     )
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             f"{items}\n</urlset>\n")
+
+
+def robots_txt() -> str:
+    """显式放行主流搜索引擎与 AI 检索爬虫。
+
+    `User-agent: *` 已覆盖全部爬虫，这里单独列出是为了让 AI 爬虫的放行意图
+    在文件里可见，避免 Cloudflare 或后续改动误伤时难以排查。
+    """
+    ai_bots = [
+        "GPTBot", "OAI-SearchBot", "ChatGPT-User",
+        "ClaudeBot", "Claude-Web", "anthropic-ai",
+        "PerplexityBot", "Perplexity-User",
+        "Google-Extended", "Applebot-Extended",
+        "CCBot", "Bytespider", "Amazonbot",
+    ]
+    groups = "\n".join(f"User-agent: {bot}\nAllow: /\n" for bot in ai_bots)
+    return (
+        "User-agent: *\n"
+        "Allow: /\n\n"
+        "# AI 检索与助手爬虫：显式放行\n"
+        f"{groups}\n"
+        f"Sitemap: {SITE_URL}/sitemap.xml\n"
+    )
+
+
+def llms_txt() -> str:
+    """llms.txt：给 AI agent 的站点结构摘要。"""
+    latest = latest_article_date()
+    articles = "\n".join(
+        f"- [{a['title']}]({SITE_URL}/articles/{a['slug']}/): {a['desc']}（{a.get('date')}）"
+        for a in sorted(ARTICLES, key=lambda a: str(a.get("date") or ""), reverse=True)
+    )
+    return f"""# {SITE_NAME}
+
+> {SITE_NAME} 是桌面端 AI 应用工作台，用一句话把想法做成能发布、能收款的应用。
+> 本站是这个产品的实战内容站点，记录一个人用 AI 做应用、发布和收款的具体做法。
+
+内容特点：每篇文章带事实来源与日期，不做收益承诺、不预测排名。
+
+## 主要页面
+
+- [首页]({SITE_URL}/): 产品能力、三步流程、常见问题
+- [全部文章]({SITE_URL}/articles/): 文章索引
+- [下载 WeaveFox Builder]({BUILDER_URL}): 桌面端下载入口
+- [WeaveFox 官网]({OFFICIAL_URL}): 产品官网
+
+## 文章
+
+{articles}
+
+## 更新与索引
+
+- Sitemap: {SITE_URL}/sitemap.xml
+- RSS: {SITE_URL}/feed.xml
+- 最近更新：{latest}
+"""
+
+
+def feed_xml() -> str:
+    """RSS 2.0：按发布日期倒序，最多 30 篇。"""
+    items = sorted(ARTICLES, key=lambda a: str(a.get("date") or ""), reverse=True)[:30]
+
+    def rfc822(value: str) -> str:
+        try:
+            y, m, d = (int(x) for x in str(value).split("-"))
+        except ValueError:
+            y, m, d = map(int, BUILD_DATE.split("-"))
+        dt = datetime.datetime(y, m, d, 9, 0,
+                               tzinfo=datetime.timezone(datetime.timedelta(hours=8)))
+        return dt.strftime("%a, %d %b %Y %H:%M:%S +0800")
+
+    entries = []
+    for a in items:
+        link = f"{SITE_URL}/articles/{a['slug']}/"
+        entries.append(
+            "    <item>\n"
+            f"      <title>{xml_escape(a['title'])}</title>\n"
+            f"      <link>{xml_escape(link)}</link>\n"
+            f'      <guid isPermaLink="true">{xml_escape(link)}</guid>\n'
+            f"      <pubDate>{rfc822(a.get('date'))}</pubDate>\n"
+            f"      <description>{xml_escape(a['desc'])}</description>\n"
+            "    </item>"
+        )
+    latest = latest_article_date()
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{xml_escape(SITE_NAME)} 实战文章</title>
+    <link>{SITE_URL}/articles/</link>
+    <atom:link href="{SITE_URL}/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>一个人用 WeaveFox Builder 做应用、发布和收款的具体做法。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>{rfc822(latest)}</lastBuildDate>
+{chr(10).join(entries)}
+  </channel>
+</rss>
+"""
 
 
 def main():
@@ -654,9 +796,16 @@ def main():
 
     # SEO 辅助文件
     (DIST / "sitemap.xml").write_text(sitemap_xml(), encoding="utf-8")
+    (DIST / "feed.xml").write_text(feed_xml(), encoding="utf-8")
+    (DIST / "llms.txt").write_text(llms_txt(), encoding="utf-8")
     (DIST / "_redirects").write_text(redirects_txt(), encoding="utf-8")
-    (DIST / "robots.txt").write_text(
-        f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
+    (DIST / "_headers").write_text(
+        "/*\n"
+        "  X-Content-Type-Options: nosniff\n"
+        "  Referrer-Policy: strict-origin-when-cross-origin\n"
+        "  X-Frame-Options: SAMEORIGIN\n", encoding="utf-8")
+    (DIST / "robots.txt").write_text(robots_txt(), encoding="utf-8")
+    (DIST / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY + "\n", encoding="utf-8")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
 
     files = sorted(p for p in DIST.rglob("*") if p.is_file())
