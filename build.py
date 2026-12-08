@@ -231,6 +231,17 @@ def related_html(article, base=""):
 """
 
 
+BAIDU_TONGJI = """  <script>
+    var _hmt = _hmt || [];
+    (function() {
+      var hm = document.createElement("script");
+      hm.src = "https://hm.baidu.com/hm.js?3e91b56b66c37b6ee1fdc99061c5f2ef";
+      var s = document.getElementsByTagName("script")[0];
+      s.parentNode.insertBefore(hm, s);
+    })();
+  </script>"""
+
+
 def page_head(title, desc, canonical, og_type="website", image="/assets/xhs/cover.png", extra=None):
     img = SITE_URL + image
     blocks = [
@@ -257,7 +268,8 @@ def page_head(title, desc, canonical, og_type="website", image="/assets/xhs/cove
     ]
     if extra:
         blocks.extend(extra)
-    return "<head>\n" + "\n".join("  " + b for b in blocks) + "\n"
+    return ("<head>\n" + "\n".join("  " + b for b in blocks) + "\n"
+            + BAIDU_TONGJI + "\n")
 
 
 def landing_html() -> str:
