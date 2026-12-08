@@ -1,0 +1,32 @@
+content/articles/5-ge-fabuduan.md
+  h_1357120dc84966 1-100
+content/articles/caikeng-jineng.md
+  h_1357120dc84966 1-93
+content/articles/diyipi-10-yonghu.md
+  h_1357120dc84966 1-98
+content/articles/maike-huashu-hongxian.md
+  h_1357120dc84966 1-97
+content/articles/miaowu-39-yonghui-ben.md
+  h_1357120dc84966 1-88
+content/articles/payathon-6-xiang-zicha.md
+  h_1357120dc84966 1-100
+content/articles/payathon-sanzhong-jiaose.md
+  h_1357120dc84966 1-89
+content/articles/vibepay-4-zhong-shoufei.md
+  h_1357120dc84966 1-87
+content/articles/xingtuhui-chaijie.md
+  h_1357120dc84966 1-91
+content/articles/xu-chong-4-mokuai.md
+  h_1357120dc84966 1-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9e5592aaf3ca649c673587cb52d233a73dc57531",
+  "prompts": {},
+  "humans": {
+    "h_1357120dc84966": {
+      "author": "象数 <zhengxue.lzx@antgroup.com>"
+    }
+  }
+}
