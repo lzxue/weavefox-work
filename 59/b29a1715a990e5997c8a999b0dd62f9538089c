@@ -1,0 +1,19 @@
+.github/workflows/pages.yml
+  s_0a872233d47ba1::t_eef6182bb1b45a 58-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "59b29a1715a990e5997c8a999b0dd62f9538089c",
+  "prompts": {},
+  "sessions": {
+    "s_0a872233d47ba1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a245ff-5ac8-72a1-a79b-0547a94f28b0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "象数 <zhengxue.lzx@antgroup.com>"
+    }
+  }
+}
