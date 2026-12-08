@@ -60,5 +60,5 @@ jobs:
       - name: Notify IndexNow
         continue-on-error: true
         run: |
-          sleep 5
+          sleep 20
           python3 scripts/indexnow.py

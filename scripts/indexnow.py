@@ -38,7 +38,19 @@ def fetch(url: str, timeout: int = 30) -> str:
 
 
 def sitemap_urls(sitemap: str) -> list:
-    return SITEMAP_RE.findall(fetch(sitemap))
+    """sitemap 参数可以是线上 URL，也可以是本地文件。
+
+    默认优先用 dist/sitemap.xml：刚部署完线上可能还是 CDN 缓存的旧版本，
+    直接读本次构建产物才能保证提交的是这次新增的 URL。
+    """
+    if sitemap.startswith("http://") or sitemap.startswith("https://"):
+        return SITEMAP_RE.findall(fetch(sitemap))
+    return SITEMAP_RE.findall(Path(sitemap).read_text(encoding="utf-8"))
+
+
+def default_sitemap() -> str:
+    local = Path("dist/sitemap.xml")
+    return str(local) if local.exists() else DEFAULT_SITEMAP
 
 
 def find_key(key_file: str) -> str:
@@ -93,21 +105,23 @@ def submit(host: str, key: str, urls: list, endpoint: str) -> int:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="提交 sitemap URL 到 IndexNow")
-    ap.add_argument("--sitemap", default=DEFAULT_SITEMAP)
+    ap.add_argument("--sitemap", default="",
+                    help="默认读 dist/sitemap.xml；也可传线上 URL")
     ap.add_argument("--host", default=DEFAULT_HOST)
     ap.add_argument("--key-file", default="")
     ap.add_argument("--endpoint", default="https://api.indexnow.org/indexnow")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
+    sitemap = args.sitemap or default_sitemap()
     key = find_key(args.key_file)
-    urls = sitemap_urls(args.sitemap)
+    urls = sitemap_urls(sitemap)
     if not urls:
         print("sitemap 里没有 URL", file=sys.stderr)
         return 1
 
     print(f"key: {key}")
-    print(f"sitemap: {args.sitemap}（{len(urls)} 条）")
+    print(f"sitemap: {sitemap}（{len(urls)} 条）")
     if args.dry_run:
         for u in urls:
             print("  ", u)
