@@ -1,0 +1,41 @@
+content/articles/alipay-h5-login-and-pay.md
+  s_7076ab2cf1ae8d::t_ccfd2ff2d89b95 1-165
+content/articles/alipay-mini-program-return-reason.md
+  s_7076ab2cf1ae8d::t_b87003350e55f2 1-163
+content/articles/builder-4-fuwu-youjian-dingding.md
+  s_7076ab2cf1ae8d::t_5edcc7cc7302a2 1-130
+content/articles/builder-7-zhong-xingtai-zenme-xuan.md
+  s_7076ab2cf1ae8d::t_2eb765384ad318 1-91
+content/articles/builder-anquan-4-kongzhidian.md
+  s_7076ab2cf1ae8d::t_6880a471b44fd8 1-110
+content/articles/builder-guihua-moshi-3-buzhou.md
+  s_7076ab2cf1ae8d::t_caff8d8d754cde 1-118
+content/articles/builder-jineng-fuyong-gongzuoliu.md
+  s_7076ab2cf1ae8d::t_68fddf8a1d8ff3 1-136
+content/articles/builder-mianfei-ma-3-bianjie.md
+  s_7076ab2cf1ae8d::t_1ae1f9d0ee0909 1-106
+content/articles/builder-shangxian-5-kongzhidian.md
+  s_7076ab2cf1ae8d::t_21874651558daa 1-101
+content/articles/cross-platform-app-what-it-saves.md
+  s_7076ab2cf1ae8d::t_fefd5f095b2d74 1-165
+content/articles/data-analysis-app-from-sheet-to-answer.md
+  s_7076ab2cf1ae8d::t_952180f61a77bd 1-200
+content/articles/map-as-interface-visual-app.md
+  s_7076ab2cf1ae8d::t_b31420c29a484d 1-181
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c7c0d3bccbda740a4b83c591b33c70861e064f1c",
+  "prompts": {},
+  "sessions": {
+    "s_7076ab2cf1ae8d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25eb1-d525-7c03-92dd-f91dae5220ac",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "象数 <zhengxue.lzx@antgroup.com>"
+    }
+  }
+}
