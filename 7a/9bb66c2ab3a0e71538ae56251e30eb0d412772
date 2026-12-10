@@ -1,0 +1,28 @@
+content/articles/empties-log.md
+  h_1357120dc84966 1-65
+content/articles/fridge-menu.md
+  h_1357120dc84966 1-63
+content/articles/pose-card.md
+  h_1357120dc84966 1-63
+content/articles/three-things.md
+  h_1357120dc84966 1-61
+content/articles/today-outfit.md
+  h_1357120dc84966 1-67
+content/articles/travel-budget.md
+  h_1357120dc84966 1-63
+content/articles/wardrobe-rate.md
+  h_1357120dc84966 1-63
+content/articles/weekend-spot.md
+  h_1357120dc84966 1-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7a9bb66c2ab3a0e71538ae56251e30eb0d412772",
+  "prompts": {},
+  "humans": {
+    "h_1357120dc84966": {
+      "author": "象数 <zhengxue.lzx@antgroup.com>"
+    }
+  }
+}
