@@ -1,0 +1,14 @@
+build.py
+  h_1357120dc84966 43-47,826-827
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1a1745b685eee7d9e3897c510d18bd0eff16e651",
+  "prompts": {},
+  "humans": {
+    "h_1357120dc84966": {
+      "author": "象数 <zhengxue.lzx@antgroup.com>"
+    }
+  }
+}
