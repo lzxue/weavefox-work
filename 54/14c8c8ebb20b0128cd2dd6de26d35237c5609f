@@ -1,0 +1,16 @@
+content/sets/part3-published.json
+  h_1357120dc84966 1-2003
+content/sets/发布记录.md
+  h_1357120dc84966 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5414c8c8ebb20b0128cd2dd6de26d35237c5609f",
+  "prompts": {},
+  "humans": {
+    "h_1357120dc84966": {
+      "author": "象数 <zhengxue.lzx@antgroup.com>"
+    }
+  }
+}
