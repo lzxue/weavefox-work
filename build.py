@@ -40,6 +40,11 @@ BUILD_DATE = datetime.datetime.now(
 # 固定值，避免每次构建换 key 导致搜索引擎侧校验信息漂移。
 INDEXNOW_KEY = "8f3c1d9ab47e4c2f9d6a1b5e0c3f7a2d"
 
+# Google Search Console 站点验证文件：站点根目录生成 <token>.html，
+# 内容固定为 "google-site-verification: <token>.html"。
+# 从 GSC 下载的文件里抄来，不要改，改了验证会失败。
+GOOGLE_SITE_VERIFICATION = "googlebc780eff84090a1c"
+
 LEGACY_ARTICLES = [
     {
         "slug": "one-person-company",
@@ -818,6 +823,8 @@ def main():
         "  X-Frame-Options: SAMEORIGIN\n", encoding="utf-8")
     (DIST / "robots.txt").write_text(robots_txt(), encoding="utf-8")
     (DIST / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY + "\n", encoding="utf-8")
+    (DIST / f"{GOOGLE_SITE_VERIFICATION}.html").write_text(
+        f"google-site-verification: {GOOGLE_SITE_VERIFICATION}.html", encoding="utf-8")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
 
     files = sorted(p for p in DIST.rglob("*") if p.is_file())
