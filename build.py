@@ -653,6 +653,10 @@ def redirects_txt() -> str:
     for old, slug in LEGACY.items():
         lines.append(f"/{old} /articles/{slug}/ 301")
         lines.append(f"/{old}.html /articles/{slug}/ 301")
+    # Cloudflare Pages 的漂亮 URL 会把 /*.html 308 到无扩展名路径，
+    # Google 验证文件必须原地 200，用 200 重写指向同内容的 .txt 副本。
+    lines.append("# Google 站点验证文件：避开 .html -> 无扩展名的 308")
+    lines.append(f"/{GOOGLE_SITE_VERIFICATION}.html /{GOOGLE_SITE_VERIFICATION}.txt 200")
     return "\n".join(lines) + "\n"
 
 
@@ -824,6 +828,9 @@ def main():
     (DIST / "robots.txt").write_text(robots_txt(), encoding="utf-8")
     (DIST / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY + "\n", encoding="utf-8")
     (DIST / f"{GOOGLE_SITE_VERIFICATION}.html").write_text(
+        f"google-site-verification: {GOOGLE_SITE_VERIFICATION}.html", encoding="utf-8")
+    # 同内容副本：_redirects 把 .html 地址 200 重写到这里，绕开 Cloudflare 的 308。
+    (DIST / f"{GOOGLE_SITE_VERIFICATION}.txt").write_text(
         f"google-site-verification: {GOOGLE_SITE_VERIFICATION}.html", encoding="utf-8")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
 
