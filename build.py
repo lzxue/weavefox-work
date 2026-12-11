@@ -5,9 +5,15 @@
 src/  ->  dist/
 
 用法:
-    python3 build.py
+    python3 build.py                  # 历史文章，构建到 dist/（默认 weavefox.work）
+    python3 build.py --part 1         # 历史文章 + content/sets/part1 -> dist/（weavefox.site）
+    python3 build.py --part 2         # 历史文章 + content/sets/part2 -> dist/（weavefox.work）
+
+--part 用于把新增文章拆到两个平台：GitHub Pages 只放 part1，Cloudflare 只放 part2，
+part3 不参与站点构建，只通过 WeaveFox 文章接口发布。
 """
 
+import argparse
 import datetime
 import json
 import re
@@ -112,53 +118,54 @@ FAQ = [
 IMG_PREFIX = "../../"
 
 
-def load_md_articles():
-    """读取 content/articles/*.md，校验通过后转成与手写文章一致的结构。
+def load_md_articles(dirs=None):
+    """读取 Markdown 文章目录，校验通过后转成与手写文章一致的结构。
 
     以 _ 开头的文件（如 _template.md）视为模板，不参与构建。
+    dirs 默认只读 content/articles；构建某个 part 时再追加 content/sets/partN。
     """
     items = []
-    if not MD_DIR.exists():
-        return items
-
     known = {a["slug"] for a in LEGACY_ARTICLES}
-    for path in sorted(MD_DIR.glob("*.md")):
-        if path.name.startswith("_"):
+    for md_dir in (dirs or [MD_DIR]):
+        if not md_dir.exists():
             continue
+        for path in sorted(md_dir.glob("*.md")):
+            if path.name.startswith("_"):
+                continue
 
-        meta, body = article_spec.parse(path.read_text(encoding="utf-8"))
-        errors, warnings = article_spec.check(
-            meta, body, slug_dir=path.parent / str(meta.get("slug") or ""), known_slugs=known
-        )
-        for w in warnings:
-            print("  warn  %s：%s" % (path.name, w))
-        if errors:
-            raise SystemExit(
-                "文章校验失败：%s\n  - %s" % (path.name, "\n  - ".join(errors))
+            meta, body = article_spec.parse(path.read_text(encoding="utf-8"))
+            errors, warnings = article_spec.check(
+                meta, body, slug_dir=path.parent / str(meta.get("slug") or ""), known_slugs=known
             )
-        if meta.get("draft") is True:
-            print("  skip  草稿：%s" % path.name)
-            continue
+            for w in warnings:
+                print("  warn  %s：%s" % (path.name, w))
+            if errors:
+                raise SystemExit(
+                    "文章校验失败：%s\n  - %s" % (path.name, "\n  - ".join(errors))
+                )
+            if meta.get("draft") is True:
+                print("  skip  草稿：%s" % path.name)
+                continue
 
-        slug = str(meta["slug"])
-        known.add(slug)
-        title = str(meta["title"])
-        summary = str(meta["summary"])
-        items.append({
-            "slug": slug,
-            "file": None,
-            "md": path,
-            "tag": str(meta["tag"]),
-            "title": title,
-            "seo_title": str(meta.get("seo_title") or title + "｜WeaveFox Builder"),
-            "desc": summary,
-            "card": str(meta.get("card") or summary),
-            "date": str(meta["date"]),
-            "image": str(meta.get("cover") or "/assets/xhs/cover.png"),
-            "kicker": str(meta.get("kicker") or meta["tag"]),
-            "lede": str(meta.get("lede") or summary),
-            "body": body,
-        })
+            slug = str(meta["slug"])
+            known.add(slug)
+            title = str(meta["title"])
+            summary = str(meta["summary"])
+            items.append({
+                "slug": slug,
+                "file": None,
+                "md": path,
+                "tag": str(meta["tag"]),
+                "title": title,
+                "seo_title": str(meta.get("seo_title") or title + "｜WeaveFox Builder"),
+                "desc": summary,
+                "card": str(meta.get("card") or summary),
+                "date": str(meta["date"]),
+                "image": str(meta.get("cover") or "/assets/xhs/cover.png"),
+                "kicker": str(meta.get("kicker") or meta["tag"]),
+                "lede": str(meta.get("lede") or summary),
+                "body": body,
+            })
     return items
 
 
@@ -778,6 +785,28 @@ def feed_xml() -> str:
 
 
 def main():
+    ap = argparse.ArgumentParser(description="构建 WeaveFox Builder 站点")
+    ap.add_argument("--part", choices=["1", "2"], default=None,
+                    help="1: 历史文章 + content/sets/part1（GitHub Pages）；2: 历史文章 + content/sets/part2（Cloudflare）")
+    ap.add_argument("--out", default=None, help="输出目录，默认 dist/")
+    ap.add_argument("--site-url", default=None, help="覆盖站点域名（canonical / sitemap / feed）")
+    args = ap.parse_args()
+
+    global SITE_URL, DIST, MD_ARTICLES, ARTICLES
+    dirs = [MD_DIR]
+    if args.part:
+        dirs.append(ROOT / "content" / "sets" / f"part{args.part}")
+        SITE_URL = args.site_url or ("https://weavefox.site" if args.part == "1"
+                                     else "https://weavefox.work")
+    elif args.site_url:
+        SITE_URL = args.site_url
+    if args.out:
+        DIST = Path(args.out).resolve()
+
+    MD_ARTICLES = load_md_articles(dirs)
+    ARTICLES = all_articles()
+    print("site: %s | markdown: %d | total: %d" % (SITE_URL, len(MD_ARTICLES), len(ARTICLES)))
+
     if DIST.exists():
         shutil.rmtree(DIST)
     (DIST / "articles").mkdir(parents=True)
@@ -805,9 +834,9 @@ def main():
         html = render_md_article(a) if a.get("md") else transform_article(a)
         (d / "index.html").write_text(html, encoding="utf-8")
 
-        # Markdown 文章的配图：content/articles/<slug>/images/* -> assets/articles/<slug>/
+        # Markdown 文章的配图：<文章目录>/<slug>/images/* -> assets/articles/<slug>/
         if a.get("md"):
-            src_img = MD_DIR / a["slug"] / "images"
+            src_img = a["md"].parent / a["slug"] / "images"
             if src_img.exists():
                 dst_img = DIST / "assets" / "articles" / a["slug"]
                 dst_img.mkdir(parents=True, exist_ok=True)

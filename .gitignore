@@ -1,5 +1,7 @@
 # 构建产物，由 GitHub Actions 生成
 dist/
+dist-gh/
+dist-cf/
 
 # macOS
 .DS_Store

@@ -15,6 +15,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # GitHub Pages（weavefox.site）：历史文章 + content/sets/part1
   build:
     runs-on: ubuntu-latest
     steps:
@@ -22,12 +23,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Build site
-        run: python build.py
+      - name: Build site (part 1)
+        run: python build.py --part 1 --out dist-gh
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: dist-gh
 
   deploy:
     needs: build
@@ -39,26 +40,25 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
 
-  # 主域名 weavefox.work 由 Cloudflare Pages 提供服务，与 GitHub Pages 同源发布
+  # 主域名 weavefox.work 由 Cloudflare Pages 提供服务：历史文章 + content/sets/part2
   deploy-cloudflare:
-    needs: build
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Build site
-        run: python build.py
+      - name: Build site (part 2)
+        run: python build.py --part 2 --out dist-cf
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy dist --project-name=weavefox-builder-12 --branch=main --commit-dirty=true
+          command: pages deploy dist-cf --project-name=weavefox-builder-12 --branch=main --commit-dirty=true
       # 部署生效后再提交，失败不影响站点发布
       - name: Notify IndexNow
         continue-on-error: true
         run: |
           sleep 20
-          python3 scripts/indexnow.py
+          python3 scripts/indexnow.py --dist dist-cf

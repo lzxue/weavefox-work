@@ -48,16 +48,16 @@ def sitemap_urls(sitemap: str) -> list:
     return SITEMAP_RE.findall(Path(sitemap).read_text(encoding="utf-8"))
 
 
-def default_sitemap() -> str:
-    local = Path("dist/sitemap.xml")
+def default_sitemap(dist: str = "dist") -> str:
+    local = Path(dist) / "sitemap.xml"
     return str(local) if local.exists() else DEFAULT_SITEMAP
 
 
-def find_key(key_file: str) -> str:
+def find_key(key_file: str, dist: str = "dist") -> str:
     if key_file:
         return Path(key_file).read_text(encoding="utf-8").strip()
-    # 默认从 dist 里找 <32位十六进制>.txt，取第一个
-    for p in sorted(Path("dist").glob("*.txt")):
+    # 默认从构建目录里找 <32位十六进制>.txt，取第一个
+    for p in sorted(Path(dist).glob("*.txt")):
         body = p.read_text(encoding="utf-8").strip()
         if re.fullmatch(r"[0-9a-fA-F]{8,128}", body):
             return body
@@ -106,15 +106,16 @@ def submit(host: str, key: str, urls: list, endpoint: str) -> int:
 def main() -> int:
     ap = argparse.ArgumentParser(description="提交 sitemap URL 到 IndexNow")
     ap.add_argument("--sitemap", default="",
-                    help="默认读 dist/sitemap.xml；也可传线上 URL")
+                    help="默认读 <dist>/sitemap.xml；也可传线上 URL")
+    ap.add_argument("--dist", default="dist", help="构建产物目录，默认 dist/")
     ap.add_argument("--host", default=DEFAULT_HOST)
     ap.add_argument("--key-file", default="")
     ap.add_argument("--endpoint", default="https://api.indexnow.org/indexnow")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
-    sitemap = args.sitemap or default_sitemap()
-    key = find_key(args.key_file)
+    sitemap = args.sitemap or default_sitemap(args.dist)
+    key = find_key(args.key_file, args.dist)
     urls = sitemap_urls(sitemap)
     if not urls:
         print("sitemap 里没有 URL", file=sys.stderr)
