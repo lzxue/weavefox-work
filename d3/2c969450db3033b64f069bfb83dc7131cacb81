@@ -1,0 +1,19 @@
+scripts/patch_weavefox_bodies.py
+  s_7076ab2cf1ae8d::t_b238995e365136 1-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d32c969450db3033b64f069bfb83dc7131cacb81",
+  "prompts": {},
+  "sessions": {
+    "s_7076ab2cf1ae8d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25eb1-d525-7c03-92dd-f91dae5220ac",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "象数 <zhengxue.lzx@antgroup.com>"
+    }
+  }
+}
