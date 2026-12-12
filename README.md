@@ -15,6 +15,7 @@ src/
   landing.css              首页 / 列表页 / 404 样式
   article.css              Markdown 文章页样式
   assets/xhs/              手写文章的配图
+  assets/covers/           五方向成稿的方向头图（25 张，1600×680）
   articles/*.html          最早 4 篇手写文章（锁定，保持原样）
 scripts/
   mdrender.py              Markdown → HTML（零依赖）
@@ -22,6 +23,8 @@ scripts/
   new_article.py           生成文章骨架
   check_articles.py        文章自检
   publish_weavefox.py      发布到 WeaveFox 文章接口
+  publish_set.py           批量发布一套文章（创建，按标题去重）
+  patch_weavefox_bodies.py 更新已发布文章的正文（PATCH）
   publish.sh               自检 + 构建 + 提交 + 推送
 build.py                   构建脚本：src/ + content/ -> dist/
 dist/                      构建产物（不提交）
@@ -46,6 +49,18 @@ python3 build.py
 预览注意事项：直接用内置预览打开 `dist/index.html` 后再点链接进入文章；如果直接打开
 `dist/articles/<slug>/index.html`，服务器会把该文件所在目录当成站点根，`../../assets/`
 会解析失败。这是预览方式的限制，不是站点问题。
+
+## 五方向成稿与头图
+
+`content/sets/part1..3` 由 `../五方向选题库/成稿` 导入，三部分分别发到 GitHub Pages、
+Cloudflare 和 WeaveFox 后台。每篇正文顶部有一张方向头图，图片放在 `src/assets/covers/`，
+构建时复制到 `assets/covers/`：
+
+- 站点文章：`cover` 用根路径 `/assets/covers/cover-*.png`，用于卡片、og:image 和 JSON-LD
+- 正文图片：part1 用 `https://weavefox.site/...`，part2/part3 用 `https://weavefox.work/...`，
+  这样 WeaveFox 后台的文章也能直接显示
+- 重新导入：`python3 scripts/import_1000.py --write`，会沿用已有 slug，不改文章地址
+- 同步 part3 正文：`python3 scripts/patch_weavefox_bodies.py --dir content/sets/part3`
 
 ## 部署
 
