@@ -254,8 +254,15 @@ BAIDU_TONGJI = """  <script>
   </script>"""
 
 
+def absolute_url(path: str) -> str:
+    """把站内相对路径补成绝对地址；已经是 http(s) 的外链原样返回。"""
+    if path.startswith(("http://", "https://")):
+        return path
+    return SITE_URL + path
+
+
 def page_head(title, desc, canonical, og_type="website", image="/assets/xhs/cover.png", extra=None):
-    img = SITE_URL + image
+    img = absolute_url(image)
     blocks = [
         '<meta charset="utf-8">',
         '<meta name="viewport" content="width=device-width, initial-scale=1">',
@@ -536,7 +543,7 @@ def transform_article(meta: dict) -> str:
         "datePublished": meta["date"],
         "dateModified": meta["date"],
         "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
-        "image": [SITE_URL + meta["image"]],
+        "image": [absolute_url(meta["image"])],
         "author": {"@type": "Organization", "name": "WeaveFox Builder", "url": OFFICIAL_URL},
         "publisher": {"@type": "Organization", "name": "WeaveFox", "url": OFFICIAL_URL},
     }
@@ -595,7 +602,7 @@ def render_md_article(meta: dict) -> str:
         "datePublished": meta["date"],
         "dateModified": meta["date"],
         "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
-        "image": [SITE_URL + meta["image"]],
+        "image": [absolute_url(meta["image"])],
         "author": {"@type": "Organization", "name": "WeaveFox Builder", "url": OFFICIAL_URL},
         "publisher": {"@type": "Organization", "name": "WeaveFox", "url": OFFICIAL_URL},
     }
@@ -796,6 +803,8 @@ def main():
     dirs = [MD_DIR]
     if args.part:
         dirs.append(ROOT / "content" / "sets" / f"part{args.part}")
+        if args.part == "2":
+            dirs.append(ROOT / "content" / "sets" / "crowd-cf")
         SITE_URL = args.site_url or ("https://weavefox.site" if args.part == "1"
                                      else "https://weavefox.work")
     elif args.site_url:
