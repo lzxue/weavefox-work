@@ -1,0 +1,3005 @@
+{
+  "api": "https://prepub.weavefox.cn/api/admin/open/v1/articles",
+  "items": {
+    "crowd-002": {
+      "published_at": "2026-12-12T15:52:14+0800",
+      "remote_slug": "qfekc7skh",
+      "status": "published",
+      "title": "客户为什么愿意为报价与定金多付一次钱"
+    },
+    "crowd-004": {
+      "published_at": "2026-12-12T15:52:15+0800",
+      "remote_slug": "amte5g6fx",
+      "status": "published",
+      "title": "独立设计师怎么做报价与定金：一句话、三步、当天能上线"
+    },
+    "crowd-006": {
+      "published_at": "2026-12-12T15:52:33+0800",
+      "remote_slug": "w2tbtsjmq",
+      "status": "published",
+      "title": "改稿与尾款从零到跑通，独立设计师只需要改三件事"
+    },
+    "crowd-008": {
+      "published_at": "2026-12-12T15:52:33+0800",
+      "remote_slug": "2skekgq3z",
+      "status": "published",
+      "title": "改稿与尾款做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-010": {
+      "published_at": "2026-12-12T15:52:34+0800",
+      "remote_slug": "wdx8xpvea",
+      "status": "published",
+      "title": "改稿与尾款真正的门槛，不是工具，是独立设计师自己的流程"
+    },
+    "crowd-012": {
+      "published_at": "2026-12-12T15:52:35+0800",
+      "remote_slug": "vyr3rulk",
+      "status": "published",
+      "title": "独立设计师不缺客户，缺的是把源文件交付跑完的那条流水线"
+    },
+    "crowd-014": {
+      "published_at": "2026-12-12T15:52:36+0800",
+      "remote_slug": "7ng4gzw8q",
+      "status": "published",
+      "title": "一个独立设计师的源文件交付：从一天回几十条消息，到不用回"
+    },
+    "crowd-016": {
+      "published_at": "2026-12-12T15:52:36+0800",
+      "remote_slug": "2skekrqd3",
+      "status": "published",
+      "title": "独立设计师的老客户复购改造记：改完之后，他多做成了什么"
+    },
+    "crowd-018": {
+      "published_at": "2026-12-12T15:52:37+0800",
+      "remote_slug": "kvm9mvdjw",
+      "status": "published",
+      "title": "独立设计师做老客户复购，这几条规则不写清就会扯皮"
+    },
+    "crowd-020": {
+      "published_at": "2026-12-12T15:52:38+0800",
+      "remote_slug": "tipzpnukf",
+      "status": "published",
+      "title": "站在客户那边看老客户复购：他们真正怕的是什么"
+    },
+    "crowd-022": {
+      "published_at": "2026-12-12T15:52:39+0800",
+      "remote_slug": "ztbnbbagn",
+      "status": "published",
+      "title": "客户为什么愿意为作品授权售卖多付一次钱"
+    },
+    "crowd-024": {
+      "published_at": "2026-12-12T15:52:40+0800",
+      "remote_slug": "yh5c5tae",
+      "status": "published",
+      "title": "独立设计师怎么做作品授权售卖：一句话、三步、当天能上线"
+    },
+    "crowd-026": {
+      "published_at": "2026-12-12T15:52:41+0800",
+      "remote_slug": "3cqsqp5tw",
+      "status": "published",
+      "title": "客户为什么愿意为需求确认与预付多付一次钱"
+    },
+    "crowd-028": {
+      "published_at": "2026-12-12T15:52:41+0800",
+      "remote_slug": "x7sfszcfh",
+      "status": "published",
+      "title": "独立开发者怎么做需求确认与预付：一句话、三步、当天能上线"
+    },
+    "crowd-030": {
+      "published_at": "2026-12-12T15:52:42+0800",
+      "remote_slug": "yh5c5xawd",
+      "status": "published",
+      "title": "独立开发者做需求确认与预付，最不该省的是这一步"
+    },
+    "crowd-032": {
+      "published_at": "2026-12-12T15:52:43+0800",
+      "remote_slug": "gbyvyvteq",
+      "status": "published",
+      "title": "里程碑收款做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-034": {
+      "published_at": "2026-12-12T15:52:44+0800",
+      "remote_slug": "ztbnbpaeu",
+      "status": "published",
+      "title": "里程碑收款真正的门槛，不是工具，是独立开发者自己的流程"
+    },
+    "crowd-036": {
+      "published_at": "2026-12-12T15:52:44+0800",
+      "remote_slug": "gbyvyhtay",
+      "status": "published",
+      "title": "独立开发者不缺客户，缺的是把代码与部署交付跑完的那条流水线"
+    },
+    "crowd-038": {
+      "published_at": "2026-12-12T15:52:45+0800",
+      "remote_slug": "rgwuws4ba",
+      "status": "published",
+      "title": "一个独立开发者的代码与部署交付：从一天回几十条消息，到不用回"
+    },
+    "crowd-040": {
+      "published_at": "2026-12-12T15:52:46+0800",
+      "remote_slug": "ixhmhb82b",
+      "status": "published",
+      "title": "代码与部署交付里最容易出事的三个环节，独立开发者要提前写清"
+    },
+    "crowd-042": {
+      "published_at": "2026-12-12T15:52:47+0800",
+      "remote_slug": "xnrdrvbjf",
+      "status": "published",
+      "title": "独立开发者做运维月费订阅，这几条规则不写清就会扯皮"
+    },
+    "crowd-044": {
+      "published_at": "2026-12-12T15:52:47+0800",
+      "remote_slug": "gjdzd5cwx",
+      "status": "published",
+      "title": "站在客户那边看运维月费订阅：他们真正怕的是什么"
+    },
+    "crowd-046": {
+      "published_at": "2026-12-12T15:52:48+0800",
+      "remote_slug": "kwpup8fin",
+      "status": "published",
+      "title": "客户为什么愿意为模板与组件售卖多付一次钱"
+    },
+    "crowd-048": {
+      "published_at": "2026-12-12T15:52:49+0800",
+      "remote_slug": "vyr3relbc",
+      "status": "published",
+      "title": "独立开发者怎么做模板与组件售卖：一句话、三步、当天能上线"
+    },
+    "crowd-050": {
+      "published_at": "2026-12-12T15:52:50+0800",
+      "remote_slug": "mrijipuc8",
+      "status": "published",
+      "title": "独立开发者做模板与组件售卖，最不该省的是这一步"
+    },
+    "crowd-052": {
+      "published_at": "2026-12-12T15:52:50+0800",
+      "remote_slug": "uz8x8qdpn",
+      "status": "published",
+      "title": "品牌策划顾问怎么做诊断预约：一句话、三步、当天能上线"
+    },
+    "crowd-054": {
+      "published_at": "2026-12-12T15:52:51+0800",
+      "remote_slug": "bp4g4yn5w",
+      "status": "published",
+      "title": "品牌策划顾问做诊断预约，最不该省的是这一步"
+    },
+    "crowd-056": {
+      "published_at": "2026-12-12T15:52:52+0800",
+      "remote_slug": "kwpupxf3g",
+      "status": "published",
+      "title": "方案提案收费做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-058": {
+      "published_at": "2026-12-12T15:52:53+0800",
+      "remote_slug": "da7b7hsa2",
+      "status": "published",
+      "title": "方案提案收费真正的门槛，不是工具，是品牌策划顾问自己的流程"
+    },
+    "crowd-060": {
+      "published_at": "2026-12-12T15:52:53+0800",
+      "remote_slug": "ef9p97vzj",
+      "status": "published",
+      "title": "品牌策划顾问的方案提案收费改造记：改完之后，他多做成了什么"
+    },
+    "crowd-062": {
+      "published_at": "2026-12-12T15:52:54+0800",
+      "remote_slug": "ztbnbra7s",
+      "status": "published",
+      "title": "一个品牌策划顾问的陪跑月费：从一天回几十条消息，到不用回"
+    },
+    "crowd-064": {
+      "published_at": "2026-12-12T15:52:55+0800",
+      "remote_slug": "kvm9midj4",
+      "status": "published",
+      "title": "陪跑月费里最容易出事的三个环节，品牌策划顾问要提前写清"
+    },
+    "crowd-066": {
+      "published_at": "2026-12-12T15:52:56+0800",
+      "remote_slug": "gbyvytter",
+      "status": "published",
+      "title": "品牌策划顾问做案例授权，这几条规则不写清就会扯皮"
+    },
+    "crowd-068": {
+      "published_at": "2026-12-12T15:52:57+0800",
+      "remote_slug": "3cqsqc5jc",
+      "status": "published",
+      "title": "站在客户那边看案例授权：他们真正怕的是什么"
+    },
+    "crowd-070": {
+      "published_at": "2026-12-12T15:52:58+0800",
+      "remote_slug": "w2tbtvjyc",
+      "status": "published",
+      "title": "案例授权从零到跑通，品牌策划顾问只需要改三件事"
+    },
+    "crowd-072": {
+      "published_at": "2026-12-12T15:52:58+0800",
+      "remote_slug": "jqmkmhxea",
+      "status": "published",
+      "title": "品牌策划顾问怎么做转介绍分佣：一句话、三步、当天能上线"
+    },
+    "crowd-074": {
+      "published_at": "2026-12-12T15:52:59+0800",
+      "remote_slug": "px2q2e3zu",
+      "status": "published",
+      "title": "品牌策划顾问做转介绍分佣，最不该省的是这一步"
+    },
+    "crowd-076": {
+      "published_at": "2026-12-12T15:53:00+0800",
+      "remote_slug": "px2q2v3qn",
+      "status": "published",
+      "title": "独立摄影师怎么做档期预约与定金：一句话、三步、当天能上线"
+    },
+    "crowd-078": {
+      "published_at": "2026-12-12T15:53:01+0800",
+      "remote_slug": "cksasqeea",
+      "status": "published",
+      "title": "独立摄影师做档期预约与定金，最不该省的是这一步"
+    },
+    "crowd-080": {
+      "published_at": "2026-12-12T15:53:01+0800",
+      "remote_slug": "bp4g49ndw",
+      "status": "published",
+      "title": "独立摄影师不缺客户，缺的是把档期预约与定金跑完的那条流水线"
+    },
+    "crowd-082": {
+      "published_at": "2026-12-12T15:53:02+0800",
+      "remote_slug": "hrk6kef6m",
+      "status": "published",
+      "title": "选片与加片真正的门槛，不是工具，是独立摄影师自己的流程"
+    },
+    "crowd-084": {
+      "published_at": "2026-12-12T15:53:03+0800",
+      "remote_slug": "amtett6pf",
+      "status": "published",
+      "title": "独立摄影师的选片与加片改造记：改完之后，他多做成了什么"
+    },
+    "crowd-086": {
+      "published_at": "2026-12-12T15:53:03+0800",
+      "remote_slug": "laz5zyjpy",
+      "status": "published",
+      "title": "一个独立摄影师的精修成品交付：从一天回几十条消息，到不用回"
+    },
+    "crowd-088": {
+      "published_at": "2026-12-12T15:53:04+0800",
+      "remote_slug": "tkahajmxp",
+      "status": "published",
+      "title": "精修成品交付里最容易出事的三个环节，独立摄影师要提前写清"
+    },
+    "crowd-090": {
+      "published_at": "2026-12-12T15:53:05+0800",
+      "remote_slug": "aunpnfpmh",
+      "status": "published",
+      "title": "客户为什么愿意为精修成品交付多付一次钱"
+    },
+    "crowd-092": {
+      "published_at": "2026-12-12T15:53:06+0800",
+      "remote_slug": "jqmkmaxg",
+      "status": "published",
+      "title": "站在客户那边看商业授权：他们真正怕的是什么"
+    },
+    "crowd-094": {
+      "published_at": "2026-12-12T15:53:07+0800",
+      "remote_slug": "tipzphug",
+      "status": "published",
+      "title": "商业授权从零到跑通，独立摄影师只需要改三件事"
+    },
+    "crowd-096": {
+      "published_at": "2026-12-12T15:53:07+0800",
+      "remote_slug": "da7b7lsms",
+      "status": "published",
+      "title": "独立摄影师怎么做年度跟拍：一句话、三步、当天能上线"
+    },
+    "crowd-098": {
+      "published_at": "2026-12-12T15:53:08+0800",
+      "remote_slug": "fv3x34y7h",
+      "status": "published",
+      "title": "独立摄影师做年度跟拍，最不该省的是这一步"
+    },
+    "crowd-100": {
+      "published_at": "2026-12-12T15:53:09+0800",
+      "remote_slug": "h9ewevmkx",
+      "status": "published",
+      "title": "独立摄影师不缺客户，缺的是把年度跟拍跑完的那条流水线"
+    },
+    "crowd-1000": {
+      "published_at": "2026-12-12T15:53:09+0800",
+      "remote_slug": "cwygy9ew2",
+      "status": "published",
+      "title": "活动市集组织者不缺客户，缺的是把活动复盘跑完的那条流水线"
+    },
+    "crowd-102": {
+      "published_at": "2026-12-12T15:53:10+0800",
+      "remote_slug": "tkahanmca",
+      "status": "published",
+      "title": "视频剪辑工作室做试剪与正片，最不该省的是这一步"
+    },
+    "crowd-104": {
+      "published_at": "2026-12-12T15:53:11+0800",
+      "remote_slug": "rgwuws4um",
+      "status": "published",
+      "title": "视频剪辑工作室不缺客户，缺的是把试剪与正片跑完的那条流水线"
+    },
+    "crowd-106": {
+      "published_at": "2026-12-12T15:53:12+0800",
+      "remote_slug": "sgvfvbysi",
+      "status": "published",
+      "title": "素材回传与版本真正的门槛，不是工具，是视频剪辑工作室自己的流程"
+    },
+    "crowd-108": {
+      "published_at": "2026-12-12T15:53:13+0800",
+      "remote_slug": "4cvdvhbbd",
+      "status": "published",
+      "title": "视频剪辑工作室的素材回传与版本改造记：改完之后，他多做成了什么"
+    },
+    "crowd-110": {
+      "published_at": "2026-12-12T15:53:13+0800",
+      "remote_slug": "ixhmh58wh",
+      "status": "published",
+      "title": "视频剪辑工作室做素材回传与版本，这几条规则不写清就会扯皮"
+    },
+    "crowd-112": {
+      "published_at": "2026-12-12T15:53:14+0800",
+      "remote_slug": "3cqsq95jl",
+      "status": "published",
+      "title": "成品水印交付里最容易出事的三个环节，视频剪辑工作室要提前写清"
+    },
+    "crowd-114": {
+      "published_at": "2026-12-12T15:53:15+0800",
+      "remote_slug": "ef9p9kvmr",
+      "status": "published",
+      "title": "客户为什么愿意为成品水印交付多付一次钱"
+    },
+    "crowd-116": {
+      "published_at": "2026-12-12T15:53:16+0800",
+      "remote_slug": "8bfrfc7zw",
+      "status": "published",
+      "title": "站在客户那边看月度包月：他们真正怕的是什么"
+    },
+    "crowd-118": {
+      "published_at": "2026-12-12T15:53:16+0800",
+      "remote_slug": "x7sfs5chh",
+      "status": "published",
+      "title": "月度包月从零到跑通，视频剪辑工作室只需要改三件事"
+    },
+    "crowd-120": {
+      "published_at": "2026-12-12T15:53:17+0800",
+      "remote_slug": "cksasdetq",
+      "status": "published",
+      "title": "月度包月做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-122": {
+      "published_at": "2026-12-12T15:53:18+0800",
+      "remote_slug": "tkahagmwk",
+      "status": "published",
+      "title": "视频剪辑工作室做模板售卖，最不该省的是这一步"
+    },
+    "crowd-124": {
+      "published_at": "2026-12-12T15:53:19+0800",
+      "remote_slug": "3cqsq35vl",
+      "status": "published",
+      "title": "视频剪辑工作室不缺客户，缺的是把模板售卖跑完的那条流水线"
+    },
+    "crowd-126": {
+      "published_at": "2026-12-12T15:53:19+0800",
+      "remote_slug": "r5xqxrzsd",
+      "status": "published",
+      "title": "独立讲师做课程报名，最不该省的是这一步"
+    },
+    "crowd-128": {
+      "published_at": "2026-12-12T15:53:20+0800",
+      "remote_slug": "behsmdk6f",
+      "status": "published",
+      "title": "独立讲师不缺客户，缺的是把课程报名跑完的那条流水线"
+    },
+    "crowd-130": {
+      "published_at": "2026-12-12T15:53:21+0800",
+      "remote_slug": "fv3x56yhj",
+      "status": "published",
+      "title": "一个独立讲师的课程报名：从一天回几十条消息，到不用回"
+    },
+    "crowd-132": {
+      "published_at": "2026-12-12T15:53:22+0800",
+      "remote_slug": "jqmkr2xev",
+      "status": "published",
+      "title": "独立讲师的分期与尾款改造记：改完之后，他多做成了什么"
+    },
+    "crowd-134": {
+      "published_at": "2026-12-12T15:53:22+0800",
+      "remote_slug": "dlurdvgzb",
+      "status": "published",
+      "title": "独立讲师做分期与尾款，这几条规则不写清就会扯皮"
+    },
+    "crowd-136": {
+      "published_at": "2026-12-12T15:53:23+0800",
+      "remote_slug": "dlurdlgw",
+      "status": "published",
+      "title": "课件与回放交付里最容易出事的三个环节，独立讲师要提前写清"
+    },
+    "crowd-138": {
+      "published_at": "2026-12-12T15:53:24+0800",
+      "remote_slug": "dlurdjgsw",
+      "status": "published",
+      "title": "客户为什么愿意为课件与回放交付多付一次钱"
+    },
+    "crowd-140": {
+      "published_at": "2026-12-12T15:53:25+0800",
+      "remote_slug": "uz8x7pdub",
+      "status": "published",
+      "title": "独立讲师怎么做课件与回放交付：一句话、三步、当天能上线"
+    },
+    "crowd-142": {
+      "published_at": "2026-12-12T15:53:26+0800",
+      "remote_slug": "ytlyj4zdw",
+      "status": "published",
+      "title": "复训与社群从零到跑通，独立讲师只需要改三件事"
+    },
+    "crowd-144": {
+      "published_at": "2026-12-12T15:53:26+0800",
+      "remote_slug": "ztbnnca53",
+      "status": "published",
+      "title": "复训与社群做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-146": {
+      "published_at": "2026-12-12T15:53:27+0800",
+      "remote_slug": "nqbckh2i5",
+      "status": "published",
+      "title": "独立讲师做企业内训报价，最不该省的是这一步"
+    },
+    "crowd-148": {
+      "published_at": "2026-12-12T15:53:28+0800",
+      "remote_slug": "f4fwycgsi",
+      "status": "published",
+      "title": "独立讲师不缺客户，缺的是把企业内训报价跑完的那条流水线"
+    },
+    "crowd-150": {
+      "published_at": "2026-12-12T15:53:29+0800",
+      "remote_slug": "93j2xergc",
+      "status": "published",
+      "title": "一个独立讲师的企业内训报价：从一天回几十条消息，到不用回"
+    },
+    "crowd-152": {
+      "published_at": "2026-12-12T15:53:29+0800",
+      "remote_slug": "ef9prhvfx",
+      "status": "published",
+      "title": "职业咨询顾问不缺客户，缺的是把首次咨询预约跑完的那条流水线"
+    },
+    "crowd-154": {
+      "published_at": "2026-12-12T15:53:30+0800",
+      "remote_slug": "wdx8c3vsa",
+      "status": "published",
+      "title": "一个职业咨询顾问的首次咨询预约：从一天回几十条消息，到不用回"
+    },
+    "crowd-156": {
+      "published_at": "2026-12-12T15:53:31+0800",
+      "remote_slug": "x7sfynca7",
+      "status": "published",
+      "title": "职业咨询顾问的简历诊断交付改造记：改完之后，他多做成了什么"
+    },
+    "crowd-158": {
+      "published_at": "2026-12-12T15:53:32+0800",
+      "remote_slug": "ejzthsikb",
+      "status": "published",
+      "title": "职业咨询顾问做简历诊断交付，这几条规则不写清就会扯皮"
+    },
+    "crowd-160": {
+      "published_at": "2026-12-12T15:53:33+0800",
+      "remote_slug": "fv3x5pyr7",
+      "status": "published",
+      "title": "站在客户那边看简历诊断交付：他们真正怕的是什么"
+    },
+    "crowd-162": {
+      "published_at": "2026-12-12T15:53:33+0800",
+      "remote_slug": "spwnj79py",
+      "status": "published",
+      "title": "客户为什么愿意为套餐与复购多付一次钱"
+    },
+    "crowd-164": {
+      "published_at": "2026-12-12T15:53:34+0800",
+      "remote_slug": "uz8x78dr7",
+      "status": "published",
+      "title": "职业咨询顾问怎么做套餐与复购：一句话、三步、当天能上线"
+    },
+    "crowd-166": {
+      "published_at": "2026-12-12T15:53:35+0800",
+      "remote_slug": "2skeddqrj",
+      "status": "published",
+      "title": "内推服务从零到跑通，职业咨询顾问只需要改三件事"
+    },
+    "crowd-168": {
+      "published_at": "2026-12-12T15:53:36+0800",
+      "remote_slug": "kwpu35fya",
+      "status": "published",
+      "title": "内推服务做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-170": {
+      "published_at": "2026-12-12T15:53:36+0800",
+      "remote_slug": "4cvdhmbgi",
+      "status": "published",
+      "title": "内推服务真正的门槛，不是工具，是职业咨询顾问自己的流程"
+    },
+    "crowd-172": {
+      "published_at": "2026-12-12T15:53:37+0800",
+      "remote_slug": "aunp2npbg",
+      "status": "published",
+      "title": "职业咨询顾问不缺客户，缺的是把结果保障条款跑完的那条流水线"
+    },
+    "crowd-174": {
+      "published_at": "2026-12-12T15:53:38+0800",
+      "remote_slug": "7ng4t4w6y",
+      "status": "published",
+      "title": "一个职业咨询顾问的结果保障条款：从一天回几十条消息，到不用回"
+    },
+    "crowd-176": {
+      "published_at": "2026-12-12T15:53:39+0800",
+      "remote_slug": "amteui67g",
+      "status": "published",
+      "title": "心理咨询师不缺客户，缺的是把首次访谈跑完的那条流水线"
+    },
+    "crowd-178": {
+      "published_at": "2026-12-12T15:53:39+0800",
+      "remote_slug": "sgvflyysy",
+      "status": "published",
+      "title": "一个心理咨询师的首次访谈：从一天回几十条消息，到不用回"
+    },
+    "crowd-180": {
+      "published_at": "2026-12-12T15:53:40+0800",
+      "remote_slug": "nqbckv2ng",
+      "status": "published",
+      "title": "首次访谈里最容易出事的三个环节，心理咨询师要提前写清"
+    },
+    "crowd-182": {
+      "published_at": "2026-12-12T15:53:41+0800",
+      "remote_slug": "spwnjn9pr",
+      "status": "published",
+      "title": "心理咨询师做疗程包，这几条规则不写清就会扯皮"
+    },
+    "crowd-184": {
+      "published_at": "2026-12-12T15:53:42+0800",
+      "remote_slug": "wdx8cxvue",
+      "status": "published",
+      "title": "站在客户那边看疗程包：他们真正怕的是什么"
+    },
+    "crowd-186": {
+      "published_at": "2026-12-12T15:53:43+0800",
+      "remote_slug": "hrk6fufde",
+      "status": "published",
+      "title": "客户为什么愿意为请假与改期多付一次钱"
+    },
+    "crowd-188": {
+      "published_at": "2026-12-12T15:53:43+0800",
+      "remote_slug": "vsc7enhks",
+      "status": "published",
+      "title": "心理咨询师怎么做请假与改期：一句话、三步、当天能上线"
+    },
+    "crowd-190": {
+      "published_at": "2026-12-12T15:53:44+0800",
+      "remote_slug": "ejzthdiik",
+      "status": "published",
+      "title": "心理咨询师做请假与改期，最不该省的是这一步"
+    },
+    "crowd-192": {
+      "published_at": "2026-12-12T15:53:45+0800",
+      "remote_slug": "aunp2gpc6",
+      "status": "published",
+      "title": "督导与转介做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-194": {
+      "published_at": "2026-12-12T15:53:46+0800",
+      "remote_slug": "ef9privej",
+      "status": "published",
+      "title": "督导与转介真正的门槛，不是工具，是心理咨询师自己的流程"
+    },
+    "crowd-196": {
+      "published_at": "2026-12-12T15:53:46+0800",
+      "remote_slug": "gjdzscclb",
+      "status": "published",
+      "title": "心理咨询师不缺客户，缺的是把记录与保密跑完的那条流水线"
+    },
+    "crowd-198": {
+      "published_at": "2026-12-12T15:53:47+0800",
+      "remote_slug": "zmjak9hb8",
+      "status": "published",
+      "title": "一个心理咨询师的记录与保密：从一天回几十条消息，到不用回"
+    },
+    "crowd-200": {
+      "published_at": "2026-12-12T15:53:48+0800",
+      "remote_slug": "laz5ajjvw",
+      "status": "published",
+      "title": "记录与保密里最容易出事的三个环节，心理咨询师要提前写清"
+    },
+    "crowd-202": {
+      "published_at": "2026-12-12T15:53:49+0800",
+      "remote_slug": "ztbnnra2y",
+      "status": "published",
+      "title": "一个财税顾问的年度顾问签约：从一天回几十条消息，到不用回"
+    },
+    "crowd-204": {
+      "published_at": "2026-12-12T15:53:49+0800",
+      "remote_slug": "ztbnnrasa",
+      "status": "published",
+      "title": "年度顾问签约里最容易出事的三个环节，财税顾问要提前写清"
+    },
+    "crowd-206": {
+      "published_at": "2026-12-12T15:53:50+0800",
+      "remote_slug": "mrij8huwn",
+      "status": "published",
+      "title": "财税顾问做月度记账，这几条规则不写清就会扯皮"
+    },
+    "crowd-208": {
+      "published_at": "2026-12-12T15:53:51+0800",
+      "remote_slug": "hrk6f3fxw",
+      "status": "published",
+      "title": "站在客户那边看月度记账：他们真正怕的是什么"
+    },
+    "crowd-210": {
+      "published_at": "2026-12-12T15:53:52+0800",
+      "remote_slug": "qfekvzssy",
+      "status": "published",
+      "title": "月度记账从零到跑通，财税顾问只需要改三件事"
+    },
+    "crowd-212": {
+      "published_at": "2026-12-12T15:53:53+0800",
+      "remote_slug": "kvm9uwdw2",
+      "status": "published",
+      "title": "财税顾问怎么做报表与申报交付：一句话、三步、当天能上线"
+    },
+    "crowd-214": {
+      "published_at": "2026-12-12T15:53:53+0800",
+      "remote_slug": "yh5ctsal6",
+      "status": "published",
+      "title": "财税顾问做报表与申报交付，最不该省的是这一步"
+    },
+    "crowd-216": {
+      "published_at": "2026-12-12T15:53:54+0800",
+      "remote_slug": "xnrd4ublh",
+      "status": "published",
+      "title": "临时咨询做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-218": {
+      "published_at": "2026-12-12T15:53:55+0800",
+      "remote_slug": "zmjakuhgm",
+      "status": "published",
+      "title": "临时咨询真正的门槛，不是工具，是财税顾问自己的流程"
+    },
+    "crowd-220": {
+      "published_at": "2026-12-12T15:53:55+0800",
+      "remote_slug": "h9ewimm5j",
+      "status": "published",
+      "title": "财税顾问的临时咨询改造记：改完之后，他多做成了什么"
+    },
+    "crowd-222": {
+      "published_at": "2026-12-12T15:53:56+0800",
+      "remote_slug": "yh5ctha5n",
+      "status": "published",
+      "title": "一个财税顾问的客户资料收集：从一天回几十条消息，到不用回"
+    },
+    "crowd-224": {
+      "published_at": "2026-12-12T15:53:57+0800",
+      "remote_slug": "bp4gbrn9i",
+      "status": "published",
+      "title": "客户资料收集里最容易出事的三个环节，财税顾问要提前写清"
+    },
+    "crowd-226": {
+      "published_at": "2026-12-12T15:53:58+0800",
+      "remote_slug": "da7bwgs8i",
+      "status": "published",
+      "title": "一个法律顾问的初次法律意见：从一天回几十条消息，到不用回"
+    },
+    "crowd-228": {
+      "published_at": "2026-12-12T15:53:58+0800",
+      "remote_slug": "2skedpqqs",
+      "status": "published",
+      "title": "初次法律意见里最容易出事的三个环节，法律顾问要提前写清"
+    },
+    "crowd-230": {
+      "published_at": "2026-12-12T15:53:59+0800",
+      "remote_slug": "uz8x7gdfi",
+      "status": "published",
+      "title": "客户为什么愿意为初次法律意见多付一次钱"
+    },
+    "crowd-232": {
+      "published_at": "2026-12-12T15:54:00+0800",
+      "remote_slug": "da7bwesbv",
+      "status": "published",
+      "title": "站在客户那边看合同审查：他们真正怕的是什么"
+    },
+    "crowd-234": {
+      "published_at": "2026-12-12T15:54:01+0800",
+      "remote_slug": "amteu46am",
+      "status": "published",
+      "title": "合同审查从零到跑通，法律顾问只需要改三件事"
+    },
+    "crowd-236": {
+      "published_at": "2026-12-12T15:54:02+0800",
+      "remote_slug": "sgvfl8yzl",
+      "status": "published",
+      "title": "法律顾问怎么做常年顾问：一句话、三步、当天能上线"
+    },
+    "crowd-238": {
+      "published_at": "2026-12-12T15:54:02+0800",
+      "remote_slug": "ytlyjwzcf",
+      "status": "published",
+      "title": "法律顾问做常年顾问，最不该省的是这一步"
+    },
+    "crowd-240": {
+      "published_at": "2026-12-12T15:54:03+0800",
+      "remote_slug": "tkah62mdu",
+      "status": "published",
+      "title": "法律顾问不缺客户，缺的是把常年顾问跑完的那条流水线"
+    },
+    "crowd-242": {
+      "published_at": "2026-12-12T15:54:04+0800",
+      "remote_slug": "spwnjf98p",
+      "status": "published",
+      "title": "诉讼阶段收费真正的门槛，不是工具，是法律顾问自己的流程"
+    },
+    "crowd-244": {
+      "published_at": "2026-12-12T15:54:05+0800",
+      "remote_slug": "qydvginh",
+      "status": "published",
+      "title": "法律顾问的诉讼阶段收费改造记：改完之后，他多做成了什么"
+    },
+    "crowd-246": {
+      "published_at": "2026-12-12T15:54:06+0800",
+      "remote_slug": "nqbcke24z",
+      "status": "published",
+      "title": "一个法律顾问的文件与证据交付：从一天回几十条消息，到不用回"
+    },
+    "crowd-248": {
+      "published_at": "2026-12-12T15:54:06+0800",
+      "remote_slug": "px2qqm3q7",
+      "status": "published",
+      "title": "文件与证据交付里最容易出事的三个环节，法律顾问要提前写清"
+    },
+    "crowd-250": {
+      "published_at": "2026-12-12T15:54:07+0800",
+      "remote_slug": "3cqsnd5i4",
+      "status": "published",
+      "title": "客户为什么愿意为文件与证据交付多付一次钱"
+    },
+    "crowd-252": {
+      "published_at": "2026-12-12T15:54:08+0800",
+      "remote_slug": "h9ewifmap",
+      "status": "published",
+      "title": "试译与报价里最容易出事的三个环节，翻译与本地化要提前写清"
+    },
+    "crowd-254": {
+      "published_at": "2026-12-12T15:54:09+0800",
+      "remote_slug": "da7bwwsew",
+      "status": "published",
+      "title": "客户为什么愿意为试译与报价多付一次钱"
+    },
+    "crowd-256": {
+      "published_at": "2026-12-12T15:54:10+0800",
+      "remote_slug": "2skedjqzk",
+      "status": "published",
+      "title": "站在客户那边看按字数结算：他们真正怕的是什么"
+    },
+    "crowd-258": {
+      "published_at": "2026-12-12T15:54:10+0800",
+      "remote_slug": "r5xqbuzn",
+      "status": "published",
+      "title": "按字数结算从零到跑通，翻译与本地化只需要改三件事"
+    },
+    "crowd-260": {
+      "published_at": "2026-12-12T15:54:11+0800",
+      "remote_slug": "sgvflnyhm",
+      "status": "published",
+      "title": "按字数结算做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-262": {
+      "published_at": "2026-12-12T15:54:12+0800",
+      "remote_slug": "5enyppt7q",
+      "status": "published",
+      "title": "翻译与本地化做加急费，最不该省的是这一步"
+    },
+    "crowd-264": {
+      "published_at": "2026-12-12T15:54:13+0800",
+      "remote_slug": "px2qqa3cy",
+      "status": "published",
+      "title": "翻译与本地化不缺客户，缺的是把加急费跑完的那条流水线"
+    },
+    "crowd-266": {
+      "published_at": "2026-12-12T15:54:13+0800",
+      "remote_slug": "amteuy65p",
+      "status": "published",
+      "title": "术语库交付真正的门槛，不是工具，是翻译与本地化自己的流程"
+    },
+    "crowd-268": {
+      "published_at": "2026-12-12T15:54:14+0800",
+      "remote_slug": "nqbckn2jk",
+      "status": "published",
+      "title": "翻译与本地化的术语库交付改造记：改完之后，他多做成了什么"
+    },
+    "crowd-270": {
+      "published_at": "2026-12-12T15:54:15+0800",
+      "remote_slug": "8bfrtw7ue",
+      "status": "published",
+      "title": "翻译与本地化做术语库交付，这几条规则不写清就会扯皮"
+    },
+    "crowd-272": {
+      "published_at": "2026-12-12T15:54:16+0800",
+      "remote_slug": "uz8xw9dpw",
+      "status": "published",
+      "title": "长期合作框架里最容易出事的三个环节，翻译与本地化要提前写清"
+    },
+    "crowd-274": {
+      "published_at": "2026-12-12T15:54:16+0800",
+      "remote_slug": "f4fwamgku",
+      "status": "published",
+      "title": "客户为什么愿意为长期合作框架多付一次钱"
+    },
+    "crowd-276": {
+      "published_at": "2026-12-12T15:54:17+0800",
+      "remote_slug": "3cqspx5ah",
+      "status": "published",
+      "title": "演出与商演里最容易出事的三个环节，独立音乐人要提前写清"
+    },
+    "crowd-278": {
+      "published_at": "2026-12-12T15:54:18+0800",
+      "remote_slug": "93j2b3raq",
+      "status": "published",
+      "title": "客户为什么愿意为演出与商演多付一次钱"
+    },
+    "crowd-280": {
+      "published_at": "2026-12-12T15:54:19+0800",
+      "remote_slug": "kwpu5vfpt",
+      "status": "published",
+      "title": "独立音乐人怎么做演出与商演：一句话、三步、当天能上线"
+    },
+    "crowd-282": {
+      "published_at": "2026-12-12T15:54:19+0800",
+      "remote_slug": "r5xqntzcc",
+      "status": "published",
+      "title": "定制编曲从零到跑通，独立音乐人只需要改三件事"
+    },
+    "crowd-284": {
+      "published_at": "2026-12-12T15:54:20+0800",
+      "remote_slug": "cwyghxevb",
+      "status": "published",
+      "title": "定制编曲做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-286": {
+      "published_at": "2026-12-12T15:54:21+0800",
+      "remote_slug": "amtexs63b",
+      "status": "published",
+      "title": "独立音乐人做分轨交付，最不该省的是这一步"
+    },
+    "crowd-288": {
+      "published_at": "2026-12-12T15:54:22+0800",
+      "remote_slug": "4cvdmjbmd",
+      "status": "published",
+      "title": "独立音乐人不缺客户，缺的是把分轨交付跑完的那条流水线"
+    },
+    "crowd-290": {
+      "published_at": "2026-12-12T15:54:22+0800",
+      "remote_slug": "phcjvrql3",
+      "status": "published",
+      "title": "一个独立音乐人的分轨交付：从一天回几十条消息，到不用回"
+    },
+    "crowd-292": {
+      "published_at": "2026-12-12T15:54:23+0800",
+      "remote_slug": "mrij75u4",
+      "status": "published",
+      "title": "独立音乐人的版权授权改造记：改完之后，他多做成了什么"
+    },
+    "crowd-294": {
+      "published_at": "2026-12-12T15:54:24+0800",
+      "remote_slug": "f4fwaegz6",
+      "status": "published",
+      "title": "独立音乐人做版权授权，这几条规则不写清就会扯皮"
+    },
+    "crowd-296": {
+      "published_at": "2026-12-12T15:54:25+0800",
+      "remote_slug": "gbyv6ltvs",
+      "status": "published",
+      "title": "粉丝打赏与周边里最容易出事的三个环节，独立音乐人要提前写清"
+    },
+    "crowd-298": {
+      "published_at": "2026-12-12T15:54:26+0800",
+      "remote_slug": "qydvc4nh2",
+      "status": "published",
+      "title": "客户为什么愿意为粉丝打赏与周边多付一次钱"
+    },
+    "crowd-300": {
+      "published_at": "2026-12-12T15:54:26+0800",
+      "remote_slug": "fv3xtzyqa",
+      "status": "published",
+      "title": "独立音乐人怎么做粉丝打赏与周边：一句话、三步、当天能上线"
+    },
+    "crowd-302": {
+      "published_at": "2026-12-12T15:54:27+0800",
+      "remote_slug": "yh5cupasj",
+      "status": "published",
+      "title": "客户为什么愿意为诊断与方案多付一次钱"
+    },
+    "crowd-304": {
+      "published_at": "2026-12-12T15:54:28+0800",
+      "remote_slug": "jqmk4txvy",
+      "status": "published",
+      "title": "AI 自动化服务商怎么做诊断与方案：一句话、三步、当天能上线"
+    },
+    "crowd-306": {
+      "published_at": "2026-12-12T15:54:29+0800",
+      "remote_slug": "spwnxw9vg",
+      "status": "published",
+      "title": "搭建与交付从零到跑通，AI 自动化服务商只需要改三件事"
+    },
+    "crowd-308": {
+      "published_at": "2026-12-12T15:54:30+0800",
+      "remote_slug": "3cqspn5nr",
+      "status": "published",
+      "title": "搭建与交付做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-310": {
+      "published_at": "2026-12-12T15:54:30+0800",
+      "remote_slug": "aunpqqpdk",
+      "status": "published",
+      "title": "搭建与交付真正的门槛，不是工具，是AI 自动化服务商自己的流程"
+    },
+    "crowd-312": {
+      "published_at": "2026-12-12T15:54:31+0800",
+      "remote_slug": "aunpqqpvl",
+      "status": "published",
+      "title": "AI 自动化服务商不缺客户，缺的是把月度维护跑完的那条流水线"
+    },
+    "crowd-314": {
+      "published_at": "2026-12-12T15:54:32+0800",
+      "remote_slug": "4cvdmubyj",
+      "status": "published",
+      "title": "一个AI 自动化服务商的月度维护：从一天回几十条消息，到不用回"
+    },
+    "crowd-316": {
+      "published_at": "2026-12-12T15:54:33+0800",
+      "remote_slug": "phcjvjqiu",
+      "status": "published",
+      "title": "AI 自动化服务商的培训与陪跑改造记：改完之后，他多做成了什么"
+    },
+    "crowd-318": {
+      "published_at": "2026-12-12T15:54:34+0800",
+      "remote_slug": "dlurszgts",
+      "status": "published",
+      "title": "AI 自动化服务商做培训与陪跑，这几条规则不写清就会扯皮"
+    },
+    "crowd-320": {
+      "published_at": "2026-12-12T15:54:35+0800",
+      "remote_slug": "aunpqsp9p",
+      "status": "published",
+      "title": "站在客户那边看培训与陪跑：他们真正怕的是什么"
+    },
+    "crowd-322": {
+      "published_at": "2026-12-12T15:54:35+0800",
+      "remote_slug": "fv3xteygc",
+      "status": "published",
+      "title": "客户为什么愿意为效果对赌多付一次钱"
+    },
+    "crowd-324": {
+      "published_at": "2026-12-12T15:54:36+0800",
+      "remote_slug": "ztbn2sagc",
+      "status": "published",
+      "title": "AI 自动化服务商怎么做效果对赌：一句话、三步、当天能上线"
+    },
+    "crowd-326": {
+      "published_at": "2026-12-12T15:54:37+0800",
+      "remote_slug": "8bfrtd7b",
+      "status": "published",
+      "title": "客户为什么愿意为付费专栏多付一次钱"
+    },
+    "crowd-328": {
+      "published_at": "2026-12-12T15:54:38+0800",
+      "remote_slug": "mrij7qudv",
+      "status": "published",
+      "title": "公众号作者怎么做付费专栏：一句话、三步、当天能上线"
+    },
+    "crowd-330": {
+      "published_at": "2026-12-12T15:54:39+0800",
+      "remote_slug": "yh5cujaxw",
+      "status": "published",
+      "title": "公众号作者做付费专栏，最不该省的是这一步"
+    },
+    "crowd-332": {
+      "published_at": "2026-12-12T15:54:39+0800",
+      "remote_slug": "wdx8e2vqc",
+      "status": "published",
+      "title": "读者打赏做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-334": {
+      "published_at": "2026-12-12T15:54:40+0800",
+      "remote_slug": "cwyghdeak",
+      "status": "published",
+      "title": "读者打赏真正的门槛，不是工具，是公众号作者自己的流程"
+    },
+    "crowd-336": {
+      "published_at": "2026-12-12T15:54:41+0800",
+      "remote_slug": "aunpqtpqy",
+      "status": "published",
+      "title": "公众号作者不缺客户，缺的是把广告位报价跑完的那条流水线"
+    },
+    "crowd-338": {
+      "published_at": "2026-12-12T15:54:42+0800",
+      "remote_slug": "behsuukcc",
+      "status": "published",
+      "title": "一个公众号作者的广告位报价：从一天回几十条消息，到不用回"
+    },
+    "crowd-340": {
+      "published_at": "2026-12-12T15:54:43+0800",
+      "remote_slug": "4cvdmubmt",
+      "status": "published",
+      "title": "广告位报价里最容易出事的三个环节，公众号作者要提前写清"
+    },
+    "crowd-342": {
+      "published_at": "2026-12-12T15:54:44+0800",
+      "remote_slug": "nzgleupf3",
+      "status": "published",
+      "title": "公众号作者做资料包领取，这几条规则不写清就会扯皮"
+    },
+    "crowd-344": {
+      "published_at": "2026-12-12T15:54:44+0800",
+      "remote_slug": "j6at3nkc5",
+      "status": "published",
+      "title": "站在客户那边看资料包领取：他们真正怕的是什么"
+    },
+    "crowd-346": {
+      "published_at": "2026-12-12T15:54:45+0800",
+      "remote_slug": "tkahwtmvl",
+      "status": "published",
+      "title": "客户为什么愿意为线下活动报名多付一次钱"
+    },
+    "crowd-348": {
+      "published_at": "2026-12-12T15:54:46+0800",
+      "remote_slug": "amtexq6ff",
+      "status": "published",
+      "title": "公众号作者怎么做线下活动报名：一句话、三步、当天能上线"
+    },
+    "crowd-350": {
+      "published_at": "2026-12-12T15:54:47+0800",
+      "remote_slug": "behsu8knb",
+      "status": "published",
+      "title": "公众号作者做线下活动报名，最不该省的是这一步"
+    },
+    "crowd-352": {
+      "published_at": "2026-12-12T15:54:48+0800",
+      "remote_slug": "ejztfyixm",
+      "status": "published",
+      "title": "小红书博主怎么做主页挂链接：一句话、三步、当天能上线"
+    },
+    "crowd-354": {
+      "published_at": "2026-12-12T15:54:48+0800",
+      "remote_slug": "aunpqgpad",
+      "status": "published",
+      "title": "小红书博主做主页挂链接，最不该省的是这一步"
+    },
+    "crowd-356": {
+      "published_at": "2026-12-12T15:54:49+0800",
+      "remote_slug": "vyr3aqlxx",
+      "status": "published",
+      "title": "私信咨询转化做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-358": {
+      "published_at": "2026-12-12T15:54:50+0800",
+      "remote_slug": "yh5cuzara",
+      "status": "published",
+      "title": "私信咨询转化真正的门槛，不是工具，是小红书博主自己的流程"
+    },
+    "crowd-360": {
+      "published_at": "2026-12-12T15:54:51+0800",
+      "remote_slug": "behsuxk3n",
+      "status": "published",
+      "title": "小红书博主的私信咨询转化改造记：改完之后，他多做成了什么"
+    },
+    "crowd-362": {
+      "published_at": "2026-12-12T15:54:52+0800",
+      "remote_slug": "nqbcdz2ez",
+      "status": "published",
+      "title": "一个小红书博主的电子资料售卖：从一天回几十条消息，到不用回"
+    },
+    "crowd-364": {
+      "published_at": "2026-12-12T15:54:52+0800",
+      "remote_slug": "f4fwaigzk",
+      "status": "published",
+      "title": "电子资料售卖里最容易出事的三个环节，小红书博主要提前写清"
+    },
+    "crowd-366": {
+      "published_at": "2026-12-12T15:54:53+0800",
+      "remote_slug": "8bfrtu7ur",
+      "status": "published",
+      "title": "小红书博主做品牌合作报价，这几条规则不写清就会扯皮"
+    },
+    "crowd-368": {
+      "published_at": "2026-12-12T15:54:54+0800",
+      "remote_slug": "ytlykezmz",
+      "status": "published",
+      "title": "站在客户那边看品牌合作报价：他们真正怕的是什么"
+    },
+    "crowd-370": {
+      "published_at": "2026-12-12T15:54:55+0800",
+      "remote_slug": "px2qny3ce",
+      "status": "published",
+      "title": "品牌合作报价从零到跑通，小红书博主只需要改三件事"
+    },
+    "crowd-372": {
+      "published_at": "2026-12-12T15:54:55+0800",
+      "remote_slug": "vsc7ikhue",
+      "status": "published",
+      "title": "小红书博主怎么做粉丝群会员：一句话、三步、当天能上线"
+    },
+    "crowd-374": {
+      "published_at": "2026-12-12T15:54:56+0800",
+      "remote_slug": "2skegtqqh",
+      "status": "published",
+      "title": "小红书博主做粉丝群会员，最不该省的是这一步"
+    },
+    "crowd-376": {
+      "published_at": "2026-12-12T15:54:57+0800",
+      "remote_slug": "px2qn63f",
+      "status": "published",
+      "title": "短视频创作者怎么做课程挂载：一句话、三步、当天能上线"
+    },
+    "crowd-378": {
+      "published_at": "2026-12-12T15:54:58+0800",
+      "remote_slug": "qfekl8skk",
+      "status": "published",
+      "title": "短视频创作者做课程挂载，最不该省的是这一步"
+    },
+    "crowd-380": {
+      "published_at": "2026-12-12T15:54:58+0800",
+      "remote_slug": "7ng4mpwis",
+      "status": "published",
+      "title": "短视频创作者不缺客户，缺的是把课程挂载跑完的那条流水线"
+    },
+    "crowd-382": {
+      "published_at": "2026-12-12T15:54:59+0800",
+      "remote_slug": "gjdz9hcxa",
+      "status": "published",
+      "title": "私域导流真正的门槛，不是工具，是短视频创作者自己的流程"
+    },
+    "crowd-384": {
+      "published_at": "2026-12-12T15:55:00+0800",
+      "remote_slug": "fv3xtkyt",
+      "status": "published",
+      "title": "短视频创作者的私域导流改造记：改完之后，他多做成了什么"
+    },
+    "crowd-386": {
+      "published_at": "2026-12-12T15:55:01+0800",
+      "remote_slug": "8bfrt37dg",
+      "status": "published",
+      "title": "一个短视频创作者的素材包售卖：从一天回几十条消息，到不用回"
+    },
+    "crowd-388": {
+      "published_at": "2026-12-12T15:55:02+0800",
+      "remote_slug": "7ng4mtwhr",
+      "status": "published",
+      "title": "素材包售卖里最容易出事的三个环节，短视频创作者要提前写清"
+    },
+    "crowd-390": {
+      "published_at": "2026-12-12T15:55:02+0800",
+      "remote_slug": "6uuicvwms",
+      "status": "published",
+      "title": "客户为什么愿意为素材包售卖多付一次钱"
+    },
+    "crowd-392": {
+      "published_at": "2026-12-12T15:55:03+0800",
+      "remote_slug": "qfeklbsn6",
+      "status": "published",
+      "title": "站在客户那边看直播带货定金：他们真正怕的是什么"
+    },
+    "crowd-394": {
+      "published_at": "2026-12-12T15:55:04+0800",
+      "remote_slug": "nqbcd72p9",
+      "status": "published",
+      "title": "直播带货定金从零到跑通，短视频创作者只需要改三件事"
+    },
+    "crowd-396": {
+      "published_at": "2026-12-12T15:55:04+0800",
+      "remote_slug": "uz8xwwdg4",
+      "status": "published",
+      "title": "短视频创作者怎么做商单交付：一句话、三步、当天能上线"
+    },
+    "crowd-398": {
+      "published_at": "2026-12-12T15:55:05+0800",
+      "remote_slug": "r5xqnuzsf",
+      "status": "published",
+      "title": "短视频创作者做商单交付，最不该省的是这一步"
+    },
+    "crowd-400": {
+      "published_at": "2026-12-12T15:55:06+0800",
+      "remote_slug": "wdx8eyvgg",
+      "status": "published",
+      "title": "短视频创作者不缺客户，缺的是把商单交付跑完的那条流水线"
+    },
+    "crowd-402": {
+      "published_at": "2026-12-12T15:55:07+0800",
+      "remote_slug": "5enyqptge",
+      "status": "published",
+      "title": "插画师做约稿定金，最不该省的是这一步"
+    },
+    "crowd-404": {
+      "published_at": "2026-12-12T15:55:08+0800",
+      "remote_slug": "da7bjusk5",
+      "status": "published",
+      "title": "插画师不缺客户，缺的是把约稿定金跑完的那条流水线"
+    },
+    "crowd-406": {
+      "published_at": "2026-12-12T15:55:08+0800",
+      "remote_slug": "cwyghxeky",
+      "status": "published",
+      "title": "插画商用授权真正的门槛，不是工具，是插画师自己的流程"
+    },
+    "crowd-408": {
+      "published_at": "2026-12-12T15:55:09+0800",
+      "remote_slug": "cksarceah",
+      "status": "published",
+      "title": "插画师的插画商用授权改造记：改完之后，他多做成了什么"
+    },
+    "crowd-410": {
+      "published_at": "2026-12-12T15:55:10+0800",
+      "remote_slug": "j6at5fkjy",
+      "status": "published",
+      "title": "插画师做插画商用授权，这几条规则不写清就会扯皮"
+    },
+    "crowd-412": {
+      "published_at": "2026-12-12T15:55:11+0800",
+      "remote_slug": "yh5cxwawl",
+      "status": "published",
+      "title": "周边预售里最容易出事的三个环节，插画师要提前写清"
+    },
+    "crowd-414": {
+      "published_at": "2026-12-12T15:55:11+0800",
+      "remote_slug": "mrijw9ucd",
+      "status": "published",
+      "title": "客户为什么愿意为周边预售多付一次钱"
+    },
+    "crowd-416": {
+      "published_at": "2026-12-12T15:55:12+0800",
+      "remote_slug": "uz8xjrdds",
+      "status": "published",
+      "title": "站在客户那边看头像定制：他们真正怕的是什么"
+    },
+    "crowd-418": {
+      "published_at": "2026-12-12T15:55:13+0800",
+      "remote_slug": "phcjlhqha",
+      "status": "published",
+      "title": "头像定制从零到跑通，插画师只需要改三件事"
+    },
+    "crowd-420": {
+      "published_at": "2026-12-12T15:55:14+0800",
+      "remote_slug": "6uuiedwmu",
+      "status": "published",
+      "title": "头像定制做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-422": {
+      "published_at": "2026-12-12T15:55:14+0800",
+      "remote_slug": "phcjlfqcp",
+      "status": "published",
+      "title": "插画师做课程售卖，最不该省的是这一步"
+    },
+    "crowd-424": {
+      "published_at": "2026-12-12T15:55:15+0800",
+      "remote_slug": "md6mhcrev",
+      "status": "published",
+      "title": "插画师不缺客户，缺的是把课程售卖跑完的那条流水线"
+    },
+    "crowd-426": {
+      "published_at": "2026-12-12T15:55:16+0800",
+      "remote_slug": "kvm9skdye",
+      "status": "published",
+      "title": "漫画作者做连载付费，最不该省的是这一步"
+    },
+    "crowd-428": {
+      "published_at": "2026-12-12T15:55:17+0800",
+      "remote_slug": "ixhmtq83k",
+      "status": "published",
+      "title": "漫画作者不缺客户，缺的是把连载付费跑完的那条流水线"
+    },
+    "crowd-430": {
+      "published_at": "2026-12-12T15:55:17+0800",
+      "remote_slug": "rgwuml46p",
+      "status": "published",
+      "title": "一个漫画作者的连载付费：从一天回几十条消息，到不用回"
+    },
+    "crowd-432": {
+      "published_at": "2026-12-12T15:55:18+0800",
+      "remote_slug": "hrk6agfhe",
+      "status": "published",
+      "title": "漫画作者的单行本预售改造记：改完之后，他多做成了什么"
+    },
+    "crowd-434": {
+      "published_at": "2026-12-12T15:55:19+0800",
+      "remote_slug": "fv3xu9yq7",
+      "status": "published",
+      "title": "漫画作者做单行本预售，这几条规则不写清就会扯皮"
+    },
+    "crowd-436": {
+      "published_at": "2026-12-12T15:55:20+0800",
+      "remote_slug": "vsc785h4d",
+      "status": "published",
+      "title": "角色授权里最容易出事的三个环节，漫画作者要提前写清"
+    },
+    "crowd-438": {
+      "published_at": "2026-12-12T15:55:20+0800",
+      "remote_slug": "laz53djws",
+      "status": "published",
+      "title": "客户为什么愿意为角色授权多付一次钱"
+    },
+    "crowd-440": {
+      "published_at": "2026-12-12T15:55:21+0800",
+      "remote_slug": "nqbcgm2z7",
+      "status": "published",
+      "title": "漫画作者怎么做角色授权：一句话、三步、当天能上线"
+    },
+    "crowd-442": {
+      "published_at": "2026-12-12T15:55:22+0800",
+      "remote_slug": "wdx8itvmj",
+      "status": "published",
+      "title": "约稿排期从零到跑通，漫画作者只需要改三件事"
+    },
+    "crowd-444": {
+      "published_at": "2026-12-12T15:55:23+0800",
+      "remote_slug": "ytlyfvz3x",
+      "status": "published",
+      "title": "约稿排期做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-446": {
+      "published_at": "2026-12-12T15:55:23+0800",
+      "remote_slug": "dlur9ugsm",
+      "status": "published",
+      "title": "漫画作者做粉丝赞助，最不该省的是这一步"
+    },
+    "crowd-448": {
+      "published_at": "2026-12-12T15:55:24+0800",
+      "remote_slug": "gbyvwytxg",
+      "status": "published",
+      "title": "漫画作者不缺客户，缺的是把粉丝赞助跑完的那条流水线"
+    },
+    "crowd-450": {
+      "published_at": "2026-12-12T15:55:25+0800",
+      "remote_slug": "6uuiexwau",
+      "status": "published",
+      "title": "一个漫画作者的粉丝赞助：从一天回几十条消息，到不用回"
+    },
+    "crowd-452": {
+      "published_at": "2026-12-12T15:55:26+0800",
+      "remote_slug": "f4fw6agnj",
+      "status": "published",
+      "title": "播客主不缺客户，缺的是把会员订阅跑完的那条流水线"
+    },
+    "crowd-454": {
+      "published_at": "2026-12-12T15:55:26+0800",
+      "remote_slug": "md6mhvrhi",
+      "status": "published",
+      "title": "一个播客主的会员订阅：从一天回几十条消息，到不用回"
+    },
+    "crowd-456": {
+      "published_at": "2026-12-12T15:55:27+0800",
+      "remote_slug": "da7bxxs8m",
+      "status": "published",
+      "title": "播客主的单集付费改造记：改完之后，他多做成了什么"
+    },
+    "crowd-458": {
+      "published_at": "2026-12-12T15:55:28+0800",
+      "remote_slug": "vsc787h6j",
+      "status": "published",
+      "title": "播客主做单集付费，这几条规则不写清就会扯皮"
+    },
+    "crowd-460": {
+      "published_at": "2026-12-12T15:55:29+0800",
+      "remote_slug": "f4fw6vgzx",
+      "status": "published",
+      "title": "站在客户那边看单集付费：他们真正怕的是什么"
+    },
+    "crowd-462": {
+      "published_at": "2026-12-12T15:55:30+0800",
+      "remote_slug": "u8qhzgxcs",
+      "status": "published",
+      "title": "客户为什么愿意为赞助口播多付一次钱"
+    },
+    "crowd-464": {
+      "published_at": "2026-12-12T15:55:30+0800",
+      "remote_slug": "xnrdkcb6e",
+      "status": "published",
+      "title": "播客主怎么做赞助口播：一句话、三步、当天能上线"
+    },
+    "crowd-466": {
+      "published_at": "2026-12-12T15:55:31+0800",
+      "remote_slug": "j6at5ckwh",
+      "status": "published",
+      "title": "线下录制票从零到跑通，播客主只需要改三件事"
+    },
+    "crowd-468": {
+      "published_at": "2026-12-12T15:55:32+0800",
+      "remote_slug": "md6mh9rkn",
+      "status": "published",
+      "title": "线下录制票做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-470": {
+      "published_at": "2026-12-12T15:55:33+0800",
+      "remote_slug": "qfekjwssn",
+      "status": "published",
+      "title": "线下录制票真正的门槛，不是工具，是播客主自己的流程"
+    },
+    "crowd-472": {
+      "published_at": "2026-12-12T15:55:34+0800",
+      "remote_slug": "amtecx67t",
+      "status": "published",
+      "title": "播客主不缺客户，缺的是把音频授权跑完的那条流水线"
+    },
+    "crowd-474": {
+      "published_at": "2026-12-12T15:55:34+0800",
+      "remote_slug": "2skecyqq7",
+      "status": "published",
+      "title": "一个播客主的音频授权：从一天回几十条消息，到不用回"
+    },
+    "crowd-476": {
+      "published_at": "2026-12-12T15:55:35+0800",
+      "remote_slug": "behsd5kmd",
+      "status": "published",
+      "title": "知识付费博主不缺客户，缺的是把电子书跑完的那条流水线"
+    },
+    "crowd-478": {
+      "published_at": "2026-12-12T15:55:36+0800",
+      "remote_slug": "w2tb4jjyd",
+      "status": "published",
+      "title": "一个知识付费博主的电子书：从一天回几十条消息，到不用回"
+    },
+    "crowd-480": {
+      "published_at": "2026-12-12T15:55:37+0800",
+      "remote_slug": "tkahvpmnv",
+      "status": "published",
+      "title": "电子书里最容易出事的三个环节，知识付费博主要提前写清"
+    },
+    "crowd-482": {
+      "published_at": "2026-12-12T15:55:37+0800",
+      "remote_slug": "w2tb4kjk7",
+      "status": "published",
+      "title": "知识付费博主做专栏订阅，这几条规则不写清就会扯皮"
+    },
+    "crowd-484": {
+      "published_at": "2026-12-12T15:55:38+0800",
+      "remote_slug": "rgwumt4hr",
+      "status": "published",
+      "title": "站在客户那边看专栏订阅：他们真正怕的是什么"
+    },
+    "crowd-486": {
+      "published_at": "2026-12-12T15:55:39+0800",
+      "remote_slug": "phcjldqag",
+      "status": "published",
+      "title": "客户为什么愿意为训练营多付一次钱"
+    },
+    "crowd-488": {
+      "published_at": "2026-12-12T15:55:40+0800",
+      "remote_slug": "vyr3pxlbp",
+      "status": "published",
+      "title": "知识付费博主怎么做训练营：一句话、三步、当天能上线"
+    },
+    "crowd-490": {
+      "published_at": "2026-12-12T15:55:40+0800",
+      "remote_slug": "wdx8isvlk",
+      "status": "published",
+      "title": "知识付费博主做训练营，最不该省的是这一步"
+    },
+    "crowd-492": {
+      "published_at": "2026-12-12T15:55:41+0800",
+      "remote_slug": "93j2nrrvj",
+      "status": "published",
+      "title": "咨询时段做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-494": {
+      "published_at": "2026-12-12T15:55:42+0800",
+      "remote_slug": "u8qhzlxm4",
+      "status": "published",
+      "title": "咨询时段真正的门槛，不是工具，是知识付费博主自己的流程"
+    },
+    "crowd-496": {
+      "published_at": "2026-12-12T15:55:43+0800",
+      "remote_slug": "r5xq2kzth",
+      "status": "published",
+      "title": "知识付费博主不缺客户，缺的是把企业采购跑完的那条流水线"
+    },
+    "crowd-498": {
+      "published_at": "2026-12-12T15:55:43+0800",
+      "remote_slug": "u8qhzjxi7",
+      "status": "published",
+      "title": "一个知识付费博主的企业采购：从一天回几十条消息，到不用回"
+    },
+    "crowd-500": {
+      "published_at": "2026-12-12T15:55:44+0800",
+      "remote_slug": "93j2nkrkr",
+      "status": "published",
+      "title": "企业采购里最容易出事的三个环节，知识付费博主要提前写清"
+    },
+    "crowd-502": {
+      "published_at": "2026-12-12T15:55:45+0800",
+      "remote_slug": "2skecrqry",
+      "status": "published",
+      "title": "一个模板素材作者的单份售卖：从一天回几十条消息，到不用回"
+    },
+    "crowd-504": {
+      "published_at": "2026-12-12T15:55:46+0800",
+      "remote_slug": "uz8xjbdry",
+      "status": "published",
+      "title": "单份售卖里最容易出事的三个环节，模板素材作者要提前写清"
+    },
+    "crowd-506": {
+      "published_at": "2026-12-12T15:55:46+0800",
+      "remote_slug": "da7bxksxr",
+      "status": "published",
+      "title": "模板素材作者做合集打包，这几条规则不写清就会扯皮"
+    },
+    "crowd-508": {
+      "published_at": "2026-12-12T15:55:47+0800",
+      "remote_slug": "amtecg6f9",
+      "status": "published",
+      "title": "站在客户那边看合集打包：他们真正怕的是什么"
+    },
+    "crowd-510": {
+      "published_at": "2026-12-12T15:55:48+0800",
+      "remote_slug": "3cqsqf5b4",
+      "status": "published",
+      "title": "合集打包从零到跑通，模板素材作者只需要改三件事"
+    },
+    "crowd-512": {
+      "published_at": "2026-12-12T15:55:49+0800",
+      "remote_slug": "r5xq2lztz",
+      "status": "published",
+      "title": "模板素材作者怎么做会员制：一句话、三步、当天能上线"
+    },
+    "crowd-514": {
+      "published_at": "2026-12-12T15:55:49+0800",
+      "remote_slug": "cwygfme2u",
+      "status": "published",
+      "title": "模板素材作者做会员制，最不该省的是这一步"
+    },
+    "crowd-516": {
+      "published_at": "2026-12-12T15:55:50+0800",
+      "remote_slug": "sgvfkey9k",
+      "status": "published",
+      "title": "定制改版做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-518": {
+      "published_at": "2026-12-12T15:55:51+0800",
+      "remote_slug": "vyr3phlmc",
+      "status": "published",
+      "title": "定制改版真正的门槛，不是工具，是模板素材作者自己的流程"
+    },
+    "crowd-520": {
+      "published_at": "2026-12-12T15:55:52+0800",
+      "remote_slug": "dlur9sgve",
+      "status": "published",
+      "title": "模板素材作者的定制改版改造记：改完之后，他多做成了什么"
+    },
+    "crowd-522": {
+      "published_at": "2026-12-12T15:55:52+0800",
+      "remote_slug": "rgwumq4bn",
+      "status": "published",
+      "title": "一个模板素材作者的授权使用范围：从一天回几十条消息，到不用回"
+    },
+    "crowd-524": {
+      "published_at": "2026-12-12T15:55:53+0800",
+      "remote_slug": "cksazhewb",
+      "status": "published",
+      "title": "授权使用范围里最容易出事的三个环节，模板素材作者要提前写清"
+    },
+    "crowd-526": {
+      "published_at": "2026-12-12T15:55:54+0800",
+      "remote_slug": "zmjayxhjt",
+      "status": "published",
+      "title": "一个手作文创创作者的现货与预售：从一天回几十条消息，到不用回"
+    },
+    "crowd-528": {
+      "published_at": "2026-12-12T15:55:55+0800",
+      "remote_slug": "jqmkbtxym",
+      "status": "published",
+      "title": "现货与预售里最容易出事的三个环节，手作文创创作者要提前写清"
+    },
+    "crowd-530": {
+      "published_at": "2026-12-12T15:55:55+0800",
+      "remote_slug": "u8qhzsxjb",
+      "status": "published",
+      "title": "客户为什么愿意为现货与预售多付一次钱"
+    },
+    "crowd-532": {
+      "published_at": "2026-12-12T15:55:56+0800",
+      "remote_slug": "ixhmtp82b",
+      "status": "published",
+      "title": "站在客户那边看定制排期：他们真正怕的是什么"
+    },
+    "crowd-534": {
+      "published_at": "2026-12-12T15:55:57+0800",
+      "remote_slug": "3cqsqd5vm",
+      "status": "published",
+      "title": "定制排期从零到跑通，手作文创创作者只需要改三件事"
+    },
+    "crowd-536": {
+      "published_at": "2026-12-12T15:55:58+0800",
+      "remote_slug": "gbyvwqteu",
+      "status": "published",
+      "title": "手作文创创作者怎么做材料包：一句话、三步、当天能上线"
+    },
+    "crowd-538": {
+      "published_at": "2026-12-12T15:55:59+0800",
+      "remote_slug": "cwygf3esd",
+      "status": "published",
+      "title": "手作文创创作者做材料包，最不该省的是这一步"
+    },
+    "crowd-540": {
+      "published_at": "2026-12-12T15:56:00+0800",
+      "remote_slug": "vyr3pdled",
+      "status": "published",
+      "title": "手作文创创作者不缺客户，缺的是把材料包跑完的那条流水线"
+    },
+    "crowd-542": {
+      "published_at": "2026-12-12T15:56:01+0800",
+      "remote_slug": "kwputvfh2",
+      "status": "published",
+      "title": "线下市集真正的门槛，不是工具，是手作文创创作者自己的流程"
+    },
+    "crowd-544": {
+      "published_at": "2026-12-12T15:56:01+0800",
+      "remote_slug": "uz8xjvdg4",
+      "status": "published",
+      "title": "手作文创创作者的线下市集改造记：改完之后，他多做成了什么"
+    },
+    "crowd-546": {
+      "published_at": "2026-12-12T15:56:02+0800",
+      "remote_slug": "4cvdumbta",
+      "status": "published",
+      "title": "一个手作文创创作者的破损与退换：从一天回几十条消息，到不用回"
+    },
+    "crowd-548": {
+      "published_at": "2026-12-12T15:56:03+0800",
+      "remote_slug": "3cqsqp5uz",
+      "status": "published",
+      "title": "破损与退换里最容易出事的三个环节，手作文创创作者要提前写清"
+    },
+    "crowd-550": {
+      "published_at": "2026-12-12T15:56:04+0800",
+      "remote_slug": "j6at5jkcc",
+      "status": "published",
+      "title": "客户为什么愿意为破损与退换多付一次钱"
+    },
+    "crowd-552": {
+      "published_at": "2026-12-12T15:56:05+0800",
+      "remote_slug": "u8qhhcxil",
+      "status": "published",
+      "title": "内购与激活码里最容易出事的三个环节，独立游戏与小工具作者要提前写清"
+    },
+    "crowd-554": {
+      "published_at": "2026-12-12T15:56:05+0800",
+      "remote_slug": "rgwuub4w",
+      "status": "published",
+      "title": "客户为什么愿意为内购与激活码多付一次钱"
+    },
+    "crowd-556": {
+      "published_at": "2026-12-12T15:56:06+0800",
+      "remote_slug": "hrk66tfht",
+      "status": "published",
+      "title": "站在客户那边看赞助版：他们真正怕的是什么"
+    },
+    "crowd-558": {
+      "published_at": "2026-12-12T15:56:07+0800",
+      "remote_slug": "h9ewwsmjg",
+      "status": "published",
+      "title": "赞助版从零到跑通，独立游戏与小工具作者只需要改三件事"
+    },
+    "crowd-560": {
+      "published_at": "2026-12-12T15:56:08+0800",
+      "remote_slug": "amteem6ts",
+      "status": "published",
+      "title": "赞助版做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-562": {
+      "published_at": "2026-12-12T15:56:08+0800",
+      "remote_slug": "behssekn",
+      "status": "published",
+      "title": "独立游戏与小工具作者做素材包，最不该省的是这一步"
+    },
+    "crowd-564": {
+      "published_at": "2026-12-12T15:56:09+0800",
+      "remote_slug": "qydvvznzn",
+      "status": "published",
+      "title": "独立游戏与小工具作者不缺客户，缺的是把素材包跑完的那条流水线"
+    },
+    "crowd-566": {
+      "published_at": "2026-12-12T15:56:10+0800",
+      "remote_slug": "r5xqquzcs",
+      "status": "published",
+      "title": "定制开发真正的门槛，不是工具，是独立游戏与小工具作者自己的流程"
+    },
+    "crowd-568": {
+      "published_at": "2026-12-12T15:56:10+0800",
+      "remote_slug": "da7bb3srr",
+      "status": "published",
+      "title": "独立游戏与小工具作者的定制开发改造记：改完之后，他多做成了什么"
+    },
+    "crowd-570": {
+      "published_at": "2026-12-12T15:56:11+0800",
+      "remote_slug": "spwnnt9xe",
+      "status": "published",
+      "title": "独立游戏与小工具作者做定制开发，这几条规则不写清就会扯皮"
+    },
+    "crowd-572": {
+      "published_at": "2026-12-12T15:56:12+0800",
+      "remote_slug": "8bfrrn7dp",
+      "status": "published",
+      "title": "更新订阅里最容易出事的三个环节，独立游戏与小工具作者要提前写清"
+    },
+    "crowd-574": {
+      "published_at": "2026-12-12T15:56:13+0800",
+      "remote_slug": "phcjjrq67",
+      "status": "published",
+      "title": "客户为什么愿意为更新订阅多付一次钱"
+    },
+    "crowd-576": {
+      "published_at": "2026-12-12T15:56:13+0800",
+      "remote_slug": "dlurragls",
+      "status": "published",
+      "title": "线上计划里最容易出事的三个环节，健身教练个人IP要提前写清"
+    },
+    "crowd-578": {
+      "published_at": "2026-12-12T15:56:14+0800",
+      "remote_slug": "tkahhlmkg",
+      "status": "published",
+      "title": "客户为什么愿意为线上计划多付一次钱"
+    },
+    "crowd-580": {
+      "published_at": "2026-12-12T15:56:15+0800",
+      "remote_slug": "ytlyygzp",
+      "status": "published",
+      "title": "健身教练个人IP怎么做线上计划：一句话、三步、当天能上线"
+    },
+    "crowd-582": {
+      "published_at": "2026-12-12T15:56:16+0800",
+      "remote_slug": "r5xqq7zs2",
+      "status": "published",
+      "title": "打卡社群从零到跑通，健身教练个人IP只需要改三件事"
+    },
+    "crowd-584": {
+      "published_at": "2026-12-12T15:56:16+0800",
+      "remote_slug": "dlurrvgkp",
+      "status": "published",
+      "title": "打卡社群做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-586": {
+      "published_at": "2026-12-12T15:56:17+0800",
+      "remote_slug": "u8qhhnxwi",
+      "status": "published",
+      "title": "健身教练个人IP做一对一视频课，最不该省的是这一步"
+    },
+    "crowd-588": {
+      "published_at": "2026-12-12T15:56:18+0800",
+      "remote_slug": "ef9ppsvze",
+      "status": "published",
+      "title": "健身教练个人IP不缺客户，缺的是把一对一视频课跑完的那条流水线"
+    },
+    "crowd-590": {
+      "published_at": "2026-12-12T15:56:19+0800",
+      "remote_slug": "xnrddrbsq",
+      "status": "published",
+      "title": "一个健身教练个人IP的一对一视频课：从一天回几十条消息，到不用回"
+    },
+    "crowd-592": {
+      "published_at": "2026-12-12T15:56:19+0800",
+      "remote_slug": "vyr33rlqy",
+      "status": "published",
+      "title": "健身教练个人IP的线下团课改造记：改完之后，他多做成了什么"
+    },
+    "crowd-594": {
+      "published_at": "2026-12-12T15:56:20+0800",
+      "remote_slug": "vyr33zldx",
+      "status": "published",
+      "title": "健身教练个人IP做线下团课，这几条规则不写清就会扯皮"
+    },
+    "crowd-596": {
+      "published_at": "2026-12-12T15:56:21+0800",
+      "remote_slug": "gbyvv6tmj",
+      "status": "published",
+      "title": "学员续费提醒里最容易出事的三个环节，健身教练个人IP要提前写清"
+    },
+    "crowd-598": {
+      "published_at": "2026-12-12T15:56:22+0800",
+      "remote_slug": "qfekkjsxn",
+      "status": "published",
+      "title": "客户为什么愿意为学员续费提醒多付一次钱"
+    },
+    "crowd-600": {
+      "published_at": "2026-12-12T15:56:23+0800",
+      "remote_slug": "kvm999dzn",
+      "status": "published",
+      "title": "健身教练个人IP怎么做学员续费提醒：一句话、三步、当天能上线"
+    },
+    "crowd-602": {
+      "published_at": "2026-12-12T15:56:23+0800",
+      "remote_slug": "uz8xxxdtr",
+      "status": "published",
+      "title": "客户为什么愿意为约拍档期多付一次钱"
+    },
+    "crowd-604": {
+      "published_at": "2026-12-12T15:56:24+0800",
+      "remote_slug": "qydvvlnun",
+      "status": "published",
+      "title": "摄影爱好者转商单怎么做约拍档期：一句话、三步、当天能上线"
+    },
+    "crowd-606": {
+      "published_at": "2026-12-12T15:56:25+0800",
+      "remote_slug": "amtee8672",
+      "status": "published",
+      "title": "成片交付从零到跑通，摄影爱好者转商单只需要改三件事"
+    },
+    "crowd-608": {
+      "published_at": "2026-12-12T15:56:26+0800",
+      "remote_slug": "5enyyftgs",
+      "status": "published",
+      "title": "成片交付做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-610": {
+      "published_at": "2026-12-12T15:56:26+0800",
+      "remote_slug": "px2qqz3ve",
+      "status": "published",
+      "title": "成片交付真正的门槛，不是工具，是摄影爱好者转商单自己的流程"
+    },
+    "crowd-612": {
+      "published_at": "2026-12-12T15:56:27+0800",
+      "remote_slug": "j6attekpv",
+      "status": "published",
+      "title": "摄影爱好者转商单不缺客户，缺的是把二次修图跑完的那条流水线"
+    },
+    "crowd-614": {
+      "published_at": "2026-12-12T15:56:28+0800",
+      "remote_slug": "4cvddabau",
+      "status": "published",
+      "title": "一个摄影爱好者转商单的二次修图：从一天回几十条消息，到不用回"
+    },
+    "crowd-616": {
+      "published_at": "2026-12-12T15:56:29+0800",
+      "remote_slug": "yh5ccjagx",
+      "status": "published",
+      "title": "摄影爱好者转商单的场景租赁改造记：改完之后，他多做成了什么"
+    },
+    "crowd-618": {
+      "published_at": "2026-12-12T15:56:30+0800",
+      "remote_slug": "amteex6q",
+      "status": "published",
+      "title": "摄影爱好者转商单做场景租赁，这几条规则不写清就会扯皮"
+    },
+    "crowd-620": {
+      "published_at": "2026-12-12T15:56:30+0800",
+      "remote_slug": "aunppgpat",
+      "status": "published",
+      "title": "站在客户那边看场景租赁：他们真正怕的是什么"
+    },
+    "crowd-622": {
+      "published_at": "2026-12-12T15:56:31+0800",
+      "remote_slug": "x7sffdcjz",
+      "status": "published",
+      "title": "客户为什么愿意为客片授权多付一次钱"
+    },
+    "crowd-624": {
+      "published_at": "2026-12-12T15:56:32+0800",
+      "remote_slug": "u8qhhdxmz",
+      "status": "published",
+      "title": "摄影爱好者转商单怎么做客片授权：一句话、三步、当天能上线"
+    },
+    "crowd-626": {
+      "published_at": "2026-12-12T15:56:33+0800",
+      "remote_slug": "kwpuubfp8",
+      "status": "published",
+      "title": "客户为什么愿意为试音与报价多付一次钱"
+    },
+    "crowd-628": {
+      "published_at": "2026-12-12T15:56:33+0800",
+      "remote_slug": "vsc77qhpb",
+      "status": "published",
+      "title": "有声书配音创作者怎么做试音与报价：一句话、三步、当天能上线"
+    },
+    "crowd-630": {
+      "published_at": "2026-12-12T15:56:34+0800",
+      "remote_slug": "yh5ccqaqx",
+      "status": "published",
+      "title": "有声书配音创作者做试音与报价，最不该省的是这一步"
+    },
+    "crowd-632": {
+      "published_at": "2026-12-12T15:56:35+0800",
+      "remote_slug": "vyr33xlac",
+      "status": "published",
+      "title": "按条结算做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-634": {
+      "published_at": "2026-12-12T15:56:36+0800",
+      "remote_slug": "spwnnm9jd",
+      "status": "published",
+      "title": "按条结算真正的门槛，不是工具，是有声书配音创作者自己的流程"
+    },
+    "crowd-636": {
+      "published_at": "2026-12-12T15:56:36+0800",
+      "remote_slug": "u8qhhvxjh",
+      "status": "published",
+      "title": "有声书配音创作者不缺客户，缺的是把配音商用授权跑完的那条流水线"
+    },
+    "crowd-638": {
+      "published_at": "2026-12-12T15:56:37+0800",
+      "remote_slug": "vyr33nluy",
+      "status": "published",
+      "title": "一个有声书配音创作者的配音商用授权：从一天回几十条消息，到不用回"
+    },
+    "crowd-640": {
+      "published_at": "2026-12-12T15:56:38+0800",
+      "remote_slug": "j6attnk92",
+      "status": "published",
+      "title": "配音商用授权里最容易出事的三个环节，有声书配音创作者要提前写清"
+    },
+    "crowd-642": {
+      "published_at": "2026-12-12T15:56:39+0800",
+      "remote_slug": "ejzttaieh",
+      "status": "published",
+      "title": "有声书配音创作者做长期合作，这几条规则不写清就会扯皮"
+    },
+    "crowd-644": {
+      "published_at": "2026-12-12T15:56:39+0800",
+      "remote_slug": "6uuiihwxk",
+      "status": "published",
+      "title": "站在客户那边看长期合作：他们真正怕的是什么"
+    },
+    "crowd-646": {
+      "published_at": "2026-12-12T15:56:40+0800",
+      "remote_slug": "md6mm8r7v",
+      "status": "published",
+      "title": "客户为什么愿意为成品交付格式多付一次钱"
+    },
+    "crowd-648": {
+      "published_at": "2026-12-12T15:56:41+0800",
+      "remote_slug": "yh5cchaxu",
+      "status": "published",
+      "title": "有声书配音创作者怎么做成品交付格式：一句话、三步、当天能上线"
+    },
+    "crowd-650": {
+      "published_at": "2026-12-12T15:56:42+0800",
+      "remote_slug": "uz8xxkdaq",
+      "status": "published",
+      "title": "有声书配音创作者做成品交付格式，最不该省的是这一步"
+    },
+    "crowd-652": {
+      "published_at": "2026-12-12T15:56:42+0800",
+      "remote_slug": "j6attykpw",
+      "status": "published",
+      "title": "社区咖啡店怎么做咖啡储值卡：一句话、三步、当天能上线"
+    },
+    "crowd-654": {
+      "published_at": "2026-12-12T15:56:43+0800",
+      "remote_slug": "ytlyyczcs",
+      "status": "published",
+      "title": "社区咖啡店做咖啡储值卡，最不该省的是这一步"
+    },
+    "crowd-656": {
+      "published_at": "2026-12-12T15:56:44+0800",
+      "remote_slug": "7ng44sw6z",
+      "status": "published",
+      "title": "咖啡豆订阅做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-658": {
+      "published_at": "2026-12-12T15:56:45+0800",
+      "remote_slug": "4cvdd2bx9",
+      "status": "published",
+      "title": "咖啡豆订阅真正的门槛，不是工具，是社区咖啡店自己的流程"
+    },
+    "crowd-660": {
+      "published_at": "2026-12-12T15:56:45+0800",
+      "remote_slug": "kvm99ndwh",
+      "status": "published",
+      "title": "社区咖啡店的咖啡豆订阅改造记：改完之后，他多做成了什么"
+    },
+    "crowd-662": {
+      "published_at": "2026-12-12T15:56:46+0800",
+      "remote_slug": "3cqss65m4",
+      "status": "published",
+      "title": "一个社区咖啡店的团购券核销：从一天回几十条消息，到不用回"
+    },
+    "crowd-664": {
+      "published_at": "2026-12-12T15:56:47+0800",
+      "remote_slug": "h9ewwcmch",
+      "status": "published",
+      "title": "团购券核销里最容易出事的三个环节，社区咖啡店要提前写清"
+    },
+    "crowd-666": {
+      "published_at": "2026-12-12T15:56:47+0800",
+      "remote_slug": "laz55tjmz",
+      "status": "published",
+      "title": "社区咖啡店做企业下午茶，这几条规则不写清就会扯皮"
+    },
+    "crowd-668": {
+      "published_at": "2026-12-12T15:56:48+0800",
+      "remote_slug": "8bfrrz7dk",
+      "status": "published",
+      "title": "站在客户那边看企业下午茶：他们真正怕的是什么"
+    },
+    "crowd-670": {
+      "published_at": "2026-12-12T15:56:49+0800",
+      "remote_slug": "da7bbkse3",
+      "status": "published",
+      "title": "企业下午茶从零到跑通，社区咖啡店只需要改三件事"
+    },
+    "crowd-672": {
+      "published_at": "2026-12-12T15:56:50+0800",
+      "remote_slug": "ixhmma8wb",
+      "status": "published",
+      "title": "社区咖啡店怎么做新品预售：一句话、三步、当天能上线"
+    },
+    "crowd-674": {
+      "published_at": "2026-12-12T15:56:50+0800",
+      "remote_slug": "ixhmma8jv",
+      "status": "published",
+      "title": "社区咖啡店做新品预售，最不该省的是这一步"
+    },
+    "crowd-676": {
+      "published_at": "2026-12-12T15:56:51+0800",
+      "remote_slug": "hrk662f8y",
+      "status": "published",
+      "title": "烘焙私房甜品怎么做生日蛋糕预订：一句话、三步、当天能上线"
+    },
+    "crowd-678": {
+      "published_at": "2026-12-12T15:56:52+0800",
+      "remote_slug": "3cqssd5fk",
+      "status": "published",
+      "title": "烘焙私房甜品做生日蛋糕预订，最不该省的是这一步"
+    },
+    "crowd-680": {
+      "published_at": "2026-12-12T15:56:53+0800",
+      "remote_slug": "8bfrrt7rs",
+      "status": "published",
+      "title": "烘焙私房甜品不缺客户，缺的是把生日蛋糕预订跑完的那条流水线"
+    },
+    "crowd-682": {
+      "published_at": "2026-12-12T15:56:54+0800",
+      "remote_slug": "jqmkkexpg",
+      "status": "published",
+      "title": "节日礼盒预售真正的门槛，不是工具，是烘焙私房甜品自己的流程"
+    },
+    "crowd-684": {
+      "published_at": "2026-12-12T15:56:54+0800",
+      "remote_slug": "w2tbbcjkd",
+      "status": "published",
+      "title": "烘焙私房甜品的节日礼盒预售改造记：改完之后，他多做成了什么"
+    },
+    "crowd-686": {
+      "published_at": "2026-12-12T15:56:55+0800",
+      "remote_slug": "px2qq93iq",
+      "status": "published",
+      "title": "一个烘焙私房甜品的蛋糕团购拼单：从一天回几十条消息，到不用回"
+    },
+    "crowd-688": {
+      "published_at": "2026-12-12T15:56:56+0800",
+      "remote_slug": "tkahhhm54",
+      "status": "published",
+      "title": "蛋糕团购拼单里最容易出事的三个环节，烘焙私房甜品要提前写清"
+    },
+    "crowd-690": {
+      "published_at": "2026-12-12T15:56:56+0800",
+      "remote_slug": "px2qqr3c7",
+      "status": "published",
+      "title": "客户为什么愿意为蛋糕团购拼单多付一次钱"
+    },
+    "crowd-692": {
+      "published_at": "2026-12-12T15:56:57+0800",
+      "remote_slug": "aunpprpqe",
+      "status": "published",
+      "title": "站在客户那边看到店自提：他们真正怕的是什么"
+    },
+    "crowd-694": {
+      "published_at": "2026-12-12T15:56:58+0800",
+      "remote_slug": "3cqssp5jl",
+      "status": "published",
+      "title": "到店自提从零到跑通，烘焙私房甜品只需要改三件事"
+    },
+    "crowd-696": {
+      "published_at": "2026-12-12T15:56:59+0800",
+      "remote_slug": "px2qqp3zl",
+      "status": "published",
+      "title": "烘焙私房甜品怎么做定制文案：一句话、三步、当天能上线"
+    },
+    "crowd-698": {
+      "published_at": "2026-12-12T15:56:59+0800",
+      "remote_slug": "u8qhhuxx2",
+      "status": "published",
+      "title": "烘焙私房甜品做定制文案，最不该省的是这一步"
+    },
+    "crowd-700": {
+      "published_at": "2026-12-12T15:57:00+0800",
+      "remote_slug": "ixhmr78hj",
+      "status": "published",
+      "title": "烘焙私房甜品不缺客户，缺的是把定制文案跑完的那条流水线"
+    },
+    "crowd-702": {
+      "published_at": "2026-12-12T15:57:01+0800",
+      "remote_slug": "fv3xc6yyz",
+      "status": "published",
+      "title": "小餐馆快餐做扫码点单预付，最不该省的是这一步"
+    },
+    "crowd-704": {
+      "published_at": "2026-12-12T15:57:02+0800",
+      "remote_slug": "6uui8mw9t",
+      "status": "published",
+      "title": "小餐馆快餐不缺客户，缺的是把扫码点单预付跑完的那条流水线"
+    },
+    "crowd-706": {
+      "published_at": "2026-12-12T15:57:02+0800",
+      "remote_slug": "phcjkhq6f",
+      "status": "published",
+      "title": "包间预订定金真正的门槛，不是工具，是小餐馆快餐自己的流程"
+    },
+    "crowd-708": {
+      "published_at": "2026-12-12T15:57:03+0800",
+      "remote_slug": "sgvfygybu",
+      "status": "published",
+      "title": "小餐馆快餐的包间预订定金改造记：改完之后，他多做成了什么"
+    },
+    "crowd-710": {
+      "published_at": "2026-12-12T15:57:04+0800",
+      "remote_slug": "zmja6rhml",
+      "status": "published",
+      "title": "小餐馆快餐做包间预订定金，这几条规则不写清就会扯皮"
+    },
+    "crowd-712": {
+      "published_at": "2026-12-12T15:57:05+0800",
+      "remote_slug": "vsc7wrhsj",
+      "status": "published",
+      "title": "团餐报价里最容易出事的三个环节，小餐馆快餐要提前写清"
+    },
+    "crowd-714": {
+      "published_at": "2026-12-12T15:57:05+0800",
+      "remote_slug": "dlurzkgv",
+      "status": "published",
+      "title": "客户为什么愿意为团餐报价多付一次钱"
+    },
+    "crowd-716": {
+      "published_at": "2026-12-12T15:57:06+0800",
+      "remote_slug": "yh5cedaaf",
+      "status": "published",
+      "title": "站在客户那边看餐馆会员卡：他们真正怕的是什么"
+    },
+    "crowd-718": {
+      "published_at": "2026-12-12T15:57:07+0800",
+      "remote_slug": "nzgljtpvw",
+      "status": "published",
+      "title": "餐馆会员卡从零到跑通，小餐馆快餐只需要改三件事"
+    },
+    "crowd-720": {
+      "published_at": "2026-12-12T15:57:08+0800",
+      "remote_slug": "ztbnpiaei",
+      "status": "published",
+      "title": "餐馆会员卡做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-722": {
+      "published_at": "2026-12-12T15:57:09+0800",
+      "remote_slug": "vyr35mli2",
+      "status": "published",
+      "title": "小餐馆快餐做外卖自提，最不该省的是这一步"
+    },
+    "crowd-724": {
+      "published_at": "2026-12-12T15:57:09+0800",
+      "remote_slug": "7ng4bswnu",
+      "status": "published",
+      "title": "小餐馆快餐不缺客户，缺的是把外卖自提跑完的那条流水线"
+    },
+    "crowd-726": {
+      "published_at": "2026-12-12T15:57:10+0800",
+      "remote_slug": "da7bncs8c",
+      "status": "published",
+      "title": "花店做节日花束预售，最不该省的是这一步"
+    },
+    "crowd-728": {
+      "published_at": "2026-12-12T15:57:11+0800",
+      "remote_slug": "laz5tsjhx",
+      "status": "published",
+      "title": "花店不缺客户，缺的是把节日花束预售跑完的那条流水线"
+    },
+    "crowd-730": {
+      "published_at": "2026-12-12T15:57:12+0800",
+      "remote_slug": "uz8xbedc",
+      "status": "published",
+      "title": "一个花店的节日花束预售：从一天回几十条消息，到不用回"
+    },
+    "crowd-732": {
+      "published_at": "2026-12-12T15:57:12+0800",
+      "remote_slug": "hrk6wlftx",
+      "status": "published",
+      "title": "花店的周花订阅改造记：改完之后，他多做成了什么"
+    },
+    "crowd-734": {
+      "published_at": "2026-12-12T15:57:13+0800",
+      "remote_slug": "bp4gcrnx3",
+      "status": "published",
+      "title": "花店做周花订阅，这几条规则不写清就会扯皮"
+    },
+    "crowd-736": {
+      "published_at": "2026-12-12T15:57:14+0800",
+      "remote_slug": "amteit6w",
+      "status": "published",
+      "title": "婚礼布置报价里最容易出事的三个环节，花店要提前写清"
+    },
+    "crowd-738": {
+      "published_at": "2026-12-12T15:57:15+0800",
+      "remote_slug": "4cvdshbbi",
+      "status": "published",
+      "title": "客户为什么愿意为婚礼布置报价多付一次钱"
+    },
+    "crowd-740": {
+      "published_at": "2026-12-12T15:57:16+0800",
+      "remote_slug": "7ng4bmwqd",
+      "status": "published",
+      "title": "花店怎么做婚礼布置报价：一句话、三步、当天能上线"
+    },
+    "crowd-742": {
+      "published_at": "2026-12-12T15:57:16+0800",
+      "remote_slug": "gjdza9cju",
+      "status": "published",
+      "title": "同城配送从零到跑通，花店只需要改三件事"
+    },
+    "crowd-744": {
+      "published_at": "2026-12-12T15:57:17+0800",
+      "remote_slug": "mrijxwuvh",
+      "status": "published",
+      "title": "同城配送做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-746": {
+      "published_at": "2026-12-12T15:57:18+0800",
+      "remote_slug": "nzgljlp5a",
+      "status": "published",
+      "title": "花店做花艺课，最不该省的是这一步"
+    },
+    "crowd-748": {
+      "published_at": "2026-12-12T15:57:19+0800",
+      "remote_slug": "px2qss3ja",
+      "status": "published",
+      "title": "花店不缺客户，缺的是把花艺课跑完的那条流水线"
+    },
+    "crowd-750": {
+      "published_at": "2026-12-12T15:57:19+0800",
+      "remote_slug": "px2qss3af",
+      "status": "published",
+      "title": "一个花店的花艺课：从一天回几十条消息，到不用回"
+    },
+    "crowd-752": {
+      "published_at": "2026-12-12T15:57:20+0800",
+      "remote_slug": "kwpuxcf4l",
+      "status": "published",
+      "title": "健身房瑜伽馆不缺客户，缺的是把健身次卡月卡跑完的那条流水线"
+    },
+    "crowd-754": {
+      "published_at": "2026-12-12T15:57:21+0800",
+      "remote_slug": "da7bnqsm",
+      "status": "published",
+      "title": "一个健身房瑜伽馆的健身次卡月卡：从一天回几十条消息，到不用回"
+    },
+    "crowd-756": {
+      "published_at": "2026-12-12T15:57:22+0800",
+      "remote_slug": "6uui8jw9s",
+      "status": "published",
+      "title": "健身房瑜伽馆的私教课包改造记：改完之后，他多做成了什么"
+    },
+    "crowd-758": {
+      "published_at": "2026-12-12T15:57:22+0800",
+      "remote_slug": "gjdza5c2t",
+      "status": "published",
+      "title": "健身房瑜伽馆做私教课包，这几条规则不写清就会扯皮"
+    },
+    "crowd-760": {
+      "published_at": "2026-12-12T15:57:23+0800",
+      "remote_slug": "px2qsf3yb",
+      "status": "published",
+      "title": "站在客户那边看私教课包：他们真正怕的是什么"
+    },
+    "crowd-762": {
+      "published_at": "2026-12-12T15:57:24+0800",
+      "remote_slug": "kwpux7fy7",
+      "status": "published",
+      "title": "客户为什么愿意为团课预约多付一次钱"
+    },
+    "crowd-764": {
+      "published_at": "2026-12-12T15:57:25+0800",
+      "remote_slug": "rgwudp46e",
+      "status": "published",
+      "title": "健身房瑜伽馆怎么做团课预约：一句话、三步、当天能上线"
+    },
+    "crowd-766": {
+      "published_at": "2026-12-12T15:57:26+0800",
+      "remote_slug": "gbyvhzta5",
+      "status": "published",
+      "title": "体验课转化从零到跑通，健身房瑜伽馆只需要改三件事"
+    },
+    "crowd-768": {
+      "published_at": "2026-12-12T15:57:26+0800",
+      "remote_slug": "nqbcea299",
+      "status": "published",
+      "title": "体验课转化做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-770": {
+      "published_at": "2026-12-12T15:57:27+0800",
+      "remote_slug": "behs9uk69",
+      "status": "published",
+      "title": "体验课转化真正的门槛，不是工具，是健身房瑜伽馆自己的流程"
+    },
+    "crowd-772": {
+      "published_at": "2026-12-12T15:57:28+0800",
+      "remote_slug": "kwpuxbf4c",
+      "status": "published",
+      "title": "健身房瑜伽馆不缺客户，缺的是把停卡与转卡跑完的那条流水线"
+    },
+    "crowd-774": {
+      "published_at": "2026-12-12T15:57:29+0800",
+      "remote_slug": "x7sfgec2x",
+      "status": "published",
+      "title": "一个健身房瑜伽馆的停卡与转卡：从一天回几十条消息，到不用回"
+    },
+    "crowd-776": {
+      "published_at": "2026-12-12T15:57:29+0800",
+      "remote_slug": "cksap7e3e",
+      "status": "published",
+      "title": "宠物店与上门喂养不缺客户，缺的是把上门喂养预约跑完的那条流水线"
+    },
+    "crowd-778": {
+      "published_at": "2026-12-12T15:57:30+0800",
+      "remote_slug": "uz8xbfdd8",
+      "status": "published",
+      "title": "一个宠物店与上门喂养的上门喂养预约：从一天回几十条消息，到不用回"
+    },
+    "crowd-780": {
+      "published_at": "2026-12-12T15:57:31+0800",
+      "remote_slug": "x7sfglc2c",
+      "status": "published",
+      "title": "上门喂养预约里最容易出事的三个环节，宠物店与上门喂养要提前写清"
+    },
+    "crowd-782": {
+      "published_at": "2026-12-12T15:57:32+0800",
+      "remote_slug": "ejztmfix",
+      "status": "published",
+      "title": "宠物店与上门喂养做寄养档期，这几条规则不写清就会扯皮"
+    },
+    "crowd-784": {
+      "published_at": "2026-12-12T15:57:32+0800",
+      "remote_slug": "vyr35nlu5",
+      "status": "published",
+      "title": "站在客户那边看寄养档期：他们真正怕的是什么"
+    },
+    "crowd-786": {
+      "published_at": "2026-12-12T15:57:33+0800",
+      "remote_slug": "vyr352lb4",
+      "status": "published",
+      "title": "客户为什么愿意为洗护套餐多付一次钱"
+    },
+    "crowd-788": {
+      "published_at": "2026-12-12T15:57:34+0800",
+      "remote_slug": "nzgljzpym",
+      "status": "published",
+      "title": "宠物店与上门喂养怎么做洗护套餐：一句话、三步、当天能上线"
+    },
+    "crowd-790": {
+      "published_at": "2026-12-12T15:57:35+0800",
+      "remote_slug": "behs9jkd",
+      "status": "published",
+      "title": "宠物店与上门喂养做洗护套餐，最不该省的是这一步"
+    },
+    "crowd-792": {
+      "published_at": "2026-12-12T15:57:35+0800",
+      "remote_slug": "uz8xb4dml",
+      "status": "published",
+      "title": "训练课程做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-794": {
+      "published_at": "2026-12-12T15:57:36+0800",
+      "remote_slug": "f4fwveg9z",
+      "status": "published",
+      "title": "训练课程真正的门槛，不是工具，是宠物店与上门喂养自己的流程"
+    },
+    "crowd-796": {
+      "published_at": "2026-12-12T15:57:37+0800",
+      "remote_slug": "x7sfg6cmk",
+      "status": "published",
+      "title": "宠物店与上门喂养不缺客户，缺的是把宠物用品跑完的那条流水线"
+    },
+    "crowd-798": {
+      "published_at": "2026-12-12T15:57:38+0800",
+      "remote_slug": "ixhmrm8hy",
+      "status": "published",
+      "title": "一个宠物店与上门喂养的宠物用品：从一天回几十条消息，到不用回"
+    },
+    "crowd-800": {
+      "published_at": "2026-12-12T15:57:38+0800",
+      "remote_slug": "mrijxkud8",
+      "status": "published",
+      "title": "宠物用品里最容易出事的三个环节，宠物店与上门喂养要提前写清"
+    },
+    "crowd-802": {
+      "published_at": "2026-12-12T15:57:39+0800",
+      "remote_slug": "4cvdsnbpi",
+      "status": "published",
+      "title": "一个洗车汽车美容的洗车次卡：从一天回几十条消息，到不用回"
+    },
+    "crowd-804": {
+      "published_at": "2026-12-12T15:57:40+0800",
+      "remote_slug": "qydvltnuc",
+      "status": "published",
+      "title": "洗车次卡里最容易出事的三个环节，洗车汽车美容要提前写清"
+    },
+    "crowd-806": {
+      "published_at": "2026-12-12T15:57:41+0800",
+      "remote_slug": "bp4gc3nay",
+      "status": "published",
+      "title": "洗车汽车美容做美容套餐，这几条规则不写清就会扯皮"
+    },
+    "crowd-808": {
+      "published_at": "2026-12-12T15:57:41+0800",
+      "remote_slug": "qydvlunzv",
+      "status": "published",
+      "title": "站在客户那边看美容套餐：他们真正怕的是什么"
+    },
+    "crowd-810": {
+      "published_at": "2026-12-12T15:57:42+0800",
+      "remote_slug": "vsc7wgh2m",
+      "status": "published",
+      "title": "美容套餐从零到跑通，洗车汽车美容只需要改三件事"
+    },
+    "crowd-812": {
+      "published_at": "2026-12-12T15:57:43+0800",
+      "remote_slug": "sgvfy7yjf",
+      "status": "published",
+      "title": "洗车汽车美容怎么做上门服务：一句话、三步、当天能上线"
+    },
+    "crowd-814": {
+      "published_at": "2026-12-12T15:57:44+0800",
+      "remote_slug": "jqmkd5xsc",
+      "status": "published",
+      "title": "洗车汽车美容做上门服务，最不该省的是这一步"
+    },
+    "crowd-816": {
+      "published_at": "2026-12-12T15:57:44+0800",
+      "remote_slug": "zmja6xhm2",
+      "status": "published",
+      "title": "企业车队做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-818": {
+      "published_at": "2026-12-12T15:57:45+0800",
+      "remote_slug": "4cvdssbyn",
+      "status": "published",
+      "title": "企业车队真正的门槛，不是工具，是洗车汽车美容自己的流程"
+    },
+    "crowd-820": {
+      "published_at": "2026-12-12T15:57:46+0800",
+      "remote_slug": "bp4gccnv",
+      "status": "published",
+      "title": "洗车汽车美容的企业车队改造记：改完之后，他多做成了什么"
+    },
+    "crowd-822": {
+      "published_at": "2026-12-12T15:57:47+0800",
+      "remote_slug": "j6atukkmw",
+      "status": "published",
+      "title": "一个洗车汽车美容的预约排队：从一天回几十条消息，到不用回"
+    },
+    "crowd-824": {
+      "published_at": "2026-12-12T15:57:47+0800",
+      "remote_slug": "6uui8vwvm",
+      "status": "published",
+      "title": "预约排队里最容易出事的三个环节，洗车汽车美容要提前写清"
+    },
+    "crowd-826": {
+      "published_at": "2026-12-12T15:57:48+0800",
+      "remote_slug": "sgvfynyur",
+      "status": "published",
+      "title": "一个家政保洁的单次保洁：从一天回几十条消息，到不用回"
+    },
+    "crowd-828": {
+      "published_at": "2026-12-12T15:57:49+0800",
+      "remote_slug": "md6muzr9q",
+      "status": "published",
+      "title": "单次保洁里最容易出事的三个环节，家政保洁要提前写清"
+    },
+    "crowd-830": {
+      "published_at": "2026-12-12T15:57:49+0800",
+      "remote_slug": "8bfr4u737",
+      "status": "published",
+      "title": "客户为什么愿意为单次保洁多付一次钱"
+    },
+    "crowd-832": {
+      "published_at": "2026-12-12T15:57:50+0800",
+      "remote_slug": "yh5celaq2",
+      "status": "published",
+      "title": "站在客户那边看包月套餐：他们真正怕的是什么"
+    },
+    "crowd-834": {
+      "published_at": "2026-12-12T15:57:51+0800",
+      "remote_slug": "vsc7wahcz",
+      "status": "published",
+      "title": "包月套餐从零到跑通，家政保洁只需要改三件事"
+    },
+    "crowd-836": {
+      "published_at": "2026-12-12T15:57:52+0800",
+      "remote_slug": "6uui8ywue",
+      "status": "published",
+      "title": "家政保洁怎么做深度清洁报价：一句话、三步、当天能上线"
+    },
+    "crowd-838": {
+      "published_at": "2026-12-12T15:57:53+0800",
+      "remote_slug": "ef9p3cvzr",
+      "status": "published",
+      "title": "家政保洁做深度清洁报价，最不该省的是这一步"
+    },
+    "crowd-840": {
+      "published_at": "2026-12-12T15:57:53+0800",
+      "remote_slug": "3cqsyp5nn",
+      "status": "published",
+      "title": "家政保洁不缺客户，缺的是把深度清洁报价跑完的那条流水线"
+    },
+    "crowd-842": {
+      "published_at": "2026-12-12T15:57:54+0800",
+      "remote_slug": "ztbnpzaej",
+      "status": "published",
+      "title": "阿姨排班真正的门槛，不是工具，是家政保洁自己的流程"
+    },
+    "crowd-844": {
+      "published_at": "2026-12-12T15:57:55+0800",
+      "remote_slug": "aunps3pbn",
+      "status": "published",
+      "title": "家政保洁的阿姨排班改造记：改完之后，他多做成了什么"
+    },
+    "crowd-846": {
+      "published_at": "2026-12-12T15:57:56+0800",
+      "remote_slug": "ztbnq3a5s",
+      "status": "published",
+      "title": "一个家政保洁的售后返工：从一天回几十条消息，到不用回"
+    },
+    "crowd-848": {
+      "published_at": "2026-12-12T15:57:56+0800",
+      "remote_slug": "spwnqa92s",
+      "status": "published",
+      "title": "售后返工里最容易出事的三个环节，家政保洁要提前写清"
+    },
+    "crowd-850": {
+      "published_at": "2026-12-12T15:57:57+0800",
+      "remote_slug": "w2tbdnjn7",
+      "status": "published",
+      "title": "客户为什么愿意为售后返工多付一次钱"
+    },
+    "crowd-852": {
+      "published_at": "2026-12-12T15:57:58+0800",
+      "remote_slug": "7ng4knww",
+      "status": "published",
+      "title": "上门勘测定金里最容易出事的三个环节，装修维修师傅要提前写清"
+    },
+    "crowd-854": {
+      "published_at": "2026-12-12T15:57:59+0800",
+      "remote_slug": "nzglkhpbv",
+      "status": "published",
+      "title": "客户为什么愿意为上门勘测定金多付一次钱"
+    },
+    "crowd-856": {
+      "published_at": "2026-12-12T15:58:00+0800",
+      "remote_slug": "6uui7swuv",
+      "status": "published",
+      "title": "站在客户那边看报价单：他们真正怕的是什么"
+    },
+    "crowd-858": {
+      "published_at": "2026-12-12T15:58:01+0800",
+      "remote_slug": "j6atxhkca",
+      "status": "published",
+      "title": "报价单从零到跑通，装修维修师傅只需要改三件事"
+    },
+    "crowd-860": {
+      "published_at": "2026-12-12T15:58:01+0800",
+      "remote_slug": "x7sftxca7",
+      "status": "published",
+      "title": "报价单做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-862": {
+      "published_at": "2026-12-12T15:58:02+0800",
+      "remote_slug": "h9ewxpmh7",
+      "status": "published",
+      "title": "装修维修师傅做阶段收款，最不该省的是这一步"
+    },
+    "crowd-864": {
+      "published_at": "2026-12-12T15:58:03+0800",
+      "remote_slug": "px2qy73b",
+      "status": "published",
+      "title": "装修维修师傅不缺客户，缺的是把阶段收款跑完的那条流水线"
+    },
+    "crowd-866": {
+      "published_at": "2026-12-12T15:58:04+0800",
+      "remote_slug": "phcjf4qfu",
+      "status": "published",
+      "title": "材料清单真正的门槛，不是工具，是装修维修师傅自己的流程"
+    },
+    "crowd-868": {
+      "published_at": "2026-12-12T15:58:04+0800",
+      "remote_slug": "wdx8wpve2",
+      "status": "published",
+      "title": "装修维修师傅的材料清单改造记：改完之后，他多做成了什么"
+    },
+    "crowd-870": {
+      "published_at": "2026-12-12T15:58:05+0800",
+      "remote_slug": "ejztrpihm",
+      "status": "published",
+      "title": "装修维修师傅做材料清单，这几条规则不写清就会扯皮"
+    },
+    "crowd-872": {
+      "published_at": "2026-12-12T15:58:06+0800",
+      "remote_slug": "f4fwhlg4r",
+      "status": "published",
+      "title": "质保与返修里最容易出事的三个环节，装修维修师傅要提前写清"
+    },
+    "crowd-874": {
+      "published_at": "2026-12-12T15:58:07+0800",
+      "remote_slug": "nqbcvr2n7",
+      "status": "published",
+      "title": "客户为什么愿意为质保与返修多付一次钱"
+    },
+    "crowd-876": {
+      "published_at": "2026-12-12T15:58:07+0800",
+      "remote_slug": "4cvd9wbm3",
+      "status": "published",
+      "title": "试听转化里最容易出事的三个环节，教培小班机构要提前写清"
+    },
+    "crowd-878": {
+      "published_at": "2026-12-12T15:58:08+0800",
+      "remote_slug": "gjdzpucjn",
+      "status": "published",
+      "title": "客户为什么愿意为试听转化多付一次钱"
+    },
+    "crowd-880": {
+      "published_at": "2026-12-12T15:58:09+0800",
+      "remote_slug": "kwpucpfdf",
+      "status": "published",
+      "title": "教培小班机构怎么做试听转化：一句话、三步、当天能上线"
+    },
+    "crowd-882": {
+      "published_at": "2026-12-12T15:58:10+0800",
+      "remote_slug": "vsc7jehcq",
+      "status": "published",
+      "title": "课包收费从零到跑通，教培小班机构只需要改三件事"
+    },
+    "crowd-884": {
+      "published_at": "2026-12-12T15:58:10+0800",
+      "remote_slug": "cwygmhe92",
+      "status": "published",
+      "title": "课包收费做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-886": {
+      "published_at": "2026-12-12T15:58:11+0800",
+      "remote_slug": "ixhm4g8a8",
+      "status": "published",
+      "title": "教培小班机构做请假补课，最不该省的是这一步"
+    },
+    "crowd-888": {
+      "published_at": "2026-12-12T15:58:12+0800",
+      "remote_slug": "gjdzprcyf",
+      "status": "published",
+      "title": "教培小班机构不缺客户，缺的是把请假补课跑完的那条流水线"
+    },
+    "crowd-890": {
+      "published_at": "2026-12-12T15:58:13+0800",
+      "remote_slug": "w2tbdbjzn",
+      "status": "published",
+      "title": "一个教培小班机构的请假补课：从一天回几十条消息，到不用回"
+    },
+    "crowd-892": {
+      "published_at": "2026-12-12T15:58:13+0800",
+      "remote_slug": "vsc7j7hmt",
+      "status": "published",
+      "title": "教培小班机构的家长沟通改造记：改完之后，他多做成了什么"
+    },
+    "crowd-894": {
+      "published_at": "2026-12-12T15:58:14+0800",
+      "remote_slug": "tkahummge",
+      "status": "published",
+      "title": "教培小班机构做家长沟通，这几条规则不写清就会扯皮"
+    },
+    "crowd-896": {
+      "published_at": "2026-12-12T15:58:15+0800",
+      "remote_slug": "mrijbbuvx",
+      "status": "published",
+      "title": "家长续费提醒里最容易出事的三个环节，教培小班机构要提前写清"
+    },
+    "crowd-898": {
+      "published_at": "2026-12-12T15:58:16+0800",
+      "remote_slug": "spwnqn9xn",
+      "status": "published",
+      "title": "客户为什么愿意为家长续费提醒多付一次钱"
+    },
+    "crowd-900": {
+      "published_at": "2026-12-12T15:58:16+0800",
+      "remote_slug": "rgwusr4yf",
+      "status": "published",
+      "title": "教培小班机构怎么做家长续费提醒：一句话、三步、当天能上线"
+    },
+    "crowd-902": {
+      "published_at": "2026-12-12T15:58:17+0800",
+      "remote_slug": "spwnqp9xz",
+      "status": "published",
+      "title": "客户为什么愿意为房态与预订多付一次钱"
+    },
+    "crowd-904": {
+      "published_at": "2026-12-12T15:58:18+0800",
+      "remote_slug": "u8qhgrxja",
+      "status": "published",
+      "title": "民宿短租怎么做房态与预订：一句话、三步、当天能上线"
+    },
+    "crowd-906": {
+      "published_at": "2026-12-12T15:58:19+0800",
+      "remote_slug": "amte8x673",
+      "status": "published",
+      "title": "押金与清洁费从零到跑通，民宿短租只需要改三件事"
+    },
+    "crowd-908": {
+      "published_at": "2026-12-12T15:58:19+0800",
+      "remote_slug": "vsc7j2hyb",
+      "status": "published",
+      "title": "押金与清洁费做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-910": {
+      "published_at": "2026-12-12T15:58:20+0800",
+      "remote_slug": "amte8b6jk",
+      "status": "published",
+      "title": "押金与清洁费真正的门槛，不是工具，是民宿短租自己的流程"
+    },
+    "crowd-912": {
+      "published_at": "2026-12-12T15:58:21+0800",
+      "remote_slug": "fv3xexygd",
+      "status": "published",
+      "title": "民宿短租不缺客户，缺的是把长租优惠跑完的那条流水线"
+    },
+    "crowd-914": {
+      "published_at": "2026-12-12T15:58:22+0800",
+      "remote_slug": "6uui7qwml",
+      "status": "published",
+      "title": "一个民宿短租的长租优惠：从一天回几十条消息，到不用回"
+    },
+    "crowd-916": {
+      "published_at": "2026-12-12T15:58:23+0800",
+      "remote_slug": "yh5ci2aas",
+      "status": "published",
+      "title": "民宿短租的入住指引改造记：改完之后，他多做成了什么"
+    },
+    "crowd-918": {
+      "published_at": "2026-12-12T15:58:23+0800",
+      "remote_slug": "ejztrvik",
+      "status": "published",
+      "title": "民宿短租做入住指引，这几条规则不写清就会扯皮"
+    },
+    "crowd-920": {
+      "published_at": "2026-12-12T15:58:24+0800",
+      "remote_slug": "behsrck6j",
+      "status": "published",
+      "title": "站在客户那边看入住指引：他们真正怕的是什么"
+    },
+    "crowd-922": {
+      "published_at": "2026-12-12T15:58:25+0800",
+      "remote_slug": "tkahutmen",
+      "status": "published",
+      "title": "客户为什么愿意为退改规则多付一次钱"
+    },
+    "crowd-924": {
+      "published_at": "2026-12-12T15:58:26+0800",
+      "remote_slug": "laz5unjrz",
+      "status": "published",
+      "title": "民宿短租怎么做退改规则：一句话、三步、当天能上线"
+    },
+    "crowd-926": {
+      "published_at": "2026-12-12T15:58:26+0800",
+      "remote_slug": "qfekyrskt",
+      "status": "published",
+      "title": "客户为什么愿意为产地预售多付一次钱"
+    },
+    "crowd-928": {
+      "published_at": "2026-12-12T15:58:27+0800",
+      "remote_slug": "93j2n4r4f",
+      "status": "published",
+      "title": "农产品产地直发怎么做产地预售：一句话、三步、当天能上线"
+    },
+    "crowd-930": {
+      "published_at": "2026-12-12T15:58:28+0800",
+      "remote_slug": "8bfrb67e",
+      "status": "published",
+      "title": "农产品产地直发做产地预售，最不该省的是这一步"
+    },
+    "crowd-932": {
+      "published_at": "2026-12-12T15:58:29+0800",
+      "remote_slug": "tipzfjuwk",
+      "status": "published",
+      "title": "认养模式做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-934": {
+      "published_at": "2026-12-12T15:58:29+0800",
+      "remote_slug": "px2qye3jf",
+      "status": "published",
+      "title": "认养模式真正的门槛，不是工具，是农产品产地直发自己的流程"
+    },
+    "crowd-936": {
+      "published_at": "2026-12-12T15:58:30+0800",
+      "remote_slug": "amte8h6kk",
+      "status": "published",
+      "title": "农产品产地直发不缺客户，缺的是把果园团购拼单跑完的那条流水线"
+    },
+    "crowd-938": {
+      "published_at": "2026-12-12T15:58:31+0800",
+      "remote_slug": "8bfrbh7zy",
+      "status": "published",
+      "title": "一个农产品产地直发的果园团购拼单：从一天回几十条消息，到不用回"
+    },
+    "crowd-940": {
+      "published_at": "2026-12-12T15:58:31+0800",
+      "remote_slug": "r5xqpczp",
+      "status": "published",
+      "title": "果园团购拼单里最容易出事的三个环节，农产品产地直发要提前写清"
+    },
+    "crowd-942": {
+      "published_at": "2026-12-12T15:58:32+0800",
+      "remote_slug": "aunpslp9m",
+      "status": "published",
+      "title": "农产品产地直发做冷链配送，这几条规则不写清就会扯皮"
+    },
+    "crowd-944": {
+      "published_at": "2026-12-12T15:58:33+0800",
+      "remote_slug": "7ng4kdwzu",
+      "status": "published",
+      "title": "站在客户那边看冷链配送：他们真正怕的是什么"
+    },
+    "crowd-946": {
+      "published_at": "2026-12-12T15:58:34+0800",
+      "remote_slug": "px2qyf3w",
+      "status": "published",
+      "title": "客户为什么愿意为品质承诺多付一次钱"
+    },
+    "crowd-948": {
+      "published_at": "2026-12-12T15:58:35+0800",
+      "remote_slug": "5enyh6twp",
+      "status": "published",
+      "title": "农产品产地直发怎么做品质承诺：一句话、三步、当天能上线"
+    },
+    "crowd-950": {
+      "published_at": "2026-12-12T15:58:35+0800",
+      "remote_slug": "8bfrbs7dc",
+      "status": "published",
+      "title": "农产品产地直发做品质承诺，最不该省的是这一步"
+    },
+    "crowd-952": {
+      "published_at": "2026-12-12T15:58:36+0800",
+      "remote_slug": "uz8xnedjm",
+      "status": "published",
+      "title": "二手古着店怎么做单品上架：一句话、三步、当天能上线"
+    },
+    "crowd-954": {
+      "published_at": "2026-12-12T15:58:37+0800",
+      "remote_slug": "cksa3zegr",
+      "status": "published",
+      "title": "二手古着店做单品上架，最不该省的是这一步"
+    },
+    "crowd-956": {
+      "published_at": "2026-12-12T15:58:37+0800",
+      "remote_slug": "nqbcvt2th",
+      "status": "published",
+      "title": "直播秒杀定金做不好，往往不是不会，而是顺序做反了"
+    },
+    "crowd-958": {
+      "published_at": "2026-12-12T15:58:38+0800",
+      "remote_slug": "5enyhhtua",
+      "status": "published",
+      "title": "直播秒杀定金真正的门槛，不是工具，是二手古着店自己的流程"
+    },
+    "crowd-960": {
+      "published_at": "2026-12-12T15:58:39+0800",
+      "remote_slug": "zmjawxh4d",
+      "status": "published",
+      "title": "二手古着店的直播秒杀定金改造记：改完之后，他多做成了什么"
+    },
+    "crowd-962": {
+      "published_at": "2026-12-12T15:58:40+0800",
+      "remote_slug": "xnrdcubx",
+      "status": "published",
+      "title": "一个二手古着店的鉴定与成色：从一天回几十条消息，到不用回"
+    },
+    "crowd-964": {
+      "published_at": "2026-12-12T15:58:41+0800",
+      "remote_slug": "gbyvmntxn",
+      "status": "published",
+      "title": "鉴定与成色里最容易出事的三个环节，二手古着店要提前写清"
+    },
+    "crowd-966": {
+      "published_at": "2026-12-12T15:58:41+0800",
+      "remote_slug": "3cqszu5m2",
+      "status": "published",
+      "title": "二手古着店做寄卖分成，这几条规则不写清就会扯皮"
+    },
+    "crowd-968": {
+      "published_at": "2026-12-12T15:58:42+0800",
+      "remote_slug": "sgvfabyz7",
+      "status": "published",
+      "title": "站在客户那边看寄卖分成：他们真正怕的是什么"
+    },
+    "crowd-970": {
+      "published_at": "2026-12-12T15:58:43+0800",
+      "remote_slug": "xnrdcebns",
+      "status": "published",
+      "title": "寄卖分成从零到跑通，二手古着店只需要改三件事"
+    },
+    "crowd-972": {
+      "published_at": "2026-12-12T15:58:44+0800",
+      "remote_slug": "laz5udjpm",
+      "status": "published",
+      "title": "二手古着店怎么做退换规则：一句话、三步、当天能上线"
+    },
+    "crowd-974": {
+      "published_at": "2026-12-12T15:58:45+0800",
+      "remote_slug": "tipzfaukk",
+      "status": "published",
+      "title": "二手古着店做退换规则，最不该省的是这一步"
+    },
+    "crowd-976": {
+      "published_at": "2026-12-12T15:58:45+0800",
+      "remote_slug": "5enyhztmt",
+      "status": "published",
+      "title": "活动市集组织者怎么做摊位报名：一句话、三步、当天能上线"
+    },
+    "crowd-978": {
+      "published_at": "2026-12-12T15:58:46+0800",
+      "remote_slug": "laz5ucjxu",
+      "status": "published",
+      "title": "活动市集组织者做摊位报名，最不该省的是这一步"
+    },
+    "crowd-980": {
+      "published_at": "2026-12-12T15:58:47+0800",
+      "remote_slug": "px2qyz3k",
+      "status": "published",
+      "title": "活动市集组织者不缺客户，缺的是把摊位报名跑完的那条流水线"
+    },
+    "crowd-982": {
+      "published_at": "2026-12-12T15:58:48+0800",
+      "remote_slug": "laz5uvjxx",
+      "status": "published",
+      "title": "门票预售真正的门槛，不是工具，是活动市集组织者自己的流程"
+    },
+    "crowd-984": {
+      "published_at": "2026-12-12T15:58:49+0800",
+      "remote_slug": "f4fwhfgl5",
+      "status": "published",
+      "title": "活动市集组织者的门票预售改造记：改完之后，他多做成了什么"
+    },
+    "crowd-986": {
+      "published_at": "2026-12-12T15:58:49+0800",
+      "remote_slug": "wdx8wwvux",
+      "status": "published",
+      "title": "一个活动市集组织者的赞助合作：从一天回几十条消息，到不用回"
+    },
+    "crowd-988": {
+      "published_at": "2026-12-12T15:58:50+0800",
+      "remote_slug": "nqbclq2su",
+      "status": "published",
+      "title": "赞助合作里最容易出事的三个环节，活动市集组织者要提前写清"
+    },
+    "crowd-990": {
+      "published_at": "2026-12-12T15:58:51+0800",
+      "remote_slug": "vyr3ukldu",
+      "status": "published",
+      "title": "客户为什么愿意为赞助合作多付一次钱"
+    },
+    "crowd-992": {
+      "published_at": "2026-12-12T15:58:52+0800",
+      "remote_slug": "mrijn9uxz",
+      "status": "published",
+      "title": "站在客户那边看现场核销：他们真正怕的是什么"
+    },
+    "crowd-994": {
+      "published_at": "2026-12-12T15:58:52+0800",
+      "remote_slug": "behszck3l",
+      "status": "published",
+      "title": "现场核销从零到跑通，活动市集组织者只需要改三件事"
+    },
+    "crowd-996": {
+      "published_at": "2026-12-12T15:58:53+0800",
+      "remote_slug": "u8qht8xjc",
+      "status": "published",
+      "title": "活动市集组织者怎么做活动复盘：一句话、三步、当天能上线"
+    },
+    "crowd-998": {
+      "published_at": "2026-12-12T15:58:54+0800",
+      "remote_slug": "laz5x6j9e",
+      "status": "published",
+      "title": "活动市集组织者做活动复盘，最不该省的是这一步"
+    }
+  }
+}

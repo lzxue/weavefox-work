@@ -25,3 +25,24 @@ python3 scripts/import_1000.py --write
 `scripts/publish_set.py` 每成功一篇就把远程 slug 写进 `part3-published.json`，
 重跑会跳过已完成、并按线上标题再查一次，避免接口不接收 slug 造成的重复文章。
 先 `--limit 1` 验证，再跑全量。
+
+## 人群场景 1000 篇（2026-12-12）
+
+由 `scripts/import_crowd_1000.py` 从 `../人群场景1000篇/成稿` 转换，按源稿序号奇偶互斥拆分：
+
+| 目录 | 篇数 | 去向 | 构建 / 发布 |
+|---|---:|---|---|
+| `crowd-cf/` | 500（奇数序号） | Cloudflare Pages（weavefox.work） | `python3 build.py --part 2 --out dist-cf`，part 2 会自动追加该目录 |
+| `crowd-wf/` | 500（偶数序号） | WeaveFox 文章接口 | `python3 scripts/publish_set.py --dir content/sets/crowd-wf` |
+
+- slug 固定为 `crowd-<三位序号>`，与源稿一一对应，重跑不改地址。
+- 源稿第一行 H1 与编辑器用 HTML 注释会被移除；标题、摘要、tag（写作角度）、封面（首图 AFTS 地址）写入 frontmatter。
+- `crowd-wf/` 不进入站点构建，避免同一篇同时出现在站点和 WeaveFox 后台。
+- 已发布记录写入 `crowd-wf-published.json`；重跑按 manifest 与线上标题双重去重。
+
+重新生成：
+
+```bash
+python3 scripts/import_crowd_1000.py --write
+python3 build.py --part 2 --out dist-cf
+```
