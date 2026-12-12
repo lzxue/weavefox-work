@@ -1,0 +1,18 @@
+content/sets/README.md
+  h_1357120dc84966 28-48
+content/sets/crowd-wf-published.json
+  h_1357120dc84966 1-3005
+content/sets/发布记录.md
+  h_1357120dc84966 33-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b31adb692ecf48a479f0fa1e3ab9ce8563999b34",
+  "prompts": {},
+  "humans": {
+    "h_1357120dc84966": {
+      "author": "象数 <zhengxue.lzx@antgroup.com>"
+    }
+  }
+}
