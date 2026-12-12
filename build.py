@@ -822,6 +822,12 @@ def main():
     )
     for p in (SRC / "assets" / "xhs").glob("*.png"):
         shutil.copy2(p, DIST / "assets" / "xhs" / p.name)
+    # 方向头图：五方向成稿的封面，文章的正文与 og:image 都指向这里
+    covers_src = SRC / "assets" / "covers"
+    if covers_src.exists():
+        (DIST / "assets" / "covers").mkdir(parents=True, exist_ok=True)
+        for p in covers_src.glob("*.png"):
+            shutil.copy2(p, DIST / "assets" / "covers" / p.name)
 
     # 页面
     (DIST / "index.html").write_text(landing_html(), encoding="utf-8")

@@ -7,10 +7,13 @@ summary: 一张地图有没有用，不取决于底图多漂亮，而取决于�
 seo_title: 一句话做一个代理地图：让「附近」变成可运营的概念
 kicker: 地图 · 区域与围栏
 lede: 一张地图有没有用，不取决于底图多漂亮，而取决于看完之后能不能做一个决定。本文拆解主流程、数据层、验收项和边界。
+cover: /assets/covers/cover-map-04.png
 draft: false
 ---
 
 > **WeaveFox Builder**：桌面端 AI 工作台，用自然语言把想法变成可运行、可发布的应用。下载地址：[https://www.weavefox.cn/builder](https://www.weavefox.cn/builder)
+
+![WeaveFox Builder × 地图可视化](https://weavefox.work/assets/covers/cover-map-04.png)
 
 一张地图有没有用，不取决于底图多漂亮，而取决于看完之后能不能做一个决定。
 

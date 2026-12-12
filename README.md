@@ -63,6 +63,26 @@ Cloudflare 那一步通过仓库 Secrets 里的 `CLOUDFLARE_API_TOKEN`、`CLOUDF
 `dist/_redirects` 负责旧地址跳转（`/01-one-person-company` → `/articles/one-person-company/`），
 Cloudflare Pages 会自动读取；GitHub Pages 不支持该文件，访问旧路径会 404。
 
+## 环境变量
+
+模板在 `.env.example`，复制成 `.env` 后填值（`.env` 已在 `.gitignore`，不会入库）：
+
+```bash
+cp .env.example .env && chmod 600 .env
+set -a; . ./.env; set +a      # 每行必须是注释或 KEY=VALUE，否则这里会报错
+```
+
+| 变量 | 谁用 | 需要同步到 GitHub Secrets |
+|---|---|---|
+| `WEAVEFOX_API_KEY` | `scripts/publish_weavefox.py`（本地发文章） | 否，目前不进 CI |
+| `CLOUDFLARE_ACCOUNT_ID` | 本地 `wrangler` 手动部署 | 是，工作流已引用 |
+| `CLOUDFLARE_API_TOKEN` | 本地 `wrangler` 手动部署 | 是，工作流已引用 |
+| `OSS_*` | 预留，脚本尚未接入 | 否 |
+| `GH_TOKEN` | 可选，替代 `gh auth login` | 否 |
+
+CI 读的是仓库 Secrets，不是仓库里的 `.env`：Settings → Secrets and variables → Actions。
+两者同名，方便对照；改本地值不会自动改线上，反之亦然。
+
 ## 域名与 DNS
 
 `weavefox.work` 与 `www.weavefox.work` 已绑定到 Cloudflare Pages 项目 `weavefox-builder-12`：

@@ -7,10 +7,13 @@ summary: 跨端项目最常见的场景，不是两端都做不出来，而是�
 seo_title: 二维码：跨端省下的不是代码，是返工
 kicker: 跨端 · 登录、支付、消息的差异
 lede: 跨端项目最常见的场景，不是两端都做不出来，而是同一件事在手机和桌面上各做了一遍。
+cover: /assets/covers/cover-fs-01.png
 draft: false
 ---
 
 > **WeaveFox Builder**：桌面端 AI 工作台，用自然语言把想法变成可运行、可发布的应用。下载地址：[https://www.weavefox.cn/builder](https://www.weavefox.cn/builder)
+
+![WeaveFox Builder × 全栈应用](https://weavefox.work/assets/covers/cover-fs-01.png)
 
 跨端项目最常见的场景，不是两端都做不出来，而是同一件事在手机和桌面上各做了一遍。
 

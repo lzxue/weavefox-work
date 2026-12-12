@@ -10,3 +10,6 @@ dist-cf/
 .env
 .weavefox.env
 *.local
+# Python 缓存
+__pycache__/
+*.pyc

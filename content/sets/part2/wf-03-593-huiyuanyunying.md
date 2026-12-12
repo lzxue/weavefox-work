@@ -7,10 +7,13 @@ summary: H5 最常见的场景，不是页面做不出来，而是链接发出�
 seo_title: 会员运营 H5：链接发出去，钱收得回来
 kicker: H5 · 复盘与运营
 lede: H5 最常见的场景，不是页面做不出来，而是链接发出去之后，用户点开、登录、下单、付款，中间任何一步断了都收不到钱。
+cover: /assets/covers/cover-xhs-03.png
 draft: false
 ---
 
 > **WeaveFox Builder**：桌面端 AI 工作台，用自然语言把想法变成可运行、可发布的应用。下载地址：[https://www.weavefox.cn/builder](https://www.weavefox.cn/builder)
+
+![WeaveFox Builder × 小红书小工具](https://weavefox.work/assets/covers/cover-xhs-03.png)
 
 H5 最常见的场景，不是页面做不出来，而是链接发出去之后，用户点开、登录、下单、付款，中间任何一步断了都收不到钱。
 

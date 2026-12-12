@@ -7,10 +7,13 @@ summary: 跨端最难的不是把页面跑起来，而是决定哪些东西不�
 seo_title: 宿舍管理：小团队的多端交付手册
 kicker: 跨端 · 企业内部工具
 lede: 跨端最难的不是把页面跑起来，而是决定哪些东西不该共用。本文拆解主流程、数据层、验收项和边界。
+cover: /assets/covers/cover-fs-03.png
 draft: false
 ---
 
 > **WeaveFox Builder**：桌面端 AI 工作台，用自然语言把想法变成可运行、可发布的应用。下载地址：[https://www.weavefox.cn/builder](https://www.weavefox.cn/builder)
+
+![WeaveFox Builder × 全栈应用](https://weavefox.site/assets/covers/cover-fs-03.png)
 
 跨端最难的不是把页面跑起来，而是决定哪些东西不该共用。
 

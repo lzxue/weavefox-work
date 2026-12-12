@@ -7,10 +7,13 @@ summary: 地图项目做到后面，常见的问题不是没有点位，而是�
 seo_title: 一句话做一个侧栏地图：把服务半径画清楚
 kicker: 地图 · 地图界面设计
 lede: 地图项目做到后面，常见的问题不是没有点位，而是点位和业务动作之间断了一截。本文拆解主流程、数据层、验收项和边界。
+cover: /assets/covers/cover-map-01.png
 draft: false
 ---
 
 > **WeaveFox Builder**：桌面端 AI 工作台，用自然语言把想法变成可运行、可发布的应用。下载地址：[https://www.weavefox.cn/builder](https://www.weavefox.cn/builder)
+
+![WeaveFox Builder × 地图可视化](https://weavefox.work/assets/covers/cover-map-01.png)
 
 地图项目做到后面，常见的问题不是没有点位，而是点位和业务动作之间断了一截。
 

@@ -7,10 +7,13 @@ summary: 每个月的第一周，很多人都在做同一件事：把表导出�
 seo_title: 一句话做一个月报分析工具：一张看板，替代十封周报
 kicker: 数据分析 · 报告与决策
 lede: 每个月的第一周，很多人都在做同一件事：把表导出来，删几列，拼几个公式，再做一张图。
+cover: /assets/covers/cover-dv-03.png
 draft: false
 ---
 
 > **WeaveFox Builder**：桌面端 AI 工作台，用自然语言把想法变成可运行、可发布的应用。下载地址：[https://www.weavefox.cn/builder](https://www.weavefox.cn/builder)
+
+![WeaveFox Builder × 数据可视化](https://weavefox.work/assets/covers/cover-dv-03.png)
 
 每个月的第一周，很多人都在做同一件事：把表导出来，删几列，拼几个公式，再做一张图。
 

@@ -7,10 +7,13 @@ summary: 跨端项目做到第二个月，问题通常不是功能少，而是�
 seo_title: 排班系统：跨端的坑，多在能力差异
 kicker: 跨端 · 案例拆解
 lede: 跨端项目做到第二个月，问题通常不是功能少，而是同一个功能有了两个版本。本文拆解主流程、数据层、验收项和边界。
+cover: /assets/covers/cover-fs-03.png
 draft: false
 ---
 
 > **WeaveFox Builder**：桌面端 AI 工作台，用自然语言把想法变成可运行、可发布的应用。下载地址：[https://www.weavefox.cn/builder](https://www.weavefox.cn/builder)
+
+![WeaveFox Builder × 全栈应用](https://weavefox.work/assets/covers/cover-fs-03.png)
 
 跨端项目做到第二个月，问题通常不是功能少，而是同一个功能有了两个版本。
 

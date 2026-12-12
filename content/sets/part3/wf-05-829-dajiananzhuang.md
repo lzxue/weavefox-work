@@ -7,10 +7,13 @@ summary: 地图项目最常见的场景，不是没有坐标，而是点位画�
 seo_title: 一句话做一个大件安装地图：把服务半径画清楚
 kicker: 地图 · 履约与配送
 lede: 地图项目最常见的场景，不是没有坐标，而是点位画出来了，却没人知道下一步该做什么。
+cover: /assets/covers/cover-map-04.png
 draft: false
 ---
 
 > **WeaveFox Builder**：桌面端 AI 工作台，用自然语言把想法变成可运行、可发布的应用。下载地址：[https://www.weavefox.cn/builder](https://www.weavefox.cn/builder)
+
+![WeaveFox Builder × 地图可视化](https://weavefox.work/assets/covers/cover-map-04.png)
 
 地图项目最常见的场景，不是没有坐标，而是点位画出来了，却没人知道下一步该做什么。
 

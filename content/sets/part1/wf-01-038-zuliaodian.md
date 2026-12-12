@@ -7,10 +7,13 @@ summary: 足疗店最常见的场景，不是没有需求，而是需求发生�
 seo_title: 一句话做一个足疗店小程序：把「谁来过」变成「谁还会来」
 kicker: 小程序 · 会员与权益
 lede: 足疗店最常见的场景，不是没有需求，而是需求发生时没有一个固定的入口。本文拆解主流程、数据层、验收项和边界。
+cover: /assets/covers/cover-mp-03.png
 draft: false
 ---
 
 > **WeaveFox Builder**：桌面端 AI 工作台，用自然语言把想法变成可运行、可发布的应用。下载地址：[https://www.weavefox.cn/builder](https://www.weavefox.cn/builder)
+
+![WeaveFox Builder × 支付宝小程序](https://weavefox.site/assets/covers/cover-mp-03.png)
 
 足疗店最常见的场景，不是没有需求，而是需求发生时没有一个固定的入口。
 

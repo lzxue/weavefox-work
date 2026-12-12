@@ -7,10 +7,13 @@ summary: 亲子社群最热闹的时刻，是活动报名；最安静的时刻�
 seo_title: 一句话做一个亲子社群小程序：从一次活动，长成一套日常
 kicker: 小程序 · 活动与社群
 lede: 亲子社群最热闹的时刻，是活动报名；最安静的时刻，是活动结束的第二天。本文拆解主流程、数据层、验收项和边界。
+cover: /assets/covers/cover-mp-04.png
 draft: false
 ---
 
 > **WeaveFox Builder**：桌面端 AI 工作台，用自然语言把想法变成可运行、可发布的应用。下载地址：[https://www.weavefox.cn/builder](https://www.weavefox.cn/builder)
+
+![WeaveFox Builder × 支付宝小程序](https://weavefox.site/assets/covers/cover-mp-04.png)
 
 亲子社群最热闹的时刻，是活动报名；最安静的时刻，是活动结束的第二天。
 

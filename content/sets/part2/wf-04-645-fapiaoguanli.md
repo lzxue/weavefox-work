@@ -7,10 +7,13 @@ summary: 分析工具最常见的场景，不是没有数据，而是每个月�
 seo_title: 一句话做一个发票管理分析工具：从导数据到看结论，只差一步
 kicker: 数据分析 · 财务对账
 lede: 分析工具最常见的场景，不是没有数据，而是每个月都要把同一套清洗、公式和图表重做一遍。
+cover: /assets/covers/cover-dv-05.png
 draft: false
 ---
 
 > **WeaveFox Builder**：桌面端 AI 工作台，用自然语言把想法变成可运行、可发布的应用。下载地址：[https://www.weavefox.cn/builder](https://www.weavefox.cn/builder)
+
+![WeaveFox Builder × 数据可视化](https://weavefox.work/assets/covers/cover-dv-05.png)
 
 分析工具最常见的场景，不是没有数据，而是每个月都要把同一套清洗、公式和图表重做一遍。
 

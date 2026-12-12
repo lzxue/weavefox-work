@@ -7,10 +7,13 @@ summary: H5 的页面可以几分钟打开，但一次收不到钱的链路，�
 seo_title: 二维码落地页 H5：把二维码变成收银台
 kicker: H5 · 转化与文案
 lede: H5 的页面可以几分钟打开，但一次收不到钱的链路，会让前面的投放全部白费。本文拆解主流程、数据层、验收项和边界。
+cover: /assets/covers/cover-xhs-03.png
 draft: false
 ---
 
 > **WeaveFox Builder**：桌面端 AI 工作台，用自然语言把想法变成可运行、可发布的应用。下载地址：[https://www.weavefox.cn/builder](https://www.weavefox.cn/builder)
+
+![WeaveFox Builder × 小红书小工具](https://weavefox.work/assets/covers/cover-xhs-03.png)
 
 H5 的页面可以几分钟打开，但一次收不到钱的链路，会让前面的投放全部白费。
 

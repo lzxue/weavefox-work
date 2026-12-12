@@ -7,10 +7,13 @@ summary: 社区咖啡店的熟客，往往不是被广告拉来的，而是被�
 seo_title: 一句话做一个社区咖啡店小程序：把「下次再来」写进产品里
 kicker: 小程序 · 会员与权益
 lede: 社区咖啡店的熟客，往往不是被广告拉来的，而是被「顺手」留住的。本文拆解主流程、数据层、验收项和边界。
+cover: /assets/covers/cover-mp-01.png
 draft: false
 ---
 
 > **WeaveFox Builder**：桌面端 AI 工作台，用自然语言把想法变成可运行、可发布的应用。下载地址：[https://www.weavefox.cn/builder](https://www.weavefox.cn/builder)
+
+![WeaveFox Builder × 支付宝小程序](https://weavefox.site/assets/covers/cover-mp-01.png)
 
 社区咖啡店的熟客，往往不是被广告拉来的，而是被「顺手」留住的。
 

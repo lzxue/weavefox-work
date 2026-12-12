@@ -7,10 +7,13 @@ summary: H5 项目最容易被低估的，是「打开之后」的那段路。�
 seo_title: 定金支付页 H5：链接发出去，钱收得回来
 kicker: H5 · 转化与文案
 lede: H5 项目最容易被低估的，是「打开之后」的那段路。本文拆解主流程、数据层、验收项和边界。
+cover: /assets/covers/cover-xhs-03.png
 draft: false
 ---
 
 > **WeaveFox Builder**：桌面端 AI 工作台，用自然语言把想法变成可运行、可发布的应用。下载地址：[https://www.weavefox.cn/builder](https://www.weavefox.cn/builder)
+
+![WeaveFox Builder × 小红书小工具](https://weavefox.work/assets/covers/cover-xhs-03.png)
 
 H5 项目最容易被低估的，是「打开之后」的那段路。
 

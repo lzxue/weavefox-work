@@ -7,10 +7,13 @@ summary: 地图项目最常见的场景，不是没有坐标，而是点位画�
 seo_title: 一句话做一个连锁咖啡地图：把地图当成界面
 kicker: 地图 · 门店分布与选址
 lede: 地图项目最常见的场景，不是没有坐标，而是点位画出来了，却没人知道下一步该做什么。
+cover: /assets/covers/cover-map-01.png
 draft: false
 ---
 
 > **WeaveFox Builder**：桌面端 AI 工作台，用自然语言把想法变成可运行、可发布的应用。下载地址：[https://www.weavefox.cn/builder](https://www.weavefox.cn/builder)
+
+![WeaveFox Builder × 地图可视化](https://weavefox.work/assets/covers/cover-map-01.png)
 
 地图项目最常见的场景，不是没有坐标，而是点位画出来了，却没人知道下一步该做什么。
 

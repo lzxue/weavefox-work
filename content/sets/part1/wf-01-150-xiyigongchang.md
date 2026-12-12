@@ -7,10 +7,13 @@ summary: 洗衣生意的利润，常常漏在「件」上。本文拆解主流�
 seo_title: 一句话做一个洗衣协同小程序：先解决重复劳动，再谈增长
 kicker: 小程序 · 员工端与老板看板
 lede: 洗衣生意的利润，常常漏在「件」上。本文拆解主流程、数据层、验收项和边界。
+cover: /assets/covers/cover-mp-05.png
 draft: false
 ---
 
 > **WeaveFox Builder**：桌面端 AI 工作台，用自然语言把想法变成可运行、可发布的应用。下载地址：[https://www.weavefox.cn/builder](https://www.weavefox.cn/builder)
+
+![WeaveFox Builder × 支付宝小程序](https://weavefox.site/assets/covers/cover-mp-05.png)
 
 洗衣生意的利润，常常漏在「件」上。
 

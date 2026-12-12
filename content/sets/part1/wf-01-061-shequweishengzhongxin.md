@@ -7,10 +7,13 @@ summary: 社区卫生中心早上的忙，很多时候不是因为人多，而�
 seo_title: 一句话做一个社区卫生中心排队小程序：让管理者每天只看一个页面
 kicker: 小程序 · 排队与服务入口
 lede: 社区卫生中心早上的忙，很多时候不是因为人多，而是因为「不知道要等多久」。本文拆解主流程、数据层、验收项和边界。
+cover: /assets/covers/cover-mp-01.png
 draft: false
 ---
 
 > **WeaveFox Builder**：桌面端 AI 工作台，用自然语言把想法变成可运行、可发布的应用。下载地址：[https://www.weavefox.cn/builder](https://www.weavefox.cn/builder)
+
+![WeaveFox Builder × 支付宝小程序](https://weavefox.site/assets/covers/cover-mp-01.png)
 
 社区卫生中心早上的忙，很多时候不是因为人多，而是因为「不知道要等多久」。
 

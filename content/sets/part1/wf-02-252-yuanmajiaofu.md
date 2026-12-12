@@ -7,10 +7,13 @@ summary: 跨端项目做到第二个月，问题通常不是功能少，而是�
 seo_title: 源码交付：先分清哪种跨端
 kicker: 跨端 · 外包与小团队
 lede: 跨端项目做到第二个月，问题通常不是功能少，而是同一个功能有了两个版本。本文拆解主流程、数据层、验收项和边界。
+cover: /assets/covers/cover-fs-02.png
 draft: false
 ---
 
 > **WeaveFox Builder**：桌面端 AI 工作台，用自然语言把想法变成可运行、可发布的应用。下载地址：[https://www.weavefox.cn/builder](https://www.weavefox.cn/builder)
+
+![WeaveFox Builder × 全栈应用](https://weavefox.site/assets/covers/cover-fs-02.png)
 
 跨端项目做到第二个月，问题通常不是功能少，而是同一个功能有了两个版本。
 
